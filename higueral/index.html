@@ -311,9 +311,11 @@
 }
 </script>
 <noscript><style>.sube,.linea>span{opacity:1!important;transform:none!important}.intro{display:none!important}body.cargando{overflow:auto!important}.hero h1 img{clip-path:none!important}</style></noscript>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Oswald:wght@300;400&display=swap" rel="stylesheet">
+<!-- Fuentes alojadas en la propia web: no se envía la IP de las visitas a Google -->
+<link rel="preload" href="fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="consent.css">
 <style>
 /* ==========================================================
    HIGUERAL — dirección de arte
@@ -676,6 +678,10 @@ footer small{display:block;margin-top:2.4rem;font-size:.75rem;opacity:.5}
 @media (max-width:900px){.faq{grid-template-columns:1fr}.faq .cab{position:static}}
 @media (max-width:600px){.hero h1 .rest{font-size:.62rem;letter-spacing:.18em;gap:.7rem;white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.pregunta p{animation:none}}
+.pie-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.6rem;margin-top:2.2rem;font-size:.8rem;position:relative;z-index:2}
+.pie-legal a{color:rgba(239,228,204,.7);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(201,169,106,.5)}
+.reservas .nota.rgpd{margin-top:.8rem;font-size:.78rem;line-height:1.5;opacity:.85}
+.reservas .nota.rgpd a{text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body class="cargando">
@@ -839,6 +845,7 @@ footer small{display:block;margin-top:2.4rem;font-size:.75rem;opacity:.5}
         <a class="btn" id="r-ig" href="https://ig.me/m/higueral_restaurante" target="_blank" rel="noopener">Enviar por Instagram</a>
       </div>
       <p class="nota" id="r-nota">Al enviar por Instagram copiamos tu mensaje para que solo tengas que pegarlo.</p>
+      <p class="nota rgpd">Esta web no guarda ni envía tus datos: el resumen se prepara solo en tu navegador. Si reservas por teléfono o Instagram, Higueral tratará tu nombre, teléfono y los datos de la reserva únicamente para gestionarla. En Instagram, Meta trata además los datos según sus propias condiciones. No tienes que contarnos alergias por mensaje: puedes indicarlas en sala. Más información en la <a href="privacidad.html">Política de privacidad</a>.</p>
     </form>
   </section>
 
@@ -889,11 +896,13 @@ footer small{display:block;margin-top:2.4rem;font-size:.75rem;opacity:.5}
     <a href="https://www.instagram.com/higueral_restaurante/" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.google.com/maps/search/?api=1&query=Higueral+Restaurante+Calle+Chiapas+4+Las+Rozas" target="_blank" rel="noopener">Google Maps</a>
   </div>
+  <nav class="pie-legal" aria-label="Información legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a><a href="cookies.html" data-cookies role="button">Configurar cookies</a></nav>
   <small>© Higueral Restaurante · Las Rozas de Madrid</small>
 </footer>
 
 <nav class="barra" id="barra" aria-label="Acciones rápidas"><a href="tel:+34917194721">Llamar</a><a href="#reservas">Reservar</a></nav>
 
+<script src="consent.js"></script>
 <script>
 /* =========================================================
    DATOS EDITABLES
@@ -925,7 +934,8 @@ function arranca(){
   setTimeout(()=>document.body.classList.add('listo'), 250);
   setTimeout(()=>intro.remove(), 1400);
 }
-let vista = false; try { vista = !!sessionStorage.getItem('higueral-intro'); sessionStorage.setItem('higueral-intro','1'); } catch {}
+// Recordar la intro solo si se han aceptado las cookies de preferencias.
+let vista = false; try { if (window.HigueralConsent && HigueralConsent.permitido('preferencias')) { vista = !!sessionStorage.getItem('higueral-intro'); sessionStorage.setItem('higueral-intro','1'); } } catch {}
 if (reduce || vista) { intro.remove(); document.body.classList.remove('cargando'); document.body.classList.add('listo'); }
 else { addEventListener('load', ()=>setTimeout(arranca, 1400)); setTimeout(arranca, 3500); }
 

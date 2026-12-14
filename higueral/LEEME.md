@@ -16,3 +16,6 @@ Ver `INFORME-SEO.md`. El dominio provisional `https://www.higueralrestaurante.es
 ## Datos
 El bloque `const DATOS` al principio del `<script>` contiene el horario de Google, las horas de reserva y la fecha de la cuenta atrás de Navidad.
 La sección de Navidad está marcada en el HTML para borrarla cuando pasen las fiestas.
+
+## Legal, privacidad y cookies
+Ver `LEGAL-PENDIENTE.md`: qué datos faltan (en amarillo en `aviso-legal.html`, `privacidad.html` y `cookies.html`) y cómo añadir herramientas futuras sin saltarse el consentimiento.
