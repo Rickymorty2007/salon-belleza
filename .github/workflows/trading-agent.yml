@@ -1,0 +1,76 @@
+name: Agente de trading (vigilancia)
+
+# Se ejecuta cada hora en la infraestructura gratuita de GitHub Actions.
+# No hace falta tener Claude ni ningún ordenador encendido.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "run | check | propose"
+        default: run
+        required: true
+
+permissions:
+  contents: write   # guardar el estado en la rama trading-agent-state
+  issues: write     # alertas al móvil mediante una incidencia de GitHub
+
+concurrency:
+  group: trading-agent
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TRADING_MODE: ${{ vars.TRADING_MODE || 'paper' }}
+      LIVE_TRADING_AUTHORIZED: ${{ vars.LIVE_TRADING_AUTHORIZED || 'no' }}
+      T212_API_KEY: ${{ secrets.T212_API_KEY }}
+      T212_API_SECRET: ${{ secrets.T212_API_SECRET }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      AGENT_STATE_DIR: state
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Recuperar estado anterior
+        run: |
+          mkdir -p state
+          if git fetch --depth=1 origin trading-agent-state 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C state
+          fi
+          ls -la state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-trading.txt
+
+      - run: pip install -r requirements-trading.txt
+
+      - name: Ejecutar agente
+        run: python -m trading_agent.agent "${{ github.event.inputs.command || 'run' }}"
+
+      - name: Panel en el resumen de la ejecución
+        if: always()
+        run: |
+          [ -f state/DASHBOARD.md ] && cat state/DASHBOARD.md >> "$GITHUB_STEP_SUMMARY" || true
+          [ -f state/PROPUESTA_PRIMERA_ORDEN.md ] && cat state/PROPUESTA_PRIMERA_ORDEN.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Guardar estado (rama trading-agent-state, un único commit)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd state
+          rm -rf cache .git
+          [ -f DASHBOARD.md ] && cp DASHBOARD.md README.md
+          git init -q -b trading-agent-state
+          git add -A
+          git -c user.name="trading-agent" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Estado del agente $(date -u +%FT%TZ)"
+          git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:trading-agent-state
