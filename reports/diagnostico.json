@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-14T18:08:03+00:00",
+  "ts": "2026-12-14T18:38:48+00:00",
   "sources": {
     "yahoo:SXR8.DE": {
       "ok": true,
@@ -11,13 +11,13 @@
       "ok": true,
       "rows": 752,
       "last": "2026-12-14",
-      "close": 333.0
+      "close": 333.2799987792969
     },
     "yahoo:EURUSD=X": {
       "ok": true,
       "rows": 778,
       "last": "2026-12-14",
-      "close": 1.0745755434036255
+      "close": 1.0746910572052002
     },
     "stooq:aapl.us": {
       "ok": false,
@@ -27,7 +27,7 @@
       "ok": true,
       "rows": 721,
       "last": "2026-12-14",
-      "close": 43343.1
+      "close": 43500.0
     }
   },
   "kraken_rules": {

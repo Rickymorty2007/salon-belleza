@@ -1,6 +1,6 @@
 # Propuesta de primera orden real
 
-Generada: 2026-12-14T18:08 UTC
+Generada: 2026-12-14T18:38 UTC
 
 - IBE.MC descartado: importe 0.998 € inferior al mínimo de orden 1.0 €
 
@@ -23,10 +23,10 @@ Generada: 2026-12-14T18:08 UTC
 | AAPL | sí | retroceso_rsi | 0 | simulado (disponibilidad real se verifica al conectar Trading 212) |
 | MSFT | sí | — | 0 | simulado (disponibilidad real se verifica al conectar Trading 212) |
 | NVDA | sí | — | 0 | simulado (disponibilidad real se verifica al conectar Trading 212) |
-| BTC-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.60 € > capital 1.00 € |
-| ETH-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.68 € > capital 1.00 € |
-| SOL-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.64 € > capital 1.00 € |
-| XRP-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.84 € > capital 1.00 € |
+| BTC-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.61 € > capital 1.00 € |
+| ETH-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.69 € > capital 1.00 € |
+| SOL-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.65 € > capital 1.00 € |
+| XRP-EUR | no | — | 0 | orden mínima real en Kraken ≈ 2.85 € > capital 1.00 € |
 | EURUSD=X | no | — | 0 | solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
 | EURGBP=X | no | — | 0 | solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
 | CL=F | no | — | 0 | solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
