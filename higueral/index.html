@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Higueral Restaurante · Las Rozas de Madrid</title>
+<meta name="claude:search" content="Propuesta de web para un restaurante de cocina española en Las Rozas de Madrid. Muestra cocina, platos, coctelería, el local, horario, ubicación y un selector para preparar una reserva. Estética azul noche, crema y latón con animaciones de hojas de higuera, toldo de rayas y raíces que crecen al hacer scroll.">
 <meta name="description" content="Higueral Restaurante, Las Rozas de Madrid. Cocina española tradicional con un enfoque actual, del chef Jesús Padilla. C/ Chiapas 4. Reservas: 917 19 47 21.">
 <meta name="theme-color" content="#0F2440">
 <link rel="icon" href="img/hoja-oro.png">
@@ -316,7 +317,7 @@ table.horario tr.hoy td{color:var(--azul);font-weight:500}
 table.horario tr.hoy td:first-child::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--laton);margin-right:.6rem;vertical-align:middle}
 .servicios{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
 .servicios span{font:400 .72rem var(--cond);letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(20,32,47,.25);padding:.5rem .8rem}
-.mapa{position:relative;min-height:480px;background:var(--azul-2) url(img/fachada.jpg) center/cover;overflow:hidden}
+.mapa{position:relative;min-height:480px;background:var(--azul-2);overflow:hidden}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.25) hue-rotate(180deg) saturate(1.6) brightness(.95) contrast(1.05)}
 .mapa .btn{position:absolute;left:1.2rem;bottom:1.2rem;z-index:2;background:var(--azul);border-color:var(--azul);color:var(--crema)}
 @media (max-width:900px){.donde{grid-template-columns:1fr}.mapa{min-height:340px}}
@@ -503,7 +504,7 @@ footer small{display:block;margin-top:2.4rem;font-size:.75rem;opacity:.5}
       <p class="resumen" id="resumen" aria-live="polite">Elige día, hora y personas.</p>
       <div class="acc">
         <a class="btn oro" href="tel:+34917194721">Llamar y reservar</a>
-        <button class="btn" type="button" id="r-ig">Enviar por Instagram</button>
+        <a class="btn" id="r-ig" href="https://ig.me/m/higueral_restaurante" target="_blank" rel="noopener">Enviar por Instagram</a>
       </div>
       <p class="nota" id="r-nota">Al enviar por Instagram copiamos tu mensaje para que solo tengas que pegarlo.</p>
     </form>
@@ -520,8 +521,7 @@ footer small{display:block;margin-top:2.4rem;font-size:.75rem;opacity:.5}
       <div class="servicios sube"><span>Terraza</span><span>Opciones veganas</span><span>Wi-Fi</span><span>20–30 € / persona</span></div>
     </div>
     <div class="mapa sube">
-      <iframe title="Mapa: Higueral Restaurante, Calle Chiapas 4, Las Rozas" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.google.com/maps?q=Calle+Chiapas+4,+28231+Las+Rozas+de+Madrid&z=16&output=embed"></iframe>
+      <figure class="marco" style="position:absolute;inset:0"><img src="img/fachada.jpg" alt="Fachada de Higueral en la calle Chiapas 4" loading="lazy"></figure>
       <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Calle+Chiapas+4,+28231+Las+Rozas+de+Madrid" target="_blank" rel="noopener">Cómo llegar <span class="fl">↗</span></a>
     </div>
   </section>
@@ -571,8 +571,9 @@ function arranca(){
   setTimeout(()=>document.body.classList.add('listo'), 250);
   setTimeout(()=>intro.remove(), 1400);
 }
-if (reduce || sessionStorage.getItem('higueral-intro')) { intro.remove(); document.body.classList.remove('cargando'); document.body.classList.add('listo'); }
-else { sessionStorage.setItem('higueral-intro','1'); addEventListener('load', ()=>setTimeout(arranca, 1400)); setTimeout(arranca, 3500); }
+let vista = false; try { vista = !!sessionStorage.getItem('higueral-intro'); sessionStorage.setItem('higueral-intro','1'); } catch {}
+if (reduce || vista) { intro.remove(); document.body.classList.remove('cargando'); document.body.classList.add('listo'); }
+else { addEventListener('load', ()=>setTimeout(arranca, 1400)); setTimeout(arranca, 3500); }
 
 /* lema palabra a palabra */
 const lema = $('#lema');
@@ -733,12 +734,11 @@ $('#ficha').addEventListener('change', e=>{
   if (e.target.name === 'dia') pintaHoras();
   const t = texto(); $('#resumen').textContent = t ? t.corto : 'Elige día, hora y personas.';
 });
-$('#r-ig').addEventListener('click', async ()=>{
+$('#r-ig').addEventListener('click', async e=>{
   const t = texto(), nota = $('#r-nota');
-  if (!t){ nota.textContent = 'Elige primero día y hora.'; return; }
+  if (!t){ e.preventDefault(); nota.textContent = 'Elige primero día y hora.'; return; }
   try { await navigator.clipboard.writeText(t.largo); nota.textContent = 'Mensaje copiado. Pégalo en el chat de Instagram que se acaba de abrir.'; }
   catch { nota.textContent = 'Copia este mensaje: ' + t.largo; }
-  window.open(`https://ig.me/m/${DATOS.instagram}`, '_blank', 'noopener');
 });
 </script>
 </body>
