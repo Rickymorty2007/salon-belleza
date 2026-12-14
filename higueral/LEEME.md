@@ -1,19 +1,17 @@
-# Web de Higueral (propuesta)
+# Web de Higueral Restaurante
 
-Abre `index.html` en el navegador. Funciona sin servidor ni dependencias.
+- **`higueral-completa.html`**: la web en un solo archivo, con las fotos dentro. Es el que hay que abrir o enviar.
+- **`index.html` + `img/`**: la versión de trabajo, para editar. Las fotos solo se ven si la carpeta `img/` está al lado.
 
-## 1. Fotos
-Guarda las fotos en `img/` con estos nombres. Las que falten aparecen como hueco con su nombre.
+Después de editar `index.html`, regenera el archivo completo con `python3 empaqueta.py .` desde esta carpeta.
 
-- `hero.jpg`: plato insignia (vertical). Se recorta con forma de higo.
-- `cocina.jpg`, `detalle.jpg`
-- `sala-1.jpg` … `sala-5.jpg`: sala, mesa, bodega, terraza, fachada
-- `fachada.jpg`
-- `plato-1.jpg` … `plato-8.jpg`, `postre-1.jpg` … `postre-3.jpg`: se ven al pasar el ratón por la carta
+## Fotos
+Las fotos de `img/` están recortadas de capturas de Instagram y Google, así que tienen poca resolución.
+Para publicar la web conviene cambiarlas por los originales, usando el mismo nombre de archivo:
+`entrada.jpg`, `fachada.jpg`, `comedor.jpg`, `gambas.jpg`, `zamburinas.jpg`, `quesos.jpg`, `pecado-rojo.jpg`,
+`sour.jpg`, `coctel-tropical.jpg`, `lampara.jpg`, `salon-dorado.jpg`, `mesa.jpg`, `navidad.jpg`.
+El logotipo está en PNG transparente: `logo-crema`, `wordmark-crema` y `hoja-*`.
 
-Usa JPG de 1600 px de ancho como máximo (unos 300 KB cada uno).
-
-## 2. Datos
-En `index.html`, el bloque `const DATOS = {…}` al principio del `<script>` reúne el teléfono, el WhatsApp, la dirección, el horario y la carta.
-Todo lo marcado con **POR CONFIRMAR** es de ejemplo y hay que cambiarlo por lo real.
-La carta en PDF va en `carta.pdf`.
+## Datos
+El bloque `const DATOS` al principio del `<script>` contiene el horario de Google, las horas de reserva y la fecha de la cuenta atrás de Navidad.
+La sección de Navidad está marcada en el HTML para borrarla cuando pasen las fiestas.
