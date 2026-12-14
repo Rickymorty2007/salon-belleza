@@ -1,0 +1,64 @@
+{
+  "ts": "2026-12-14T18:08:03+00:00",
+  "sources": {
+    "yahoo:SXR8.DE": {
+      "ok": true,
+      "rows": 759,
+      "last": "2026-12-14",
+      "close": 711.3400268554688
+    },
+    "yahoo:AAPL": {
+      "ok": true,
+      "rows": 752,
+      "last": "2026-12-14",
+      "close": 333.0
+    },
+    "yahoo:EURUSD=X": {
+      "ok": true,
+      "rows": 778,
+      "last": "2026-12-14",
+      "close": 1.0745755434036255
+    },
+    "stooq:aapl.us": {
+      "ok": false,
+      "error": "Stooq sin datos para AAPL"
+    },
+    "kraken:XBTEUR": {
+      "ok": true,
+      "rows": 721,
+      "last": "2026-12-14",
+      "close": 43343.1
+    }
+  },
+  "kraken_rules": {
+    "SOLEUR": {
+      "ordermin": 0.05,
+      "costmin": 0.45,
+      "taker_fee_pct": null
+    },
+    "XDGEUR": {
+      "ordermin": 50.0,
+      "costmin": 0.45,
+      "taker_fee_pct": null
+    },
+    "ETHEUR": {
+      "ordermin": 0.002,
+      "costmin": 0.45,
+      "taker_fee_pct": null
+    },
+    "XBTEUR": {
+      "ordermin": 6e-05,
+      "costmin": 0.45,
+      "taker_fee_pct": null
+    },
+    "XRPEUR": {
+      "ordermin": 4.0,
+      "costmin": 0.45,
+      "taker_fee_pct": null
+    }
+  },
+  "broker": {
+    "ok": null,
+    "detail": "modo paper: sin credenciales de broker configuradas"
+  }
+}
