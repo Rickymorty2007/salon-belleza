@@ -1,23 +1,23 @@
 {
-  "ts": "2026-12-15T16:48:03+00:00",
+  "ts": "2026-12-15T17:36:26+00:00",
   "sources": {
     "yahoo:SXR8.DE": {
       "ok": true,
       "rows": 759,
       "last": "2026-12-15",
-      "close": 700.219970703125
+      "close": 699.4600219726562
     },
     "yahoo:AAPL": {
       "ok": true,
       "rows": 752,
       "last": "2026-12-15",
-      "close": 329.7394104003906
+      "close": 328.885009765625
     },
     "yahoo:EURUSD=X": {
       "ok": true,
       "rows": 778,
       "last": "2026-12-15",
-      "close": 1.0761945247650146
+      "close": 1.0770059823989868
     },
     "stooq:aapl.us": {
       "ok": false,
@@ -27,7 +27,7 @@
       "ok": true,
       "rows": 721,
       "last": "2026-12-15",
-      "close": 41827.1
+      "close": 41615.9
     }
   },
   "kraken_rules": {
