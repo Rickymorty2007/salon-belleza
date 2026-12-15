@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-15T09:27:26+00:00",
+  "ts": "2026-12-15T09:49:11+00:00",
   "sources": {
     "yahoo:SXR8.DE": {
       "ok": true,
-      "rows": 758,
+      "rows": 759,
       "last": "2026-12-15",
-      "close": 708.0
+      "close": 708.1400146484375
     },
     "yahoo:AAPL": {
       "ok": true,
@@ -17,7 +17,7 @@
       "ok": true,
       "rows": 778,
       "last": "2026-12-15",
-      "close": 1.0736525058746338
+      "close": 1.073767900466919
     },
     "stooq:aapl.us": {
       "ok": false,
@@ -27,7 +27,7 @@
       "ok": true,
       "rows": 721,
       "last": "2026-12-15",
-      "close": 41571.3
+      "close": 41701.2
     }
   },
   "kraken_rules": {
