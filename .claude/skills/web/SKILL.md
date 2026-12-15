@@ -41,5 +41,13 @@ En `conocimiento/` hay guías con datos y fuentes. **Antes de diseñar, auditar 
 | `conocimiento/07-sectores-2.md` | Profesionales, inmobiliaria y oficios, alojamiento y turismo, formación, SaaS/marca personal, eventos |
 | `conocimiento/08-legal-confianza.md` | LSSI, RGPD, cookies, e-commerce, reseñas, AI Act (no sustituye a un abogado) |
 | `conocimiento/09-exito-casos-proceso.md` | Qué hace que una web funcione, casos medidos, proceso, precios, cuestionario y brief |
+| `conocimiento/10-animacion-css-moderno.md` | Motion design, scroll-driven, View Transitions, container queries, :has(), popover/dialog, GSAP/Motion, Baseline |
+| `conocimiento/11-analitica-medicion-cro.md` | GA4, Consent Mode v2, analítica sin cookies, Search Console, UTMs/QR, Clarity, CRO con poco tráfico |
+| `conocimiento/12-hosting-dominio-seguridad.md` | Dominio, hosting/CMS comparados, email profesional SPF/DKIM/DMARC, cabeceras, formularios, lanzamiento y traspaso |
+| `conocimiento/13-integraciones-reservas-pagos.md` | Reservas por sector, pagos/Bizum, tiendas, Verifactu, WhatsApp, newsletter, delivery, carga diferida |
+| `conocimiento/14-redes-anuncios-contenido.md` | Instagram/TikTok, influencers, Google y Meta Ads, landings, retargeting, QR, calendario estacional, ROI |
+| `conocimiento/15-imagen-video-marca.md` | Shot list, brief de fotógrafo, licencias y derechos de imagen, IA y etiquetado, vídeo hero, marca mínima |
+| `conocimiento/16-sectores-3.md` | Talleres, veterinarias, panaderías, ONG, creativos, interiorismo, bodegas, coworkings, B2B industrial, ayuntamientos |
+| `conocimiento/17-tendencias-ia-multidioma.md` | Tendencias 2026, búsqueda con IA y crawlers, herramientas IA, multidioma/hreflang, lectura fácil |
 
 <!-- Para añadir uno nuevo: crear prompts/NN-nombre.md y añadir su fila a la tabla. -->
