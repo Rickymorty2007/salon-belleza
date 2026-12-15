@@ -84,3 +84,12 @@ año excelente del +20 % serían 20 céntimos.
 Estudia hasta 20 años de datos de unos 50 activos. Cada estrategia se compara con comprar y mantener, año a año, y con 200 versiones aleatorias de sí misma (prueba de azar).
 Las estrategias que no demuestran ventaja (🔴 `sin_evidencia`) dejan de usarse.
 El informe está en `lab/LAB.md`, en la rama `trading-agent-state`. Es solo análisis: nunca opera.
+
+## Perfil de riesgo agresivo (solo simulado)
+En modo `paper` el agente usa por defecto `RISK_PROFILE=agresivo`. Con este perfil:
+- El stop-loss puede llegar al 12 %.
+- Se permiten hasta 6 operaciones por semana.
+- El enfriamiento tras una pérdida baja a 1 día.
+- Para validar una estrategia bastan 2 de 4 tramos positivos, con un Sharpe penalizado mayor que 0 y una caída máxima de hasta el 45 %.
+
+Las estrategias bloqueadas por el laboratorio siguen bloqueadas. Demo y real usan siempre el perfil prudente. Para volver al perfil prudente también en `paper`, pon `RISK_PROFILE=prudente`.

@@ -120,6 +120,19 @@ class Settings:
     github_repo: str = field(default_factory=lambda: _env("GITHUB_REPOSITORY"))
     telegram_token: str = field(default_factory=lambda: _env("TELEGRAM_BOT_TOKEN"))
     telegram_chat: str = field(default_factory=lambda: _env("TELEGRAM_CHAT_ID"))
+    # Perfil de riesgo: "agresivo" solo se aplica al libro simulado (paper).
+    # Demo y real siempre usan el perfil prudente.
+    risk_profile: str = field(default_factory=lambda: _env("RISK_PROFILE", "agresivo").lower())
+
+    def __post_init__(self):
+        if self.aggressive:
+            self.max_stop_pct = 12.0
+            self.max_trades_per_week = 6
+            self.cooldown_days_after_loss = 1
+
+    @property
+    def aggressive(self) -> bool:
+        return self.mode == "paper" and self.risk_profile == "agresivo"
 
     @property
     def is_real(self) -> bool:
