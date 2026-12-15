@@ -1,0 +1,51 @@
+<section class="section section--surface" {{ section.shopify_attributes }}>
+  <div class="container">
+    <h2 class="section__title">{{ section.settings.heading | escape }}</h2>
+    <div class="grid grid--collections">
+      {%- for block in section.blocks -%}
+        {%- assign c = block.settings.collection -%}
+        <a class="collection-tile" href="{{ c.url | default: routes.collections_url }}" {{ block.shopify_attributes }}>
+          <div class="collection-tile__media">
+            {%- if c.featured_image -%}
+              {{ c.featured_image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 990px) 25vw, 50vw', loading: 'lazy', alt: c.title }}
+            {%- else -%}
+              {{ 'collection-' | append: forloop.index | placeholder_svg_tag: 'placeholder' }}
+            {%- endif -%}
+          </div>
+          <span class="collection-tile__title">{{ c.title | default: block.settings.fallback_title | escape }}</span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Lista de colecciones",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "¿Qué necesitas?" }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Colección",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Colección" },
+        { "type": "text", "id": "fallback_title", "label": "Título si no hay colección", "default": "Colección" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lista de colecciones",
+      "blocks": [
+        { "type": "collection", "settings": { "fallback_title": "Descanso" } },
+        { "type": "collection", "settings": { "fallback_title": "Casa limpia" } },
+        { "type": "collection", "settings": { "fallback_title": "Juego" } },
+        { "type": "collection", "settings": { "fallback_title": "Paseo" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,43 @@
+<section class="hero{% if section.settings.image != blank %} hero--image{% endif %}" {{ section.shopify_attributes }}>
+  {%- if section.settings.image != blank -%}
+    <div class="hero__media">
+      {{
+        section.settings.image
+        | image_url: width: 2000
+        | image_tag:
+          widths: '600, 900, 1200, 1600, 2000',
+          sizes: '100vw',
+          fetchpriority: 'high',
+          loading: 'eager',
+          alt: section.settings.image.alt | default: ''
+      }}
+    </div>
+  {%- endif -%}
+  <div class="container hero__content">
+    {%- if section.settings.eyebrow != blank -%}
+      <p class="eyebrow">{{ section.settings.eyebrow | escape }}</p>
+    {%- endif -%}
+    <h2 class="hero__title">{{ section.settings.heading | escape }}</h2>
+    {%- if section.settings.text != blank -%}
+      <div class="hero__text rte">{{ section.settings.text }}</div>
+    {%- endif -%}
+    {%- if section.settings.button_label != blank -%}
+      <a class="button" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label | escape }}</a>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Portada",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Imagen de fondo" },
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Para perros y gatos de ciudad" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Menos pelo en el sofá, más ronroneos." },
+    { "type": "richtext", "id": "text", "label": "Texto", "default": "<p>Pocos productos, bien elegidos, para que la vida con tu animal en un piso sea más fácil.</p>" },
+    { "type": "text", "id": "button_label", "label": "Texto del botón", "default": "Ver productos" },
+    { "type": "url", "id": "button_link", "label": "Enlace del botón" }
+  ],
+  "presets": [{ "name": "Portada" }]
+}
+{% endschema %}

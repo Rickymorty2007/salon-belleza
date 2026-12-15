@@ -1,0 +1,21 @@
+{
+  "type": "footer",
+  "name": "Pie de página",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "help": {
+          "type": "menu",
+          "settings": { "heading": "Ayuda", "menu": "footer" }
+        }
+      },
+      "block_order": ["help"],
+      "settings": {
+        "text": "<p>Accesorios prácticos para perros y gatos que viven en ciudad.</p>",
+        "show_payment_icons": true
+      }
+    }
+  },
+  "order": ["footer"]
+}

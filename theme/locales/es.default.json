@@ -1,0 +1,94 @@
+{
+  "accessibility": {
+    "skip_to_content": "Saltar al contenido"
+  },
+  "general": {
+    "main_navigation": "Navegación principal",
+    "menu": "Menú",
+    "page": "Página {{ page }}",
+    "pagination": "Paginación",
+    "search": "Buscar",
+    "tagged_with": "Etiquetado como «{{ tags }}»",
+    "view_all": "Ver todo"
+  },
+  "blog": {
+    "back": "Volver al blog"
+  },
+  "cart": {
+    "title": "Cesta",
+    "checkout": "Finalizar compra",
+    "continue": "Seguir comprando",
+    "empty": "Tu cesta está vacía.",
+    "remove": "Quitar",
+    "subtotal": "Subtotal",
+    "update": "Actualizar cesta",
+    "legal_html": "Al finalizar la compra aceptas las <a href=\"{{ terms }}\">condiciones de venta</a>. Tienes 14 días para desistir: consulta la <a href=\"{{ refund }}\">política de devoluciones</a>."
+  },
+  "collections": {
+    "all_title": "Colecciones",
+    "apply": "Aplicar",
+    "empty": "Todavía no hay productos en esta colección.",
+    "sort_by": "Ordenar por"
+  },
+  "contact": {
+    "name": "Nombre",
+    "email": "Email",
+    "order": "Número de pedido (opcional)",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "success": "Gracias. Hemos recibido tu mensaje y te responderemos lo antes posible.",
+    "consent_html": "He leído la <a href=\"{{ url }}\">política de privacidad</a> y acepto que usen mis datos para responder a mi consulta."
+  },
+  "footer": {
+    "legal": "Legal",
+    "payment_methods": "Métodos de pago"
+  },
+  "newsletter": {
+    "button": "Suscribirme",
+    "label": "Tu email",
+    "success": "¡Listo! Revisa tu correo.",
+    "consent_html": "Al suscribirte aceptas recibir emails comerciales. Puedes darte de baja en cada email. Más información en la <a href=\"{{ url }}\">política de privacidad</a>."
+  },
+  "not_found": {
+    "title": "No encontramos esta página",
+    "text": "Puede que el enlace haya cambiado. Prueba a buscar o vuelve a la tienda."
+  },
+  "password": {
+    "enter": "Entrar con contraseña",
+    "label": "Contraseña",
+    "title": "Abrimos pronto"
+  },
+  "products": {
+    "add_to_cart": "Añadir a la cesta",
+    "adding": "Añadiendo…",
+    "added": "Añadido a la cesta",
+    "error": "No se ha podido añadir. Inténtalo de nuevo.",
+    "unavailable": "No disponible",
+    "on_sale": "Oferta",
+    "placeholder_title": "Producto de ejemplo",
+    "quantity": "Cantidad",
+    "sold_out": "Agotado",
+    "swipe_hint": {
+      "one": "{{ count }} imagen",
+      "other": "Desliza para ver las {{ count }} imágenes"
+    },
+    "price": {
+      "from": "Desde {{ price }}",
+      "regular": "Precio habitual",
+      "tax_included": "IVA incluido"
+    },
+    "safety": {
+      "eu_responsible": "Responsable en la UE",
+      "manufacturer": "Fabricante",
+      "materials": "Materiales"
+    }
+  },
+  "search": {
+    "placeholder": "¿Qué buscas?",
+    "title": "Buscar",
+    "results_count": {
+      "one": "{{ count }} resultado para «{{ terms }}»",
+      "other": "{{ count }} resultados para «{{ terms }}»"
+    }
+  }
+}

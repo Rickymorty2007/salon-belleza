@@ -1,0 +1,44 @@
+<section class="section" {{ section.shopify_attributes }}>
+  <div class="container container--narrow">
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    {%- if page.content != blank -%}
+      <div class="rte">{{ page.content }}</div>
+    {%- endif -%}
+
+    {%- form 'contact', class: 'contact-form', id: 'contact-form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="form-message form-message--ok" role="status">{{ 'contact.success' | t }}</p>
+      {%- elsif form.errors -%}
+        <p class="form-message form-message--error" role="alert">{{ form.errors | default_errors }}</p>
+      {%- endif -%}
+
+      <div class="field">
+        <label for="ContactName">{{ 'contact.name' | t }}</label>
+        <input id="ContactName" type="text" name="contact[name]" autocomplete="name" value="{{ form.name }}" required>
+      </div>
+      <div class="field">
+        <label for="ContactEmail">{{ 'contact.email' | t }}</label>
+        <input id="ContactEmail" type="email" name="contact[email]" autocomplete="email" value="{{ form.email }}" required>
+      </div>
+      <div class="field">
+        <label for="ContactOrder">{{ 'contact.order' | t }}</label>
+        <input id="ContactOrder" type="text" name="contact[pedido]" value="{{ form.pedido }}">
+      </div>
+      <div class="field">
+        <label for="ContactBody">{{ 'contact.message' | t }}</label>
+        <textarea id="ContactBody" name="contact[body]" rows="6" required>{{ form.body }}</textarea>
+      </div>
+      <div class="field field--check">
+        <input id="ContactConsent" type="checkbox" name="contact[acepta_privacidad]" value="sí" required>
+        <label for="ContactConsent">{{ 'contact.consent_html' | t: url: shop.privacy_policy.url }}</label>
+      </div>
+      <button type="submit" class="button">{{ 'contact.send' | t }}</button>
+    {%- endform -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Formulario de contacto"
+}
+{% endschema %}

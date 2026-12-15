@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title"
+        },
+        "price": {
+          "type": "price"
+        },
+        "note": {
+          "type": "text",
+          "settings": {
+            "text": "Envío con seguimiento · 14 días para devolver"
+          }
+        },
+        "buy": {
+          "type": "buy_buttons"
+        },
+        "desc": {
+          "type": "description"
+        },
+        "safety": {
+          "type": "safety",
+          "settings": {
+            "heading": "Seguridad y fabricante"
+          }
+        },
+        "shipping": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Envío y devoluciones",
+            "content": "<p>Plazo de entrega indicado en la descripción del producto. Te enviamos el número de seguimiento por email. Tienes 14 días naturales desde la entrega para desistir de la compra; consulta la política de devoluciones.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "note",
+        "buy",
+        "desc",
+        "safety",
+        "shipping"
+      ],
+      "settings": {}
+    },
+    "benefits": {
+      "type": "benefits",
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "truck",
+            "title": "Envío con seguimiento",
+            "text": "<p>Te mandamos el número de seguimiento por email.</p>"
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "return",
+            "title": "14 días para devolver",
+            "text": "<p>Desde que recibes el pedido.</p>"
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "chat",
+            "title": "Te respondemos",
+            "text": "<p>Escríbenos desde la página de contacto.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {
+        "heading": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "benefits"
+  ]
+}

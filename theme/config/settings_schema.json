@@ -1,0 +1,49 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Huella Urbana",
+    "theme_version": "0.1.0",
+    "theme_author": "Huella Urbana",
+    "theme_documentation_url": "https://github.com/Rickymorty2007/salon-belleza",
+    "theme_support_url": "https://github.com/Rickymorty2007/salon-belleza"
+  },
+  {
+    "name": "Colores",
+    "settings": [
+      { "type": "color", "id": "color_background", "label": "Fondo", "default": "#FBF6EF" },
+      { "type": "color", "id": "color_text", "label": "Texto", "default": "#2B2A28" },
+      { "type": "color", "id": "color_primary", "label": "Principal (botones)", "default": "#B9512E" },
+      { "type": "color", "id": "color_secondary", "label": "Secundario", "default": "#5E7A61" },
+      { "type": "color", "id": "color_surface", "label": "Superficies", "default": "#EADCC8" }
+    ]
+  },
+  {
+    "name": "Tipografía",
+    "settings": [
+      { "type": "font_picker", "id": "font_heading", "label": "Títulos", "default": "fraunces_n4" },
+      { "type": "font_picker", "id": "font_body", "label": "Texto", "default": "dm_sans_n4" }
+    ]
+  },
+  {
+    "name": "Marca",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo (si no se sube, se usa el logo SVG del tema)" },
+      { "type": "range", "id": "logo_width", "label": "Ancho del logo", "min": 80, "max": 260, "step": 10, "unit": "px", "default": 150 },
+      { "type": "image_picker", "id": "favicon", "label": "Favicon (32 × 32 px)" }
+    ]
+  },
+  {
+    "name": "Redes sociales",
+    "settings": [
+      { "type": "text", "id": "social_instagram", "label": "Instagram (URL)" },
+      { "type": "text", "id": "social_tiktok", "label": "TikTok (URL)" },
+      { "type": "text", "id": "social_pinterest", "label": "Pinterest (URL)" }
+    ]
+  },
+  {
+    "name": "Cesta",
+    "settings": [
+      { "type": "text", "id": "free_shipping_note", "label": "Nota de envío en la cesta", "default": "Los gastos de envío se calculan en el siguiente paso." }
+    ]
+  }
+]
