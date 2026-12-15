@@ -5,7 +5,8 @@ import math
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from .config import ALLOW_DERIVATIVES, ALLOW_LEVERAGE, ALLOW_SHORT, HARD_CAP_EUR, Instrument, Settings
+from .config import (ALLOW_DERIVATIVES, ALLOW_LEVERAGE, ALLOW_SHORT, HARD_CAP_EUR, INITIAL_CAPITAL_EUR,
+                     KILL_SWITCH_FRACTION, PAPER_CAPITAL_EUR, Instrument, Settings)
 
 # Diferencial (spread) completo estimado, en %, por tipo de activo líquido.
 SPREAD_PCT = {"etf": 0.10, "stock": 0.10, "commodity": 0.15, "crypto": 0.20, "forex": 0.02}
@@ -78,15 +79,18 @@ class RiskManager:
     def plan_entry(self, inst: Instrument, price: float, eur_rate: float, atr_value: float,
                    available_eur: float, equity_eur: float, open_positions: int,
                    trades_last_week: int, last_loss_at: str | None, expected_edge_pct: float,
-                   data_age_days: float) -> EntryPlan:
+                   data_age_days: float, capital_eur: float = INITIAL_CAPITAL_EUR) -> EntryPlan:
         """Calcula y valida una compra. `price` en divisa del activo; eur_rate = EUR por unidad."""
         r: list[str] = []
         if inst.vehicle == "cfd_only":
             r.append("solo negociable con derivados/CFD (prohibido)")
         if open_positions > 0:
             r.append("ya hay una posición abierta (capital insuficiente para diversificar)")
-        if equity_eur < self.s.kill_switch_equity_eur:
-            r.append(f"interruptor de seguridad: capital {equity_eur:.3f} € < {self.s.kill_switch_equity_eur} €")
+        # capital_eur > 1 € solo se admite en el libro simulado (paper)
+        cap = min(capital_eur, PAPER_CAPITAL_EUR) if capital_eur > HARD_CAP_EUR else capital_eur
+        kill = cap * KILL_SWITCH_FRACTION
+        if equity_eur < kill:
+            r.append(f"interruptor de seguridad: capital {equity_eur:.3f} € < {kill:.2f} €")
         if trades_last_week >= self.s.max_trades_per_week:
             r.append("límite semanal de operaciones alcanzado (control de costes)")
         if last_loss_at:
@@ -97,7 +101,7 @@ class RiskManager:
             r.append(f"datos desactualizados ({data_age_days:.0f} días)")
 
         # Presupuesto: nunca más del límite duro ni del efectivo del propio agente.
-        budget = max(0.0, min(available_eur, HARD_CAP_EUR + max(0.0, equity_eur - HARD_CAP_EUR)))
+        budget = max(0.0, min(available_eur, cap + max(0.0, equity_eur - cap)))
         rt_pct = round_trip_pct(inst, self.s)
         # El diferencial va implícito en el precio de ejecución (lo acota el precio límite);
         # del presupuesto solo se reservan los cargos explícitos: cambio de divisa e impuestos.

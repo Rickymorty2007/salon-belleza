@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
 
-from .config import INITIAL_CAPITAL_EUR
+from .config import capital_for
 from .database import Database, now_iso
 
 
@@ -28,7 +28,7 @@ class PortfolioManager:
 
     def cash(self) -> float:
         invested = sum(p["entry_value_eur"] + p["entry_fees_eur"] for p in self.open_positions())
-        return INITIAL_CAPITAL_EUR + self.realized_pnl() - invested
+        return capital_for(self.mode) + self.realized_pnl() - invested
 
     def equity(self, prices_eur: dict[str, float]) -> tuple[float, float]:
         pos_value = sum(p["quantity"] * prices_eur.get(p["symbol"], p["entry_price"])
