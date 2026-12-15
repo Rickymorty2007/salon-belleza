@@ -1,6 +1,6 @@
 ---
 name: web
-description: Prompts guardados por el usuario para diseñar, programar y mejorar páginas web (dirección creativa, dirección artística, revisión anti-IA, hero, tipografía, animaciones, fotografía, auditoría UX, responsive y los que se vayan añadiendo). Usar cuando el usuario escriba /web o pida «usa el prompt de …», «aplica el skill web» o una tarea de página web que corresponda a uno de estos prompts.
+description: Prompts guardados por el usuario para diseñar, programar y mejorar páginas web (dirección creativa, dirección artística, revisión anti-IA, hero, tipografía, animaciones, fotografía, auditoría UX, responsive, crítica externa y los que se vayan añadiendo). Usar cuando el usuario escriba /web o pida «usa el prompt de …», «aplica el skill web» o una tarea de página web que corresponda a uno de estos prompts.
 ---
 
 # Skill «web»: prompts para páginas web
@@ -20,5 +20,6 @@ Si no queda claro a qué web o proyecto aplicarlo, pregúntalo antes de empezar.
 | 7 | Fotografía y dirección de imagen | `prompts/07-fotografia.md` | Elegir, encuadrar y tratar las imágenes con criterio editorial, o detectar qué fotos faltan |
 | 8 | Auditoría UX y conversión | `prompts/08-auditoria-ux-conversion.md` | Auditar navegación, jerarquía, accesibilidad, CTA y fricciones, y proponer mejoras concretas |
 | 9 | Revisión responsive | `prompts/09-responsive.md` | Revisar y corregir la web en escritorio grande, portátil, tablet, móvil y móvil pequeño |
+| 10 | Crítica externa y corrección | `prompts/10-critica-externa.md` | Puntuar la web del 1 al 10 en 11 criterios, detectar los 5 problemas visuales principales y **corregirlos en el código** |
 
 <!-- Para añadir uno nuevo: crear prompts/NN-nombre.md y añadir su fila a la tabla. -->
