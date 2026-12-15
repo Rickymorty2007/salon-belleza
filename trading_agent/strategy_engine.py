@@ -130,7 +130,8 @@ def _trades(pos: pd.Series, net: pd.Series) -> list[float]:
 
 
 def backtest(df: pd.DataFrame, name: str, cost_per_side: float, test_days: int = 500,
-             folds: int = 4, n_candidates: int = len(STRATEGIES)) -> BacktestResult:
+             folds: int = 4, n_candidates: int = len(STRATEGIES),
+             aggressive: bool = False) -> BacktestResult:
     signal = STRATEGIES[name](df).fillna(0.0).clip(0, 1)
     pos = signal.shift(1).fillna(0.0)               # se opera al periodo siguiente
     ret = df["close"].pct_change().fillna(0.0)
@@ -160,14 +161,16 @@ def backtest(df: pd.DataFrame, name: str, cost_per_side: float, test_days: int =
     reasons = []
     if res.trades < (1 if name == "mantener_sobre_sma200" else 4):
         reasons.append("pocas operaciones")
-    if pos_folds < math.ceil(folds * 0.75):
+    # Perfil agresivo (solo simulado): umbrales más laxos, más operaciones y caídas mayores
+    min_folds, min_sharpe, max_dd = (0.5, 0.0, -0.45) if aggressive else (0.75, 0.2, -0.30)
+    if pos_folds < math.ceil(folds * min_folds):
         reasons.append(f"solo {pos_folds}/{folds} tramos positivos")
-    if adj_sharpe <= 0.2:
+    if adj_sharpe <= min_sharpe:
         reasons.append(f"Sharpe penalizado {adj_sharpe:.2f} insuficiente")
     if res.avg_trade <= 2 * cost_per_side * 2:
         reasons.append("ventaja por operación no cubre costes con margen")
-    if mdd < -0.30:
-        reasons.append("caída máxima > 30 %")
+    if mdd < max_dd:
+        reasons.append(f"caída máxima > {abs(max_dd):.0%}")
     res.qualified = not reasons
     res.score = adj_sharpe * (1 + mdd) if res.qualified else -math.inf
     res.notes = "; ".join(reasons) if reasons else f"válida (Sharpe penalizado {adj_sharpe:.2f})"
@@ -175,11 +178,12 @@ def backtest(df: pd.DataFrame, name: str, cost_per_side: float, test_days: int =
 
 
 def evaluate_all(df: pd.DataFrame, cost_per_side: float,
-                 blocked: set[str] | frozenset = frozenset()) -> list[BacktestResult]:
+                 blocked: set[str] | frozenset = frozenset(),
+                 aggressive: bool = False) -> list[BacktestResult]:
     out = []
     for name in STRATEGIES:
         try:
-            r = backtest(df, name, cost_per_side)
+            r = backtest(df, name, cost_per_side, aggressive=aggressive)
             if name in blocked and r.qualified:
                 r.qualified, r.score = False, -math.inf
                 r.notes = "el laboratorio no encuentra ventaja real (20 años, prueba de azar)"

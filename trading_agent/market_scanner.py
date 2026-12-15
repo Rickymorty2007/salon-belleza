@@ -66,7 +66,8 @@ def scan(broker, settings: Settings, budget: float, universe: list[Instrument] |
             price = snap["close"]
             age = (datetime.now(timezone.utc) - df.index[-1].to_pydatetime()).total_seconds() / 86400
             rt = round_trip_pct(inst, settings)
-            bt = se.evaluate_all(df, cost_per_side=rt / 200, blocked=blocked)
+            bt = se.evaluate_all(df, cost_per_side=rt / 200, blocked=blocked,
+                                  aggressive=settings.aggressive)
             best = se.best_strategy(bt)
             ok, why, ticker = _feasibility(inst, broker, kraken_rules, price * rate, budget, settings)
             results.append({
