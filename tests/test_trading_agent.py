@@ -155,3 +155,30 @@ def test_real_cap_stays_one_euro():
     assert live.max_total_outlay_eur <= 1.0 + 1e-9
     paper = rm.plan_entry(inst, 100.0, 1.0, 2.0, 50.0, 10.0, 0, 0, None, 10.0, 0, capital_for("paper"))
     assert 9.0 < paper.max_total_outlay_eur <= 10.0 + 1e-9
+
+
+def test_research_lab_offline(tmp_path):
+    import json
+    import numpy as np
+    import pandas as pd
+    from trading_agent import research_lab as rl
+
+    def fake(sym):
+        rng = np.random.default_rng(abs(hash(sym)) % 1000)
+        idx = pd.bdate_range("2015-01-01", periods=1500, tz="UTC")
+        close = 100 * np.exp(np.cumsum(rng.normal(0.0003, 0.01, len(idx))))
+        return pd.DataFrame({"open": close, "high": close * 1.01, "low": close * 0.99,
+                             "close": close, "volume": 1e6}, index=idx)
+
+    syms = [(f"A{i}", "stock") for i in range(6)]
+    f = rl.run(tmp_path / "lab", symbols=syms, loader=fake)
+    assert f["assets_studied"] == 6
+    assert set(f["strategies"]) == set(rl.se.STRATEGIES)
+    assert (tmp_path / "lab" / "LAB.md").exists()
+    # Las estrategias marcadas sin evidencia quedan bloqueadas en el motor
+    data = json.loads((tmp_path / "lab" / "findings.json").read_text())
+    data["strategies"]["momentum_roc"]["verdict"] = "sin_evidencia"
+    (tmp_path / "lab" / "findings.json").write_text(json.dumps(data))
+    assert "momentum_roc" in rl.blocked_strategies(tmp_path)
+    res = rl.se.evaluate_all(fake("X"), 0.001, blocked={"momentum_roc"})
+    assert not [r for r in res if r.strategy == "momentum_roc"][0].qualified

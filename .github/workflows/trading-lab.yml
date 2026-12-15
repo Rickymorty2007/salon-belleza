@@ -1,0 +1,51 @@
+name: Laboratorio de trading (aprendizaje semanal)
+
+# Una vez por semana estudia hasta 20 años de datos públicos de ~50 activos
+# y decide qué estrategias tienen ventaja real frente al azar.
+# Solo análisis: nunca opera ni toca dinero. Gratis (GitHub Actions).
+on:
+  schedule:
+    - cron: "41 5 * * 0"   # domingos 05:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trading-agent      # no pisa el estado mientras corre el agente
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar estado
+        run: |
+          mkdir -p state
+          if git fetch --depth=1 origin trading-agent-state 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C state
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-trading.txt
+      - run: pip install -r requirements-trading.txt
+      - name: Investigar
+        run: python -m trading_agent.research_lab state/lab
+      - name: Informe en el resumen
+        if: always()
+        run: '[ -f state/lab/LAB.md ] && cat state/lab/LAB.md >> "$GITHUB_STEP_SUMMARY" || true'
+      - name: Guardar en la rama trading-agent-state
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd state
+          rm -rf cache .git
+          git init -q -b trading-agent-state
+          git add -A
+          git -c user.name="trading-agent" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Laboratorio $(date -u +%FT%TZ)"
+          git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:trading-agent-state

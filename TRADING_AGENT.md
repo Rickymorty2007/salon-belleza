@@ -77,3 +77,10 @@ python -m trading_agent.agent run --mode paper # ciclo completo simulado
 Los resultados pasados de las estrategias no garantizan resultados futuros.
 Con 1 € el objetivo realista es aprender y proteger el capital: incluso un
 año excelente del +20 % serían 20 céntimos.
+
+## Laboratorio (aprendizaje semanal)
+
+`trading_agent/research_lab.py` se ejecuta los domingos con `.github/workflows/trading-lab.yml`.
+Estudia hasta 20 años de datos de unos 50 activos. Cada estrategia se compara con comprar y mantener, año a año, y con 200 versiones aleatorias de sí misma (prueba de azar).
+Las estrategias que no demuestran ventaja (🔴 `sin_evidencia`) dejan de usarse.
+El informe está en `lab/LAB.md`, en la rama `trading-agent-state`. Es solo análisis: nunca opera.

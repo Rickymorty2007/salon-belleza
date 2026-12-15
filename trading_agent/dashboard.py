@@ -40,7 +40,8 @@ def render_markdown(d: dict) -> str:
     conn = d["connection"] or {}
     L += [f"**Modo activo:** {MODE_LABEL.get(d['active_mode'], d['active_mode'])}  ",
           f"**Última actividad:** {lr.get('finished_at') or lr.get('started_at') or '—'} UTC — estado `{lr.get('status', '—')}`  ",
-          f"**Conexión broker:** {'✅' if conn.get('ok') else '❌'} {conn.get('broker', '—')} {conn.get('detail', '')}", ""]
+          f"**Conexión broker:** {'✅' if conn.get('ok') else '❌'} {conn.get('broker', '—')} {conn.get('detail', '')}  ",
+          "**Laboratorio (aprendizaje semanal):** [lab/LAB.md](lab/LAB.md)", ""]
     for mode, m in d["metrics"].items():
         L += [f"## {MODE_LABEL.get(mode, mode)}", "",
               "| Capital inicial | Capital actual | Beneficio/Pérdida | Rentabilidad | Comisiones/costes | Operaciones cerradas | Caída máx. |",
