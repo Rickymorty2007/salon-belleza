@@ -155,3 +155,63 @@ def test_real_cap_stays_one_euro():
     assert live.max_total_outlay_eur <= 1.0 + 1e-9
     paper = rm.plan_entry(inst, 100.0, 1.0, 2.0, 50.0, 10.0, 0, 0, None, 10.0, 0, capital_for("paper"))
     assert 9.0 < paper.max_total_outlay_eur <= 10.0 + 1e-9
+
+
+def test_research_lab_offline(tmp_path):
+    import json
+    import numpy as np
+    import pandas as pd
+    from trading_agent import research_lab as rl
+
+    def fake(sym):
+        rng = np.random.default_rng(abs(hash(sym)) % 1000)
+        idx = pd.bdate_range("2015-01-01", periods=1500, tz="UTC")
+        close = 100 * np.exp(np.cumsum(rng.normal(0.0003, 0.01, len(idx))))
+        return pd.DataFrame({"open": close, "high": close * 1.01, "low": close * 0.99,
+                             "close": close, "volume": 1e6}, index=idx)
+
+    syms = [(f"A{i}", "stock") for i in range(6)]
+    f = rl.run(tmp_path / "lab", symbols=syms, loader=fake)
+    assert f["assets_studied"] == 6
+    assert set(f["strategies"]) == set(rl.se.STRATEGIES)
+    assert (tmp_path / "lab" / "LAB.md").exists()
+    # Las estrategias marcadas sin evidencia quedan bloqueadas en el motor
+    data = json.loads((tmp_path / "lab" / "findings.json").read_text())
+    data["strategies"]["momentum_roc"]["verdict"] = "sin_evidencia"
+    (tmp_path / "lab" / "findings.json").write_text(json.dumps(data))
+    assert "momentum_roc" in rl.blocked_strategies(tmp_path)
+    res = rl.se.evaluate_all(fake("X"), 0.001, blocked={"momentum_roc"})
+    assert not [r for r in res if r.strategy == "momentum_roc"][0].qualified
+
+
+def test_smart_money_offline(tmp_path, monkeypatch):
+    import numpy as np
+    import pandas as pd
+    from trading_agent import smart_money as sm
+
+    class FakeSec:
+        def name_to_ticker(self):
+            return {sm._norm(n): t for n, t in [("APPLE INC", "AAPL"), ("COCA COLA CO", "KO"),
+                                               ("CHEVRON CORP NEW", "CVX"), ("AMERICAN EXPRESS CO", "AXP")]}
+
+        def filings_13f(self, cik):
+            return "BERKSHIRE HATHAWAY INC", [{"acc": "a2", "date": "2025-08-14", "report": "2025-06-30"},
+                                              {"acc": "a1", "date": "2025-05-15", "report": "2025-03-31"}]
+
+        def holdings(self, cik, acc):
+            names = ["APPLE INC", "COCA COLA CO", "AMERICAN EXPRESS CO"] + (["CHEVRON CORP NEW"] if acc == "a2" else [])
+            df = pd.DataFrame({"cusip": names, "name": names, "value": np.arange(len(names), 0, -1.0)})
+            df["weight"] = df["value"] / df["value"].sum()
+            return df
+
+    def loader(t):
+        idx = pd.bdate_range("2025-01-01", "2025-12-31", tz="UTC")
+        return pd.DataFrame({"close": np.linspace(100, 120 if t != "SPY" else 110, len(idx))}, index=idx)
+
+    monkeypatch.setattr(sm, "INVESTORS", {"Buffett": ("0001067983", "BERKSHIRE"), "Otro": ("1", "NOEXISTE")})
+    r = sm.run(tmp_path, client=FakeSec(), loader=loader)
+    inv = r["investors"]["Buffett"]
+    assert inv["new_buys"] == ["CHEVRON CORP NEW"] and inv["top"][0]["ticker"] == "AAPL"
+    assert r["copy_summary"] and r["copy_summary"][0]["copy_total"] > r["copy_summary"][0]["sp500_total"]
+    assert any("Otro" in e for e in r["errors"])  # CIK que no coincide: se omite
+    assert (tmp_path / "SMART_MONEY.md").exists()

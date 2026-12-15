@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 
 from . import market_data as md
 from . import strategy_engine as se
+from . import research_lab
 from . import technical_analysis as ta
 from .config import UNIVERSE, Instrument, Settings
 from .risk_manager import round_trip_pct
@@ -54,6 +55,7 @@ def scan(broker, settings: Settings, budget: float, universe: list[Instrument] |
         except Exception as exc:  # noqa: BLE001
             errors.append(f"kraken reglas: {exc}")
     fx_cache: dict[str, float] = {}
+    blocked = research_lab.blocked_strategies(settings.data_dir)
     for inst in universe:
         try:
             df, source = md.fetch_daily(inst.symbol, inst.kraken_pair)
@@ -64,7 +66,7 @@ def scan(broker, settings: Settings, budget: float, universe: list[Instrument] |
             price = snap["close"]
             age = (datetime.now(timezone.utc) - df.index[-1].to_pydatetime()).total_seconds() / 86400
             rt = round_trip_pct(inst, settings)
-            bt = se.evaluate_all(df, cost_per_side=rt / 200)
+            bt = se.evaluate_all(df, cost_per_side=rt / 200, blocked=blocked)
             best = se.best_strategy(bt)
             ok, why, ticker = _feasibility(inst, broker, kraken_rules, price * rate, budget, settings)
             results.append({

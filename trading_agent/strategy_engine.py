@@ -174,11 +174,16 @@ def backtest(df: pd.DataFrame, name: str, cost_per_side: float, test_days: int =
     return res
 
 
-def evaluate_all(df: pd.DataFrame, cost_per_side: float) -> list[BacktestResult]:
+def evaluate_all(df: pd.DataFrame, cost_per_side: float,
+                 blocked: set[str] | frozenset = frozenset()) -> list[BacktestResult]:
     out = []
     for name in STRATEGIES:
         try:
-            out.append(backtest(df, name, cost_per_side))
+            r = backtest(df, name, cost_per_side)
+            if name in blocked and r.qualified:
+                r.qualified, r.score = False, -math.inf
+                r.notes = "el laboratorio no encuentra ventaja real (20 años, prueba de azar)"
+            out.append(r)
         except Exception as exc:  # noqa: BLE001
             out.append(BacktestResult(name, 0, 0, 0, 0, 0, 0, 0, 0, 0, notes=f"error: {exc}"))
     return sorted(out, key=lambda r: r.score, reverse=True)
