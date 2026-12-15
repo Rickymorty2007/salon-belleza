@@ -34,7 +34,7 @@ from .config import UNIVERSE
 EXTRA = [
     "SPY", "QQQ", "IWM", "EFA", "EEM", "GLD", "TLT", "VNQ", "XLK", "XLF",
     "XLE", "XLV", "XLP", "JNJ", "KO", "PG", "JPM", "XOM", "AMZN", "GOOGL",
-    "BBVA.MC", "TEF.MC", "REP.MC", "MC.PA", "OR.PA", "SIE.DE", "ALV.DE",
+    "REP.MC", "OR.PA", "XOM", "PG", "JNJ",
     "NESN.SW", "^GDAXI", "^STOXX50E",
 ]
 RANDOM_SHIFTS = 200
@@ -45,7 +45,8 @@ MIN_DAYS = 750
 def research_symbols() -> list[tuple[str, str]]:
     base = [(i.symbol, i.asset_class) for i in UNIVERSE if i.vehicle != "cfd_only"]
     seen = {s for s, _ in base}
-    return base + [(s, "stock") for s in EXTRA if s not in seen]
+    extra = [s for s in dict.fromkeys(EXTRA) if s not in seen]
+    return base + [(s, "stock") for s in extra]
 
 
 def _cost(asset_class: str) -> float:

@@ -35,10 +35,14 @@ jobs:
       - run: pip install -r requirements-trading.txt
       - name: Investigar
         run: python -m trading_agent.research_lab state/lab
+      - name: Seguir a los grandes inversores (13F de la SEC)
+        continue-on-error: true
+        run: python -m trading_agent.smart_money state/lab
       - name: Informe en el resumen
         if: always()
-        run: '[ -f state/lab/LAB.md ] && cat state/lab/LAB.md >> "$GITHUB_STEP_SUMMARY" || true'
+        run: 'cat state/lab/LAB.md state/lab/SMART_MONEY.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true'
       - name: Guardar en la rama trading-agent-state
+        if: always()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
