@@ -41,7 +41,7 @@ def render_markdown(d: dict) -> str:
     L += [f"**Modo activo:** {MODE_LABEL.get(d['active_mode'], d['active_mode'])}  ",
           f"**Última actividad:** {lr.get('finished_at') or lr.get('started_at') or '—'} UTC — estado `{lr.get('status', '—')}`  ",
           f"**Conexión broker:** {'✅' if conn.get('ok') else '❌'} {conn.get('broker', '—')} {conn.get('detail', '')}  ",
-          "**Laboratorio (aprendizaje semanal):** [lab/LAB.md](lab/LAB.md) · **Grandes inversores:** [lab/SMART_MONEY.md](lab/SMART_MONEY.md)", ""]
+          "**Laboratorio (aprendizaje semanal):** [lab/LAB.md](lab/LAB.md) · **Grandes inversores:** [lab/SMART_MONEY.md](lab/SMART_MONEY.md) · **Rotación:** [lab/ROTATION.md](lab/ROTATION.md) · **Liga fantasma:** [lab/LEAGUE.md](lab/LEAGUE.md)", ""]
     for mode, m in d["metrics"].items():
         L += [f"## {MODE_LABEL.get(mode, mode)}", "",
               "| Capital inicial | Capital actual | Beneficio/Pérdida | Rentabilidad | Comisiones/costes | Operaciones cerradas | Caída máx. |",

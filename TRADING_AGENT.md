@@ -93,3 +93,12 @@ En modo `paper` el agente usa por defecto `RISK_PROFILE=agresivo`. Con este perf
 - Para validar una estrategia bastan 2 de 4 tramos positivos, con un Sharpe penalizado mayor que 0 y una caída máxima de hasta el 45 %.
 
 Las estrategias bloqueadas por el laboratorio siguen bloqueadas. Demo y real usan siempre el perfil prudente. Para volver al perfil prudente también en `paper`, pon `RISK_PROFILE=prudente`.
+
+## Bots de investigación nuevos (todo simulado)
+- **`rotation_lab`** (domingos, en el laboratorio): prueba la rotación por momentum entre activos (Jegadeesh-Titman, «dual momentum»).
+  - Regla principal, fijada de antemano: cada mes compra los 3 activos con mejor rendimiento en 12-1 meses, siempre que sea positivo.
+  - La compara con el S&P 500, con una cartera equiponderada y con 200 carteras al azar (prueba de suerte).
+  - Las demás variantes solo se muestran como robustez. Escribe `lab/ROTATION.md`.
+- **`shadow_league`** (una vez al día): liga de carteras fantasma con 10 € ficticios cada una, que compiten hacia delante con datos reales.
+  - Compiten: S&P 500, mundo (cuatro activos), rotación y consenso de los grandes inversores.
+  - Es la prueba más honesta, sin riesgo de sobreajuste. Escribe `lab/LEAGUE.md`.

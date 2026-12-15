@@ -55,6 +55,9 @@ jobs:
       - name: Ejecutar agente
         run: python -m trading_agent.agent "${{ github.event.inputs.command || 'run' }}"
 
+      - name: Liga de carteras fantasma (1 vez al día, simulado)
+        continue-on-error: true
+        run: python -m trading_agent.shadow_league state/lab
       - name: Panel en el resumen de la ejecución
         if: always()
         run: |

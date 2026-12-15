@@ -215,3 +215,35 @@ def test_smart_money_offline(tmp_path, monkeypatch):
     assert r["copy_summary"] and r["copy_summary"][0]["copy_total"] > r["copy_summary"][0]["sp500_total"]
     assert any("Otro" in e for e in r["errors"])  # CIK que no coincide: se omite
     assert (tmp_path / "SMART_MONEY.md").exists()
+
+
+def test_rotation_lab_offline(tmp_path):
+    import numpy as np
+    import pandas as pd
+    from trading_agent import rotation_lab as rl
+    rl.RANDOM_RUNS = 10
+    idx = pd.bdate_range("2015-01-01", "2020-12-31")
+    rng = np.random.default_rng(1)
+    syms = [("SPY", "etf")] + [(f"A{i}", "stock") for i in range(8)]
+    data = {s: pd.DataFrame({"close": 100 * np.exp(np.cumsum(rng.normal(0.0004, 0.01, len(idx))))}, index=idx)
+            for s, _ in syms}
+    r = rl.run(tmp_path, symbols=syms, loader=lambda s: data[s])
+    assert r["verdict"] in ("con_evidencia", "dudosa", "sin_evidencia")
+    assert 0 < r["p_value"] <= 1 and len(r["current_picks"]) <= 3
+    assert (tmp_path / "ROTATION.md").exists()
+
+
+def test_shadow_league(tmp_path):
+    import json
+    from trading_agent import shadow_league as sl
+    (tmp_path / "rotation.json").write_text(json.dumps({"current_picks": ["GLD", "QQQ"]}))
+    px = {"SPY": 100.0, "EFA": 50.0, "EEM": 40.0, "GLD": 20.0, "QQQ": 10.0}
+    lg = sl.update(tmp_path, price_of=lambda s: px[s], today="2026-01-01")
+    assert set(lg["teams"]) == {"spy_mantener", "mundo_mantener", "rotacion_momentum"}
+    assert all(t["history"][-1][1] < 10 for t in lg["teams"].values())   # pagó costes
+    px["SPY"] = 110.0
+    (tmp_path / "rotation.json").write_text(json.dumps({"current_picks": ["SPY"]}))
+    lg = sl.update(tmp_path, price_of=lambda s: px[s], today="2026-01-02")
+    assert lg["teams"]["spy_mantener"]["history"][-1][1] > 10.9
+    assert list(lg["teams"]["rotacion_momentum"]["units"]) == ["SPY"]
+    assert sl.update(tmp_path, price_of=lambda s: 1 / 0, today="2026-01-02") is not None  # 1 vez/día

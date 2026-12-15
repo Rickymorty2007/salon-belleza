@@ -38,9 +38,15 @@ jobs:
       - name: Seguir a los grandes inversores (13F de la SEC)
         continue-on-error: true
         run: python -m trading_agent.smart_money state/lab
+      - name: Rotación por momentum entre activos
+        continue-on-error: true
+        run: python -m trading_agent.rotation_lab state/lab
+      - name: Liga de carteras fantasma
+        continue-on-error: true
+        run: python -m trading_agent.shadow_league state/lab
       - name: Informe en el resumen
         if: always()
-        run: 'cat state/lab/LAB.md state/lab/SMART_MONEY.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true'
+        run: 'cat state/lab/LAB.md state/lab/SMART_MONEY.md state/lab/ROTATION.md state/lab/LEAGUE.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true'
       - name: Guardar en la rama trading-agent-state
         if: always()
         env:
