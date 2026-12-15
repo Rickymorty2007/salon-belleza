@@ -14,9 +14,18 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 INITIAL_CAPITAL_EUR = 1.0      # capital inicial
 HARD_CAP_EUR = 1.0             # dinero aportado máximo; nunca se añade más
+# Capital FICTICIO solo para el libro simulado local (paper). No es dinero real
+# y no afecta a demo/live, que siguen limitados a HARD_CAP_EUR.
+PAPER_CAPITAL_EUR = 10.0
+KILL_SWITCH_FRACTION = 0.85    # bajo el 85 % del capital inicial no se abren posiciones
 ALLOW_LEVERAGE = False
 ALLOW_SHORT = False
 ALLOW_DERIVATIVES = False
+
+
+def capital_for(mode: str) -> float:
+    """Capital inicial del libro: 10 € ficticios en paper; 1 € en demo/live."""
+    return PAPER_CAPITAL_EUR if mode == "paper" else INITIAL_CAPITAL_EUR
 
 
 def _env(name: str, default: str = "") -> str:
@@ -91,7 +100,6 @@ class Settings:
     # Riesgo
     max_round_trip_cost_pct: float = 1.0      # nunca pagar >1 % ida+vuelta
     max_stop_pct: float = 8.0                 # stop-loss máximo
-    kill_switch_equity_eur: float = 0.85      # bajo este capital, no se abren posiciones
     max_trades_per_week: int = 3
     cooldown_days_after_loss: int = 3
     max_data_age_days: int = 5

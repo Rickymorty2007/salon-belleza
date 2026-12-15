@@ -114,7 +114,9 @@ def test_full_cycle_paper(tmp_path, monkeypatch):
     assert eq and all(r["cash_eur"] >= -1e-9 for r in eq)
     assert all(r["is_real"] == 0 for r in db.query("SELECT * FROM orders"))
     pos = db.query("SELECT * FROM positions")
-    assert all(p["entry_value_eur"] + p["entry_fees_eur"] <= 1.0 + 1e-9 for p in pos)
+    # paper: 10 € ficticios; cualquier libro no simulado: nunca más de 1 €
+    assert all(p["entry_value_eur"] + p["entry_fees_eur"] <= (10.0 if p["mode"] == "paper" else 1.0) + 1e-9
+               for p in pos)
     assert (tmp_path / "DASHBOARD.md").exists()
 
 
@@ -142,3 +144,14 @@ def test_live_without_authorization_never_orders(tmp_path, monkeypatch):
 
 def test_universe_covers_all_markets():
     assert {i.asset_class for i in UNIVERSE} >= {"stock", "etf", "crypto", "forex", "commodity"}
+
+
+def test_real_cap_stays_one_euro():
+    from trading_agent.config import capital_for
+    assert capital_for("live") == 1.0 and capital_for("demo") == 1.0 and capital_for("paper") == 10.0
+    inst = next(i for i in UNIVERSE if i.symbol == "SXR8.DE")
+    rm = RiskManager(Settings())
+    live = rm.plan_entry(inst, 100.0, 1.0, 2.0, 50.0, 1.0, 0, 0, None, 10.0, 0, capital_for("live"))
+    assert live.max_total_outlay_eur <= 1.0 + 1e-9
+    paper = rm.plan_entry(inst, 100.0, 1.0, 2.0, 50.0, 10.0, 0, 0, None, 10.0, 0, capital_for("paper"))
+    assert 9.0 < paper.max_total_outlay_eur <= 10.0 + 1e-9

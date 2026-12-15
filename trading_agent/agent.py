@@ -25,7 +25,7 @@ from pathlib import Path
 from . import dashboard
 from .alerts import Alerts
 from .broker_connector import BrokerError, PaperBroker, build_broker
-from .config import UNIVERSE, Settings
+from .config import PAPER_CAPITAL_EUR, UNIVERSE, Settings, capital_for
 from .database import Database, now_iso
 from .market_scanner import scan
 from .portfolio_manager import PortfolioManager
@@ -106,7 +106,7 @@ def manage_book(mode: str, broker, scan_res: dict, settings: Settings, db: Datab
             row, inst = rows[sym], INST[sym]
             plan = rm.plan_entry(inst, row["price"], row["eur_rate"], row["atr"], available, equity,
                                  len(open_pos), pm.trades_last_week(), pm.last_loss_at(),
-                                 row["expected_edge_pct"], row["data_age_days"])
+                                 row["expected_edge_pct"], row["data_age_days"], capital_for(mode))
             if plan.ok:
                 chosen = (row, inst, plan)
                 break
@@ -153,7 +153,12 @@ def run(settings: Settings) -> int:
         if len(scan_res["errors"]) > len(UNIVERSE) // 2:
             alerts.error("fuentes de datos", f"{len(scan_res['errors'])} fuentes fallaron: " + "; ".join(scan_res["errors"][:5]))
 
-        # Libro simulado siempre activo
+        # Libro simulado siempre activo (10 € ficticios). Si cambia el capital
+        # ficticio, se reinicia SOLO el historial simulado local.
+        if db.get("paper_capital") != PAPER_CAPITAL_EUR:
+            for t in ("positions", "equity", "orders", "decisions"):
+                db.execute(f"DELETE FROM {t} WHERE mode='paper'")
+            db.set("paper_capital", PAPER_CAPITAL_EUR)
         notes += manage_book("paper", PaperBroker(), scan_res, settings, db, alerts, True, None)
 
         if settings.mode in ("demo", "live") and broker is not None:
@@ -191,7 +196,7 @@ def format_proposal(prop: dict) -> str:
             f"- Costes de compra estimados: {c.get('total_eur', 0):.4f} € (comisión {c.get('comision_eur', 0)} €, "
             f"diferencial {c.get('diferencial_eur', 0)} €, divisa {c.get('cambio_divisa_eur', 0)} €, impuestos {c.get('impuestos_eur', 0)} €)\n"
             f"- Coste ida y vuelta estimado: {p['round_trip_cost_eur']:.4f} €\n"
-            f"- DESEMBOLSO MÁXIMO: {p['max_total_outlay_eur']:.4f} € (nunca más de 1 €)\n"
+            f"- DESEMBOLSO MÁXIMO: {p['max_total_outlay_eur']:.4f} € (dinero real: nunca más de 1 €)\n"
             f"- Stop-loss: {p['stop_price']:.4f} / Objetivo: {p['take_profit']:.4f} {r['currency']}")
 
 

@@ -4,6 +4,8 @@ El agente vigila los mercados cada hora en GitHub Actions (gratis, sin
 ordenador encendido), elige estrategias validadas fuera de muestra, calcula
 costes antes de cada orden y **nunca usa más de 1 €** (más lo que haya ganado).
 
+> 🧪 El libro **simulado local** usa **10 € ficticios** (no es dinero real) para que se vean operaciones. La demo y el dinero real siguen limitados a **1 €**.
+
 ## Qué puede y qué no puede operar con 1 € (verificado)
 
 | Mercado | Broker | ¿Viable con 1 €? | Motivo |
