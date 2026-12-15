@@ -1,0 +1,56 @@
+/* HIGUERAL — páginas legales (aviso legal, privacidad, cookies) */
+:root{--noche:#0B1B31;--azul:#0F2440;--crema:#EFE4CC;--papel:#F7F2E8;--laton:#C9A96A;--laton-2:#E2C88F;--tinta:#14202F;--gris:#5E6673;
+  --cond:"Oswald","Arial Narrow",sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif;--pad:clamp(1.25rem,4.5vw,4.5rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 1.02rem/1.7 var(--sans);background:var(--papel);color:var(--tinta);-webkit-font-smoothing:antialiased}
+a{color:var(--azul);text-decoration-color:var(--laton);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--laton);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--laton);color:var(--noche);padding:.6rem 1rem;z-index:300}.skip:focus{left:1rem}
+.cab{background:var(--azul);color:var(--crema);padding:1rem var(--pad);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.cab .marca{display:flex;align-items:center;gap:.8rem;color:var(--crema);text-decoration:none;font:400 1rem var(--cond);letter-spacing:.35em;text-transform:uppercase}
+.cab .marca img{width:34px;height:auto}
+.cab nav{display:flex;gap:1.6rem;font:400 .74rem var(--cond);letter-spacing:.22em;text-transform:uppercase}
+.cab nav a{color:var(--crema);text-decoration:none}.cab nav a:hover{color:var(--laton-2)}
+.portada{background:var(--azul);color:var(--crema);padding:clamp(3rem,8vw,6rem) var(--pad) clamp(2.5rem,6vw,4rem);border-top:1px solid rgba(201,169,106,.25)}
+.portada .cap{font:400 .74rem var(--cond);letter-spacing:.32em;text-transform:uppercase;color:var(--laton-2)}
+.portada h1{font:400 clamp(2.6rem,7vw,5rem)/1 var(--cond);text-transform:uppercase;margin:.8rem 0 1rem}
+.portada h1 em{font:italic 400 1em var(--serif);text-transform:none;color:var(--laton-2)}
+.portada p{max-width:62ch;color:rgba(239,228,204,.85)}
+.doc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding:clamp(3rem,7vw,5rem) var(--pad);max-width:1200px}
+.indice{position:sticky;top:1.5rem;align-self:start;font-size:.9rem}
+.indice strong{display:block;font:400 .72rem var(--cond);letter-spacing:.28em;text-transform:uppercase;color:var(--laton);margin-bottom:.8rem}
+.indice ol{list-style:none;border-left:1px solid rgba(20,32,47,.15)}
+.indice li a{display:block;padding:.3rem 0 .3rem 1rem;color:var(--gris);text-decoration:none}
+.indice li a:hover{color:var(--azul)}
+.texto{max-width:72ch}
+.texto h2{font:400 clamp(1.6rem,2.6vw,2.1rem)/1.15 var(--serif);margin:3rem 0 1rem;scroll-margin-top:1.5rem}
+.texto h2:first-child{margin-top:0}
+.texto h3{font:400 .8rem var(--cond);letter-spacing:.22em;text-transform:uppercase;color:var(--azul);margin:1.8rem 0 .6rem}
+.texto p,.texto ul,.texto ol{margin-bottom:1rem}
+.texto ul,.texto ol{padding-left:1.3rem}
+.texto li{margin-bottom:.35rem}
+.texto strong{font-weight:500}
+.ficha{background:var(--crema);padding:1.4rem 1.6rem;margin:1.2rem 0 1.6rem;border-left:2px solid var(--laton)}
+.ficha dl{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:.45rem 1.4rem}
+.ficha dd{min-width:0;overflow-wrap:anywhere}
+.ficha dt{font:400 .72rem var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--gris);padding-top:.25rem}
+.tabla{overflow-x:auto;margin:1rem 0 1.6rem}
+.tabla table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+.tabla th{font:400 .7rem var(--cond);letter-spacing:.16em;text-transform:uppercase;text-align:left;color:var(--gris);border-bottom:1px solid var(--laton);padding:.6rem .7rem .6rem 0}
+.tabla td{border-bottom:1px solid rgba(20,32,47,.12);padding:.75rem .7rem .75rem 0;vertical-align:top}
+mark.falta{background:#FBE7B5;color:#5A3D00;padding:.05em .35em;border-radius:2px;font-weight:400;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.aviso-falta{background:#FFF6DE;border:1px dashed #C9A96A;padding:1rem 1.2rem;margin-bottom:2rem;font-size:.92rem}
+.btn{display:inline-block;font:400 .78rem/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;padding:1rem 1.4rem;border:1px solid var(--azul);background:var(--azul);color:var(--crema);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--laton);border-color:var(--laton);color:var(--noche)}
+.estado-cookies{margin:1rem 0 1.6rem;padding:1rem 1.2rem;background:var(--crema);font-size:.92rem}
+.actualizado{margin-top:3rem;font-size:.85rem;color:var(--gris)}
+footer{background:var(--azul);color:rgba(239,228,204,.8);padding:3rem var(--pad);text-align:center;font-size:.88rem}
+footer .datos{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem}
+footer a{color:inherit}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.6rem;margin-top:1.4rem}
+footer nav a{color:rgba(239,228,204,.75);text-underline-offset:3px;text-decoration-color:rgba(201,169,106,.5)}
+footer nav a[aria-current]{color:var(--laton-2)}
+footer small{display:block;margin-top:1.4rem;opacity:.55}
+@media (max-width:860px){.ficha dl{grid-template-columns:minmax(0,1fr);gap:.1rem}.ficha dd{margin-bottom:.6rem}.doc{grid-template-columns:minmax(0,1fr)}.indice{position:static}.cab nav a:not(:last-child){display:none}}
+@media print{.cab,.indice,footer,.cc-banner{display:none}.doc{display:block}mark.falta{border:1px solid #999}}
