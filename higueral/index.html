@@ -759,6 +759,16 @@ section[hidden]{display:none!important}
 .num.ve::after{transform:scaleX(1)}
 @media (max-width:600px){.num::after{display:none}}
 @media (prefers-reduced-motion:reduce){.num::after{transform:none}.menu li a{transform:none}.menu .lamas i{transform:none}}
+
+/* v4 — contraste AA (guías conocimiento/04): latón oscuro sobre fondos claros */
+:root{--laton-tx:#80602A;--laton-tit:#93733A}
+h2 em{color:var(--laton-tit)}
+.num,.cinta span b{color:var(--laton-tx)}
+.hero h2 em,.cocteles h2 em,.lugar h2 em,.navidad h2 em,.menu h2 em,footer h2 em,
+.hero .num,.cocteles .num,.lugar .num,.navidad .num,.menu .num,footer .num{color:var(--laton)}
+.vasos:focus-visible,.tira:focus-visible{outline:2px solid var(--laton);outline-offset:4px}
+.opiniones{margin-top:.6rem;font-size:.92rem;color:var(--gris)}
+.opiniones a{color:var(--azul);text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body class="cargando">
@@ -863,7 +873,7 @@ section[hidden]{display:none!important}
         <div class="info"><span class="cap">Producto</span><h3>Gambas</h3><p>Servidas en cerámica tradicional, con todo su sabor.</p></div></article>
     </div>
     <div class="pie">
-      <span>Opciones veganas disponibles. Consulta alérgenos con nuestro equipo. <a href="#preguntas">Más preguntas frecuentes</a></span>
+      <span>Opciones veganas disponibles. Información de los 14 alérgenos de cada plato a tu disposición: pídela en sala o por teléfono. <a href="#preguntas">Más preguntas frecuentes</a></span>
       <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Higueral+Restaurante+Calle+Chiapas+4+Las+Rozas" target="_blank" rel="noopener" aria-label="Ver la carta completa de Higueral en Google (se abre en otra pestaña)">Ver la carta completa <span class="fl">↗</span></a>
     </div>
   </section>
@@ -877,7 +887,7 @@ section[hidden]{display:none!important}
         <button class="interruptor" id="interruptor" type="button" aria-pressed="true"><i></i><span class="cap">Luz de lámpara</span></button></div>
       <p class="sube">Cócteles de autor bajo la luz cálida de nuestras lámparas de latón. El plan perfecto para una cena en Las Rozas un sábado, para después de comer o para brindar en estas fiestas. <a href="#reservas">Reserva para la sobremesa</a>.</p>
     </div>
-    <div class="vasos">
+    <div class="vasos" tabindex="0" role="region" aria-label="Cócteles (desliza para ver más)">
       <article class="vaso sube" data-tilt><figure class="marco"><img src="img/coctel-pecado-rojo-higueral.webp" alt="Cóctel Pecado Rojo de Higueral con fresa y espiral de lima" loading="lazy" width="1000" height="1177"></figure>
         <h3>Pecado Rojo</h3><p>Intenso y refrescante. El cóctel para brindar estas fiestas.</p><span class="gota"></span></article>
       <article class="vaso sube" data-tilt><figure class="marco"><img src="img/coctel-sour-higueral.webp" alt="Sour de la casa de Higueral con naranja deshidratada" loading="lazy" width="1000" height="1056"></figure>
@@ -895,7 +905,7 @@ section[hidden]{display:none!important}
       <ul class="sube"><li>Terraza</li><li>Opciones veganas</li><li>Wi-Fi</li></ul>
     </div>
     <p class="intro-lugar sube">Fachada azul con toldo de rayas, comedor de manteles blancos, lámparas de latón y un salón con celosía dorada: un restaurante en Las Rozas de Madrid para comer, cenar y celebrar. <a href="#donde">Cómo llegar y horario</a>.</p>
-    <div class="tira" id="tira">
+    <div class="tira" id="tira" tabindex="0" role="region" aria-label="Fotos del restaurante (desliza para ver más)">
       <figure><div class="marco"><img src="img/fachada-higueral-calle-chiapas-las-rozas.webp" alt="Fachada de Higueral Restaurante en Las Rozas con toldo de rayas y cortina azul" loading="lazy" width="1000" height="972"></div><figcaption>La fachada</figcaption></figure>
       <figure><div class="marco"><img src="img/entrada-higueral-restaurante-las-rozas.webp" alt="Entrada al restaurante Higueral" loading="lazy" width="1000" height="1066"></div><figcaption>Una puerta abierta a nuevos momentos</figcaption></figure>
       <figure><div class="marco"><img src="img/comedor-restaurante-higueral-las-rozas.webp" alt="Comedor principal de Higueral" loading="lazy" width="443" height="338"></div><figcaption>El comedor</figcaption></figure>
@@ -926,6 +936,7 @@ section[hidden]{display:none!important}
       <p class="sube">Reserva mesa en Higueral para comer o cenar en Las Rozas. La forma más rápida es llamarnos. Si lo prefieres, prepara tu reserva aquí y envíanosla por teléfono o por mensaje de Instagram.</p>
       <a class="telefono sube" href="tel:+34917194721">917 19 47 21</a>
       <p class="otros sube">También por mensaje en <a href="https://ig.me/m/higueral_restaurante" target="_blank" rel="noopener">@higueral_restaurante</a></p>
+      <p class="opiniones sube">¿Ya has venido? <a href="https://www.google.com/maps/search/?api=1&amp;query=Higueral+Restaurante+Calle+Chiapas+4+Las+Rozas" target="_blank" rel="noopener">Lee nuestras opiniones o deja la tuya en Google</a>.</p>
     </div>
     <form class="ficha sube" id="ficha" aria-label="Preparar reserva">
       <h3>Prepara tu reserva</h3>
@@ -984,10 +995,10 @@ section[hidden]{display:none!important}
   <p class="pie-txt">Restaurante de cocina española en Las Rozas de Madrid. Abierto todos los días, comidas y cenas.</p>
   <nav class="pie-nav" aria-label="Secciones"><a href="#cocina">Cocina</a><a href="#carta">Carta</a><a href="#cocteles">Coctelería</a><a href="#lugar">El restaurante</a><a href="#reservas">Reservas</a><a href="#donde">Ubicación y horario</a><a href="#preguntas">Preguntas frecuentes</a></nav>
   <div class="lineas">
-    <a href="#donde">C/ Chiapas 4, Local 1 · 28231 Las Rozas de Madrid</a>
+    <a href="#donde">Calle Chiapas, 4, Local 1 · 28231 Las Rozas de Madrid</a>
     <a href="tel:+34917194721">917 19 47 21</a>
     <a href="https://www.instagram.com/higueral_restaurante/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Higueral+Restaurante+Calle+Chiapas+4+Las+Rozas" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Higueral+Restaurante+Calle+Chiapas+4+Las+Rozas" target="_blank" rel="noopener">Opiniones en Google</a>
   </div>
   <nav class="pie-legal" aria-label="Información legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a><a href="cookies.html" data-cookies role="button">Configurar cookies</a></nav>
   <small>© Higueral Restaurante · Las Rozas de Madrid</small>
@@ -1032,7 +1043,7 @@ function arranca(){
 // Recordar la intro solo si se han aceptado las cookies de preferencias.
 let vista = false; try { if (window.HigueralConsent && HigueralConsent.permitido('preferencias')) { vista = !!sessionStorage.getItem('higueral-intro'); sessionStorage.setItem('higueral-intro','1'); } } catch {}
 if (reduce || vista) { intro.remove(); document.body.classList.remove('cargando'); document.body.classList.add('listo'); }
-else { const t0 = performance.now(); addEventListener('load', ()=>setTimeout(arranca, Math.max(0, 1350 - (performance.now()-t0)))); setTimeout(arranca, 2600); }
+else { const t0 = performance.now(); addEventListener('load', ()=>setTimeout(arranca, Math.max(0, 1100 - (performance.now()-t0)))); setTimeout(arranca, 2200); }
 
 /* lema palabra a palabra */
 const lema = $('#lema');

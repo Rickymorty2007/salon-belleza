@@ -24,3 +24,14 @@ Ver `LEGAL-PENDIENTE.md`: qué datos faltan (en amarillo en `aviso-legal.html`, 
 - **Navidad:** la sección se oculta sola a partir de `navidadHasta` (en `DATOS`, al final de `index.html`). Cámbiala o pon otra campaña.
 - **Fotos de baja resolución:** comedor, gambas, zamburiñas, lámpara, mesa, salón y cartel de Navidad salen de capturas (180–443 px). Se ven bien gracias a los tamaños ajustados y al grano, pero conviene pedir al restaurante los originales (mínimo 1600 px) y sustituirlos con el mismo nombre.
 - Móvil: menú a pantalla completa con teléfono, horario en vivo e Instagram.
+
+## Versión 4 (revisión con la base de conocimiento, dic. 2026)
+
+- Contraste WCAG 2.2 AA: el latón de los títulos y rótulos sobre fondo claro pasa a un tono más oscuro (`--laton-tit`, `--laton-tx`); en fondos oscuros se mantiene el latón original. axe-core: 0 errores en las 4 páginas (escritorio y móvil).
+- Carruseles de cócteles y fotos, y tablas legales: accesibles con teclado.
+- Enlace a opiniones de Google junto a la reserva y en el pie (pedir reseñas a todos los clientes, nunca a cambio de nada).
+- Dirección escrita igual en toda la web (NAP).
+- Alérgenos: aviso de que la información de los 14 alérgenos está disponible.
+- Intro algo más corta (1,1 s).
+
+Pendiente del restaurante (fuera de la web): carta completa con precios y alérgenos para publicarla en HTML; categoría principal y fotos en el Perfil de Empresa de Google; alta en Bing Places y Apple Business Connect; valorar CoverManager o TheFork con «Reservar con Google».
