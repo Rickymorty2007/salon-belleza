@@ -1,6 +1,6 @@
 ---
 name: web
-description: Prompts guardados por el usuario para diseñar, programar y mejorar páginas web (dirección creativa, dirección artística, revisión anti-IA, hero, tipografía y los que se vayan añadiendo). Usar cuando el usuario escriba /web o pida «usa el prompt de …», «aplica el skill web» o una tarea de página web que corresponda a uno de estos prompts.
+description: Prompts guardados por el usuario para diseñar, programar y mejorar páginas web (dirección creativa, dirección artística, revisión anti-IA, hero, tipografía, animaciones, fotografía y los que se vayan añadiendo). Usar cuando el usuario escriba /web o pida «usa el prompt de …», «aplica el skill web» o una tarea de página web que corresponda a uno de estos prompts.
 ---
 
 # Skill «web»: prompts para páginas web
@@ -16,5 +16,7 @@ Si no queda claro a qué web o proyecto aplicarlo, pregúntalo antes de empezar.
 | 3 | Revisión anti-IA | `prompts/03-revision-anti-ia.md` | Revisar un diseño (propuesto o hecho) y eliminar lo que parezca plantilla o generado por IA |
 | 4 | Hero section | `prompts/04-hero-section.md` | Diseñar o rediseñar la cabecera principal (hero) con impacto y composición original |
 | 5 | Sistema tipográfico | `prompts/05-sistema-tipografico.md` | Definir o rediseñar tipografías, jerarquía H1–párrafo, tamaños con clamp(), interlineado y espaciado |
+| 6 | Animaciones y microinteracciones | `prompts/06-animaciones.md` | Añadir o revisar animaciones de scroll, hover, botones, tipografía e imágenes, respetando prefers-reduced-motion |
+| 7 | Fotografía y dirección de imagen | `prompts/07-fotografia.md` | Elegir, encuadrar y tratar las imágenes con criterio editorial, o detectar qué fotos faltan |
 
 <!-- Para añadir uno nuevo: crear prompts/NN-nombre.md y añadir su fila a la tabla. -->
