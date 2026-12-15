@@ -19,3 +19,8 @@ La sección de Navidad está marcada en el HTML para borrarla cuando pasen las f
 
 ## Legal, privacidad y cookies
 Ver `LEGAL-PENDIENTE.md`: qué datos faltan (en amarillo en `aviso-legal.html`, `privacidad.html` y `cookies.html`) y cómo añadir herramientas futuras sin saltarse el consentimiento.
+
+## Versión 3 (afinado)
+- **Navidad:** la sección se oculta sola a partir de `navidadHasta` (en `DATOS`, al final de `index.html`). Cámbiala o pon otra campaña.
+- **Fotos de baja resolución:** comedor, gambas, zamburiñas, lámpara, mesa, salón y cartel de Navidad salen de capturas (180–443 px). Se ven bien gracias a los tamaños ajustados y al grano, pero conviene pedir al restaurante los originales (mínimo 1600 px) y sustituirlos con el mismo nombre.
+- Móvil: menú a pantalla completa con teléfono, horario en vivo e Instagram.
