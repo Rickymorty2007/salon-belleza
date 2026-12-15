@@ -1,0 +1,65 @@
+{
+  "sections": {
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto tarda el envío?",
+            "answer": "<p>Cada producto indica su plazo en la ficha, según el almacén desde el que sale. Cuando se envía, te mandamos el número de seguimiento por email.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto cuesta el envío?",
+            "answer": "<p>Los gastos de envío se muestran antes de pagar, en el proceso de compra. No hay costes ocultos.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "¿Puedo devolver un producto?",
+            "answer": "<p>Sí. Tienes 14 días naturales desde que lo recibes para desistir de la compra, sin dar explicaciones. Consulta la política de devoluciones para ver cómo hacerlo.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "¿Los productos son seguros para mi animal?",
+            "answer": "<p>Indicamos material, fabricante y advertencias en cada ficha. Úsalos siempre bajo supervisión y retíralos si se rompen. No son productos veterinarios.</p>"
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cómo puedo pagar?",
+            "answer": "<p>Los métodos disponibles aparecen al finalizar la compra. El pago se procesa en la pasarela segura de Shopify; nosotros no vemos los datos de tu tarjeta.</p>"
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "¿Puedo cambiar o cancelar mi pedido?",
+            "answer": "<p>Escríbenos cuanto antes desde la página de contacto con tu número de pedido. Si aún no ha salido, lo cambiamos o cancelamos.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "heading": "Preguntas frecuentes"
+      }
+    }
+  },
+  "order": [
+    "faq"
+  ]
+}

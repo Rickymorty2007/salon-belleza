@@ -1,0 +1,27 @@
+<section class="section" {{ section.shopify_attributes }}>
+  <div class="container">
+    <h1 class="page-title">{{ 'collections.all_title' | t }}</h1>
+    <div class="grid grid--collections">
+      {%- for c in collections -%}
+        {%- unless c.handle == 'frontpage' -%}
+          <a class="collection-tile" href="{{ c.url }}">
+            <div class="collection-tile__media">
+              {%- if c.featured_image -%}
+                {{ c.featured_image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 990px) 25vw, 50vw', loading: 'lazy', alt: c.title }}
+              {%- else -%}
+                {{ 'collection-1' | placeholder_svg_tag: 'placeholder' }}
+              {%- endif -%}
+            </div>
+            <span class="collection-tile__title">{{ c.title | escape }}</span>
+          </a>
+        {%- endunless -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Todas las colecciones"
+}
+{% endschema %}

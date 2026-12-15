@@ -1,0 +1,15 @@
+{
+  "current": "Default",
+  "presets": {
+    "Default": {
+      "color_background": "#FBF6EF",
+      "color_text": "#2B2A28",
+      "color_primary": "#B9512E",
+      "color_secondary": "#5E7A61",
+      "color_surface": "#EADCC8",
+      "font_heading": "fraunces_n4",
+      "font_body": "dm_sans_n4",
+      "logo_width": 150
+    }
+  }
+}

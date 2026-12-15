@@ -1,0 +1,161 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "Para perros y gatos de ciudad",
+        "heading": "Menos pelo en el sofá, más ronroneos.",
+        "text": "<p>Pocos productos, bien elegidos, para que la vida con tu animal en un piso sea más fácil.</p>",
+        "button_label": "Ver productos",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "collections": {
+      "type": "collection-list",
+      "blocks": {
+        "c1": {
+          "type": "collection",
+          "settings": {
+            "collection": "descanso",
+            "fallback_title": "Descanso"
+          }
+        },
+        "c2": {
+          "type": "collection",
+          "settings": {
+            "collection": "casa-limpia",
+            "fallback_title": "Casa limpia"
+          }
+        },
+        "c3": {
+          "type": "collection",
+          "settings": {
+            "collection": "juego",
+            "fallback_title": "Juego"
+          }
+        },
+        "c4": {
+          "type": "collection",
+          "settings": {
+            "collection": "paseo",
+            "fallback_title": "Paseo"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "settings": {
+        "heading": "¿Qué necesitas?"
+      }
+    },
+    "featured": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "Lo más útil en casa",
+        "collection": "all",
+        "products_to_show": 4
+      }
+    },
+    "benefits": {
+      "type": "benefits",
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "truck",
+            "title": "Envío con seguimiento",
+            "text": "<p>Sale desde Europa y te mandamos el número de seguimiento por email.</p>"
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "return",
+            "title": "14 días para devolver",
+            "text": "<p>Si no te convence, tienes 14 días naturales desde que lo recibes.</p>"
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "chat",
+            "title": "Te respondemos",
+            "text": "<p>Escríbenos desde la página de contacto y te contestamos en días laborables.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {
+        "heading": "Comprar aquí es sencillo"
+      }
+    },
+    "story": {
+      "type": "rich-text",
+      "settings": {
+        "heading": "Hecho para pisos, no para catálogos",
+        "text": "<p>Elegimos pocos productos y explicamos bien para qué sirve cada uno. Sin promesas exageradas.</p>",
+        "button_label": "Sobre nosotros",
+        "button_link": "shopify://pages/sobre-nosotros",
+        "surface": true
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto tarda el envío?",
+            "answer": "<p>Cada producto indica su plazo en la ficha, según el almacén desde el que sale. Cuando se envía, te mandamos el número de seguimiento por email.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto cuesta el envío?",
+            "answer": "<p>Los gastos de envío se muestran antes de pagar, en el proceso de compra. No hay costes ocultos.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "¿Puedo devolver un producto?",
+            "answer": "<p>Sí. Tienes 14 días naturales desde que lo recibes para desistir de la compra, sin dar explicaciones. Consulta la política de devoluciones para ver cómo hacerlo.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3"
+      ],
+      "settings": {
+        "heading": "Preguntas frecuentes"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "Consejos para la vida en piso",
+        "text": "<p>Un email al mes con trucos prácticos y novedades. Puedes darte de baja cuando quieras.</p>"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "collections",
+    "featured",
+    "benefits",
+    "story",
+    "faq",
+    "newsletter"
+  ]
+}

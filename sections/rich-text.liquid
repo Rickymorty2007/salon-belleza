@@ -1,0 +1,25 @@
+<section class="section{% if section.settings.surface %} section--surface{% endif %}" {{ section.shopify_attributes }}>
+  <div class="container container--narrow text-center">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="section__title">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    <div class="rte">{{ section.settings.text }}</div>
+    {%- if section.settings.button_label != blank -%}
+      <a class="button button--secondary" href="{{ section.settings.button_link | default: routes.root_url }}">{{ section.settings.button_label | escape }}</a>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Texto",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Hecho para pisos, no para catálogos" },
+    { "type": "richtext", "id": "text", "label": "Texto", "default": "<p>Elegimos pocos productos y explicamos bien para qué sirve cada uno. Sin promesas exageradas.</p>" },
+    { "type": "text", "id": "button_label", "label": "Texto del botón" },
+    { "type": "url", "id": "button_link", "label": "Enlace del botón" },
+    { "type": "checkbox", "id": "surface", "label": "Fondo arena", "default": false }
+  ],
+  "presets": [{ "name": "Texto" }]
+}
+{% endschema %}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="t">
+  <title id="t">Huella Urbana</title>
+  <g transform="translate(8 8)">
+    <path d="M40 4 L76 32 V76 a4 4 0 0 1-4 4 H8 a4 4 0 0 1-4-4 V32 Z" fill="#B9512E"/>
+    <ellipse cx="40" cy="58" rx="13" ry="10" fill="#FBF6EF"/>
+    <circle cx="25" cy="42" r="5.5" fill="#FBF6EF"/>
+    <circle cx="35" cy="35" r="5.5" fill="#FBF6EF"/>
+    <circle cx="45" cy="35" r="5.5" fill="#FBF6EF"/>
+    <circle cx="55" cy="42" r="5.5" fill="#FBF6EF"/>
+  </g>
+  <text x="104" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#2B2A28">Huella</text>
+  <text x="104" y="80" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#5E7A61">URBANA</text>
+</svg>
