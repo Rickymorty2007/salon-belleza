@@ -293,3 +293,11 @@
 - DPF / Latombe: https://iapp.org/news/a/european-general-court-dismisses-latombe-challenge-upholds-eu-us-data-privacy-framework · https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law-blog/20251201-european-court-of-justice-to-review-challenge-to-eu-us-data-privacy-framework
 - Ley 11/2023 (BOE): https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022
 - Herramientas: https://securityheaders.com · https://developer.mozilla.org/en-US/observatory · https://www.ssllabs.com/ssltest/ · https://www.mail-tester.com
+
+## Actualización 16-12-2026 (búsqueda web; precios orientativos, verificar en cada web)
+- **HTTPS**: el certificado gratuito (Let's Encrypt, o el que ponen Netlify o Cloudflare automáticamente) cifra igual que uno de pago. El de pago solo añade validación OV/EV y garantía, que no compensa para un restaurante. La validez máxima es de 200 días desde marzo de 2026 (día exacto: verificar), 100 días en 2027 y 47 días en 2029. Conviene que la renovación sea automática.
+- **.es**: precio de alta en oferta de 1 a 5 €; renovación habitual de 7 a 11 € + IVA. Precios vistos en comparadores: DonDominio unos 6,95 €, IONOS 1 € el primer año y luego 10 €. Una fuente da 33 € como «tasa oficial»; parece errónea (verificar). Cloudflare Registrar: no está confirmado que admita .es; en marzo de 2025 había una petición abierta para añadirlo.
+- **.com**: el precio mayorista de Verisign pasó de 10,26 $ a 10,97 $ el 1-11-2026, más 0,20 $ de ICANN. Puede subir hasta un 7 % al año hasta 2029. En la tienda cuesta unos 11–20 €/año.
+- **Netlify Free** (cuentas desde el 4-9-2025): 300 créditos al mes y 1 build a la vez. Si se acaban los créditos, la web se pausa hasta el mes siguiente. Incluye dominio propio y SSL. No encontré qué dice sobre uso comercial (verificar en sus condiciones).
+- **Cloudflare Pages Free**: 500 builds al mes, 20.000 ficheros y 100 proyectos. El ancho de banda no tiene límite documentado, pero hay una política de uso justo.
+- Fuentes: netlify.com/pricing · developers.cloudflare.com/pages/platform/limits · domainnamewire.com (Verisign, 23-04 y 27-08-2026) · cloudflare.com/tld-policies · b2bcompare.net (IONOS) · ssl.com
