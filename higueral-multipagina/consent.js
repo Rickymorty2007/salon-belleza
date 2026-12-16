@@ -84,7 +84,7 @@
       '</section>');
     document.body.appendChild(banner);
     banner.addEventListener('click', accion);
-    requestAnimationFrame(function () { requestAnimationFrame(function () { banner.classList.add('cc-ve'); }); });
+    var b = banner; requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.add('cc-ve'); }); });
   }
   function ocultarBanner() { if (banner) { banner.remove(); banner = null; } }
 
@@ -117,7 +117,7 @@
     panel.addEventListener('click', accion);
     fondo.addEventListener('click', cerrarPanel);
     document.addEventListener('keydown', teclado);
-    requestAnimationFrame(function () { requestAnimationFrame(function () { fondo.classList.add('cc-ve'); panel.classList.add('cc-ve'); }); });
+    var f = fondo, p = panel; requestAnimationFrame(function () { requestAnimationFrame(function () { f.classList.add('cc-ve'); p.classList.add('cc-ve'); }); });
     var primero = panel.querySelector('input,button.cc-btn');
     if (primero) primero.focus();
   }
