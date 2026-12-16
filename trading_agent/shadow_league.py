@@ -62,10 +62,13 @@ def update(lab: Path, price_of=None, today: str | None = None) -> dict:
     today = today or datetime.now(timezone.utc).date().isoformat()
     path = lab / "league.json"
     league = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"started": today, "teams": {}}
-    if league.get("last_update") == today:
-        return league
-    price_of = price_of or (lambda s: float(md.yahoo_daily(s, "1mo")["close"].iloc[-1]))
     targets = _targets(lab)
+    # Se repite el mismo día si alguna cartera aún no ha podido invertir (p. ej. fallo de datos)
+    pending = any(t and not league["teams"].get(n, {}).get("units") for n, t in targets.items())
+    if league.get("last_update") == today and not pending:
+        return league
+    # "6mo": _clean exige al menos 60 velas
+    price_of = price_of or (lambda s: float(md.yahoo_daily(s, "6mo")["close"].iloc[-1]))
     prices: dict[str, float] = {}
     for s in {x for v in targets.values() for x in v} | {x for t in league["teams"].values() for x in t["units"]}:
         try:
@@ -76,7 +79,8 @@ def update(lab: Path, price_of=None, today: str | None = None) -> dict:
         team = league["teams"].setdefault(name, {"cash": CAPITAL, "units": {}, "history": [], "since": today})
         _rebalance(team, target, prices)
         if all(s in prices for s in team["units"]):
-            team["history"] = (team["history"] + [[today, round(_value(team, prices), 4)]])[-800:]
+            hist = [h for h in team["history"] if h[0] != today]
+            team["history"] = (hist + [[today, round(_value(team, prices), 4)]])[-800:]
     league["last_update"] = today
     lab.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(league, indent=1, ensure_ascii=False), encoding="utf-8")
