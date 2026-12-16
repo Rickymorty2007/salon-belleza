@@ -21,6 +21,7 @@ Si no queda claro a qué web o proyecto aplicarlo, pregúntalo antes de empezar.
 | 8 | Auditoría UX y conversión | `prompts/08-auditoria-ux-conversion.md` | Auditar navegación, jerarquía, accesibilidad, CTA y fricciones, y proponer mejoras concretas |
 | 9 | Revisión responsive | `prompts/09-responsive.md` | Revisar y corregir la web en escritorio grande, portátil, tablet, móvil y móvil pequeño |
 | 10 | Crítica externa y corrección | `prompts/10-critica-externa.md` | Puntuar la web del 1 al 10 en 11 criterios, detectar los 5 problemas visuales principales y **corregirlos en el código** |
+| 11 | Publicación, seguridad y crecimiento (prompt maestro) | `prompts/11-publicacion-seguridad-crecimiento.md` | Publicar una web de cero a producción (hosting, dominio, HTTPS, SEO, legal, rendimiento, crecimiento) siguiendo el protocolo de 10 fases y cerrando con informe de estado. **Se aplica por defecto cada vez que el usuario entregue una web para publicar** |
 
 ## Estilos visuales
 
