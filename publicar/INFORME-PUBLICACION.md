@@ -58,6 +58,7 @@ Lo revisado en 17 páginas × 2 tamaños (escritorio 1366 px y móvil 390 px):
 - ✅ 0 anclas rotas.
 - ✅ 0 recursos que fallen.
 - ✅ Accesibilidad (axe-core): **0 fallos**, después de corregir la etiqueta del botón «Enviar mensaje» de Instagram.
+- ✅ **Responsive** probado en 13 tamaños (de 320 px a 2560 px, más móvil en horizontal) × 9 páginas: **sin scroll horizontal en ninguno**. En móvil y tablet el texto tiene como mínimo unos 12 px y los enlaces del pie, las migas y los iconos tienen una zona de toque de 44 px.
 - ⏳ Falta probarlo en un móvil real: iPhone y Android, abriendo el enlace desde WhatsApp.
 
 ## Fase 7 · SEO
