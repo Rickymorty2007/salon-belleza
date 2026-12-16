@@ -49,5 +49,8 @@ En `conocimiento/` hay guías con datos y fuentes. **Antes de diseñar, auditar 
 | `conocimiento/15-imagen-video-marca.md` | Shot list, brief de fotógrafo, licencias y derechos de imagen, IA y etiquetado, vídeo hero, marca mínima |
 | `conocimiento/16-sectores-3.md` | Talleres, veterinarias, panaderías, ONG, creativos, interiorismo, bodegas, coworkings, B2B industrial, ayuntamientos |
 | `conocimiento/17-tendencias-ia-multidioma.md` | Tendencias 2026, búsqueda con IA y crawlers, herramientas IA, multidioma/hreflang, lectura fácil |
+| `conocimiento/18-lanzamiento-visibilidad.md` | Día de lanzamiento: Search Console, Bing, IndexNow, directorios españoles, NAP, Open Graph, plan 30-60-90 |
+| `conocimiento/19-vender-webs-a-negocios.md` | Web de muestra, presentación y guion, objeciones, paquetes y precios, contrato, cobro, facturación, prospección |
+| `conocimiento/20-demos-enlaces-publicacion.md` | Publicar demos (Netlify, Cloudflare Pages…), nombre del enlace, noindex, contraseña, QR, vista previa WhatsApp, traspaso |
 
 <!-- Para añadir uno nuevo: crear prompts/NN-nombre.md y añadir su fila a la tabla. -->
