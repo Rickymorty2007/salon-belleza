@@ -1,0 +1,94 @@
+{
+ "generated_at": "2026-12-15T22:35:07+00:00",
+ "assets": 50,
+ "start": "2007-12-06",
+ "primary": {
+  "lookback": 252,
+  "k": 3,
+  "cagr": 0.2991,
+  "sharpe": 0.951,
+  "max_dd": -0.5995,
+  "total": 639.7237
+ },
+ "equal_weight": {
+  "cagr": 0.0988,
+  "sharpe": 0.702,
+  "max_dd": -0.4773,
+  "total": 9.2566
+ },
+ "spy": {
+  "cagr": 0.064,
+  "sharpe": 0.444,
+  "max_dd": -0.5521,
+  "total": 3.6272
+ },
+ "p_value": 0.005,
+ "random_sharpe_median": 0.381,
+ "years_won": 12,
+ "years": 20,
+ "verdict": "con_evidencia",
+ "current_picks": [
+  "AAPL",
+  "V",
+  "MSFT"
+ ],
+ "variants": [
+  {
+   "lookback": 63,
+   "k": 1,
+   "cagr": 0.1462,
+   "sharpe": 0.52,
+   "max_dd": -0.8798,
+   "total": 31.1838
+  },
+  {
+   "lookback": 63,
+   "k": 3,
+   "cagr": 0.1498,
+   "sharpe": 0.576,
+   "max_dd": -0.6907,
+   "total": 33.8992
+  },
+  {
+   "lookback": 126,
+   "k": 1,
+   "cagr": 0.3077,
+   "sharpe": 0.748,
+   "max_dd": -0.9048,
+   "total": 861.5546
+  },
+  {
+   "lookback": 126,
+   "k": 3,
+   "cagr": 0.1983,
+   "sharpe": 0.696,
+   "max_dd": -0.6688,
+   "total": 94.3719
+  },
+  {
+   "lookback": 252,
+   "k": 1,
+   "cagr": 0.3323,
+   "sharpe": 0.787,
+   "max_dd": -0.9227,
+   "total": 1193.2083
+  },
+  {
+   "lookback": 252,
+   "k": 3,
+   "cagr": 0.2991,
+   "sharpe": 0.951,
+   "max_dd": -0.5995,
+   "total": 639.7237
+  },
+  {
+   "lookback": 252,
+   "k": 5,
+   "cagr": 0.2559,
+   "sharpe": 0.981,
+   "max_dd": -0.4931,
+   "total": 276.9891
+  }
+ ],
+ "errors": []
+}

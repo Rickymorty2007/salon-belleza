@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Agente de trading</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;padding:12px;background:#0f1115;color:#e6e6e6;font-size:14px}
+pre{white-space:pre-wrap;word-break:break-word;font-family:inherit}</style></head>
+<body><pre># 🤖 Agente de trading — Panel
+
+**Modo activo:** 🧪 SIMULADO (local)  
+**Última actividad:** 2026-12-19T13:53:34+00:00 UTC — estado `ok`  
+**Conexión broker:** ✅ paper simulación local  
+**Laboratorio (aprendizaje semanal):** [lab/LAB.md](lab/LAB.md) · **Grandes inversores:** [lab/SMART_MONEY.md](lab/SMART_MONEY.md) · **Rotación:** [lab/ROTATION.md](lab/ROTATION.md) · **Liga fantasma:** [lab/LEAGUE.md](lab/LEAGUE.md)
+
+## 🧪 SIMULADO (local)
+
+| Capital inicial | Capital actual | Beneficio/Pérdida | Rentabilidad | Comisiones/costes | Operaciones cerradas | Caída máx. |
+|---|---|---|---|---|---|---|
+| 10.00 € | 9.9329 € | -0.0671 € | -0.67 % | 0.0199 € | 0 | -2.70 % |
+
+## Posiciones abiertas
+
+| Tipo | Activo | Cantidad | Entrada € | Stop € | Objetivo € | Estrategia |
+|---|---|---|---|---|---|---|
+| SIMULADA | IBE.MC | 0.421975 | 23.5918 | 22.8352 | 25.0696 | mantener_sobre_sma200 |
+
+## Operaciones
+
+| Fecha | Tipo | Lado | Activo | Cantidad | Precio | Estado | Costes € |
+|---|---|---|---|---|---|---|---|
+| 2026-12-15T09:49 | simulada | buy | IBE.MC | 0.421975 | 23.5918 | FILLED | 0.0199 |
+
+## Activos analizados (2026-12-19T13:53 UTC)
+
+| Activo | Clase | Precio € | Tendencia | RSI | Mejor estrategia | Señal | Coste i+v | ¿Ejecutable? |
+|---|---|---|---|---|---|---|---|---|
+| ALV.DE | stock | 463.10 | alcista | 54.2 | retroceso_rsi | ⚪ espera | 0.10 % | ✅ |
+| IBE.MC | stock | 23.48 | alcista | 57.4 | mantener_sobre_sma200 | 🟢 compra | 0.30 % | ✅ |
+| BBVA.MC | stock | 20.91 | bajista/indefinida | 39.4 | momentum_roc | ⚪ espera | 0.30 % | ✅ |
+| SAN.MC | stock | 10.25 | bajista/indefinida | 41.8 | mantener_sobre_sma200 | ⚪ espera | 0.30 % | ✅ |
+| AAPL | stock | 316.58 | alcista | 45.4 | retroceso_rsi | 🟢 compra | 0.40 % | ✅ |
+| 4GLD.DE | commodity | 110.40 | bajista/indefinida | 49.3 | momentum_roc | ⚪ espera | 0.15 % | ✅ |
+| GOOGL | stock | 264.78 | bajista/indefinida | 49.4 | momentum_roc | ⚪ espera | 0.40 % | ✅ |
+| ASML.AS | stock | 1322.60 | bajista/indefinida | 57.4 | mantener_sobre_sma200 | ⚪ espera | 0.10 % | ✅ |
+| V | stock | 401.36 | alcista | 54.3 | momentum_roc | 🟢 compra | 0.40 % | ✅ |
+| VWCE.DE | etf | 166.46 | alcista | 50.8 | momentum_macd | ⚪ espera | 0.10 % | ✅ |
+| SXRV.DE | etf | 1461.20 | alcista | 56.0 | momentum_macd | ⚪ espera | 0.10 % | ✅ |
+| SXR8.DE | etf | 722.78 | alcista | 51.5 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| EUNL.DE | etf | 127.71 | alcista | 50.6 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| SAP.DE | stock | 187.20 | alcista | 45.8 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| ITX.MC | stock | 59.16 | alcista | 54.7 | ninguna válida | ⚪ espera | 0.30 % | ✅ |
+| TEF.MC | stock | 3.64 | alcista | 66.1 | ninguna válida | ⚪ espera | 0.30 % | ✅ |
+| MC.PA | stock | 368.05 | bajista/indefinida | 36.5 | ninguna válida | ⚪ espera | 0.50 % | ✅ |
+| SIE.DE | stock | 255.75 | bajista/indefinida | 45.6 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| MSFT | stock | 423.80 | alcista | 43.2 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| NVDA | stock | 132.37 | bajista/indefinida | 46.1 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| AMZN | stock | 247.80 | alcista | 57.1 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| META | stock | 667.79 | alcista | 64.8 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| BRK-B | stock | 540.04 | alcista | 56.8 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| JPM | stock | 285.15 | bajista/indefinida | 40.8 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| KO | stock | 87.53 | alcista | 42.5 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| BTC-EUR | crypto | 44345.10 | bajista/indefinida | 40.3 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.66 € &gt; capital 1.00 € |
+| ETH-EUR | crypto | 1465.86 | bajista/indefinida | 52.8 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.93 € &gt; capital 1.00 € |
+| SOL-EUR | crypto | 56.53 | bajista/indefinida | 45.8 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.83 € &gt; capital 1.00 € |
+| XRP-EUR | crypto | 0.74 | bajista/indefinida | 44.1 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.98 € &gt; capital 1.00 € |
+| EURUSD=X | forex | 1.00 | bajista/indefinida | 30.3 | ninguna válida | ⚪ espera | 0.32 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+| EURGBP=X | forex | 1.00 | bajista/indefinida | 47.4 | ninguna válida | ⚪ espera | 0.32 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+| CL=F | commodity | 76.16 | bajista/indefinida | 45.2 | ninguna válida | ⚪ espera | 0.45 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+
+## Historial de decisiones
+
+| Fecha | Tipo | Activo | Decisión | Motivo |
+|---|---|---|---|---|
+| 2026-12-19T13:53 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T13:05 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T11:49 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T10:49 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T09:53 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T08:55 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T07:58 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T07:12 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T05:52 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T04:55 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T03:58 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T02:58 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T02:05 | sim. | IBE.MC | mantener | precio 23.3000 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-19T01:21 | sim. | IBE.MC | mantener | precio 23.3000 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T23:48 | sim. | IBE.MC | mantener | precio 23.3000 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T22:51 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T21:52 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T20:54 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T19:57 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T19:07 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T17:50 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T16:54 | sim. | IBE.MC | mantener | precio 23.4800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T15:54 | sim. | IBE.MC | mantener | precio 23.4700 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T15:00 | sim. | IBE.MC | mantener | precio 23.4700 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T14:06 | sim. | IBE.MC | mantener | precio 23.4400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T13:15 | sim. | IBE.MC | mantener | precio 23.4400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T11:56 | sim. | IBE.MC | mantener | precio 23.4000 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T10:58 | sim. | IBE.MC | mantener | precio 23.3800 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T10:02 | sim. | IBE.MC | mantener | precio 23.4100 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T09:06 | sim. | IBE.MC | mantener | precio 23.3500 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T07:27 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T05:57 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T05:03 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T04:04 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T03:01 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T02:06 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-18T01:22 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-17T23:47 | sim. | IBE.MC | mantener | precio 23.0400 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-17T22:50 | sim. | IBE.MC | mantener | precio 23.3000 €, stop 22.8352 €, objetivo 25.0696 € |
+| 2026-12-17T21:54 | sim. | IBE.MC | mantener | precio 23.3000 €, stop 22.8352 €, objetivo 25.0696 € |
+
+_Los resultados históricos no garantizan resultados futuros._
+</pre>
+<script type="application/json" id="curve">{&quot;paper&quot;: [[&quot;2026-12-15T09:49:36+00:00&quot;, 9.9751], [&quot;2026-12-15T11:55:37+00:00&quot;, 9.9245], [&quot;2026-12-15T14:05:10+00:00&quot;, 9.9076], [&quot;2026-12-15T15:55:33+00:00&quot;, 9.954], [&quot;2026-12-15T17:47:24+00:00&quot;, 9.8823], [&quot;2026-12-15T19:49:41+00:00&quot;, 9.8823], [&quot;2026-12-15T21:31:59+00:00&quot;, 9.8823], [&quot;2026-12-15T23:38:42+00:00&quot;, 9.8527], [&quot;2026-12-16T01:30:40+00:00&quot;, 9.8527], [&quot;2026-12-16T02:58:15+00:00&quot;, 9.8527], [&quot;2026-12-16T03:59:45+00:00&quot;, 9.8527], [&quot;2026-12-16T04:59:43+00:00&quot;, 9.8527], [&quot;2026-12-16T05:57:10+00:00&quot;, 9.8527], [&quot;2026-12-16T07:23:50+00:00&quot;, 9.8527], [&quot;2026-12-16T09:15:35+00:00&quot;, 9.8021], [&quot;2026-12-16T10:08:55+00:00&quot;, 9.8105], [&quot;2026-12-16T11:05:53+00:00&quot;, 9.8021], [&quot;2026-12-16T11:59:49+00:00&quot;, 9.7852], [&quot;2026-12-16T13:20:23+00:00&quot;, 9.7937], [&quot;2026-12-16T14:13:13+00:00&quot;, 9.7726], [&quot;2026-12-16T15:06:21+00:00&quot;, 9.7557], [&quot;2026-12-16T15:57:08+00:00&quot;, 9.7472], [&quot;2026-12-16T16:59:55+00:00&quot;, 9.7472], [&quot;2026-12-16T17:51:13+00:00&quot;, 9.7472], [&quot;2026-12-16T19:02:49+00:00&quot;, 9.7472], [&quot;2026-12-16T19:53:41+00:00&quot;, 9.7472], [&quot;2026-12-16T20:57:25+00:00&quot;, 9.7472], [&quot;2026-12-16T21:56:19+00:00&quot;, 9.7472], [&quot;2026-12-16T22:51:39+00:00&quot;, 9.7472], [&quot;2026-12-16T23:49:53+00:00&quot;, 9.8823], [&quot;2026-12-17T01:23:32+00:00&quot;, 9.8823], [&quot;2026-12-17T02:59:59+00:00&quot;, 9.7472], [&quot;2026-12-17T03:58:38+00:00&quot;, 9.7472], [&quot;2026-12-17T05:02:06+00:00&quot;, 9.7472], [&quot;2026-12-17T05:58:17+00:00&quot;, 9.7472], [&quot;2026-12-17T07:23:09+00:00&quot;, 9.7472], [&quot;2026-12-17T08:17:27+00:00&quot;, 9.7304], [&quot;2026-12-17T09:07:38+00:00&quot;, 9.7937], [&quot;2026-12-17T10:04:09+00:00&quot;, 9.819], [&quot;2026-12-17T10:58:42+00:00&quot;, 9.7979], [&quot;2026-12-17T11:55:52+00:00&quot;, 9.819], [&quot;2026-12-17T13:19:54+00:00&quot;, 9.8274], [&quot;2026-12-17T14:12:34+00:00&quot;, 9.8021], [&quot;2026-12-17T15:02:19+00:00&quot;, 9.8105], [&quot;2026-12-17T15:57:05+00:00&quot;, 9.8443], [&quot;2026-12-17T16:59:16+00:00&quot;, 9.857], [&quot;2026-12-17T17:52:16+00:00&quot;, 9.857], [&quot;2026-12-17T19:05:02+00:00&quot;, 9.857], [&quot;2026-12-17T19:53:02+00:00&quot;, 9.857], [&quot;2026-12-17T20:57:37+00:00&quot;, 9.857], [&quot;2026-12-17T21:54:19+00:00&quot;, 9.857], [&quot;2026-12-17T22:50:38+00:00&quot;, 9.857], [&quot;2026-12-17T23:47:44+00:00&quot;, 9.7472], [&quot;2026-12-18T01:22:36+00:00&quot;, 9.7472], [&quot;2026-12-18T02:06:37+00:00&quot;, 9.7472], [&quot;2026-12-18T03:01:07+00:00&quot;, 9.7472], [&quot;2026-12-18T04:04:13+00:00&quot;, 9.7472], [&quot;2026-12-18T05:03:09+00:00&quot;, 9.7472], [&quot;2026-12-18T05:57:33+00:00&quot;, 9.7472], [&quot;2026-12-18T07:27:19+00:00&quot;, 9.7472], [&quot;2026-12-18T09:06:35+00:00&quot;, 9.8781], [&quot;2026-12-18T10:02:35+00:00&quot;, 9.9034], [&quot;2026-12-18T10:58:47+00:00&quot;, 9.8907], [&quot;2026-12-18T11:56:05+00:00&quot;, 9.8992], [&quot;2026-12-18T13:15:51+00:00&quot;, 9.916], [&quot;2026-12-18T14:06:28+00:00&quot;, 9.916], [&quot;2026-12-18T15:00:05+00:00&quot;, 9.9287], [&quot;2026-12-18T15:54:52+00:00&quot;, 9.9287], [&quot;2026-12-18T16:54:52+00:00&quot;, 9.9329], [&quot;2026-12-18T17:50:27+00:00&quot;, 9.9329], [&quot;2026-12-18T19:07:47+00:00&quot;, 9.9329], [&quot;2026-12-18T19:57:18+00:00&quot;, 9.9329], [&quot;2026-12-18T20:54:34+00:00&quot;, 9.9329], [&quot;2026-12-18T21:52:27+00:00&quot;, 9.9329], [&quot;2026-12-18T22:51:50+00:00&quot;, 9.9329], [&quot;2026-12-18T23:48:03+00:00&quot;, 9.857], [&quot;2026-12-19T01:21:55+00:00&quot;, 9.857], [&quot;2026-12-19T02:05:24+00:00&quot;, 9.857], [&quot;2026-12-19T02:58:29+00:00&quot;, 9.9329], [&quot;2026-12-19T03:58:13+00:00&quot;, 9.9329], [&quot;2026-12-19T04:55:58+00:00&quot;, 9.9329], [&quot;2026-12-19T05:52:54+00:00&quot;, 9.9329], [&quot;2026-12-19T07:12:46+00:00&quot;, 9.9329], [&quot;2026-12-19T07:58:47+00:00&quot;, 9.9329], [&quot;2026-12-19T08:55:40+00:00&quot;, 9.9329], [&quot;2026-12-19T09:53:14+00:00&quot;, 9.9329], [&quot;2026-12-19T10:49:48+00:00&quot;, 9.9329], [&quot;2026-12-19T11:49:29+00:00&quot;, 9.9329], [&quot;2026-12-19T13:05:58+00:00&quot;, 9.9329], [&quot;2026-12-19T13:53:34+00:00&quot;, 9.9329]]}</script></body></html>

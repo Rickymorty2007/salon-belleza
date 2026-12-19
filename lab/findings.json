@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-15T22:32:59+00:00",
+ "assets_studied": 50,
+ "errors": [],
+ "strategies": {
+  "tendencia_sma_20_50": {
+   "verdict": "sin_evidencia",
+   "reason": "solo supera al azar en 10% de activos (≈ lo esperable por suerte) y rinde peor que comprar y mantener",
+   "assets": 50,
+   "median_sharpe": -0.049,
+   "median_sharpe_vs_bh": -0.5,
+   "share_beating_luck": 0.1,
+   "median_years_beating_bh": 0.238,
+   "median_max_drawdown": -0.533
+  },
+  "tendencia_sma_50_200": {
+   "verdict": "sin_evidencia",
+   "reason": "solo supera al azar en 8% de activos (≈ lo esperable por suerte) y rinde peor que comprar y mantener",
+   "assets": 50,
+   "median_sharpe": 0.152,
+   "median_sharpe_vs_bh": -0.34,
+   "share_beating_luck": 0.08,
+   "median_years_beating_bh": 0.238,
+   "median_max_drawdown": -0.491
+  },
+  "momentum_macd": {
+   "verdict": "dudosa",
+   "reason": "supera al azar en 18% de activos; Sharpe frente a mantener -0.35",
+   "assets": 50,
+   "median_sharpe": 0.08,
+   "median_sharpe_vs_bh": -0.353,
+   "share_beating_luck": 0.18,
+   "median_years_beating_bh": 0.286,
+   "median_max_drawdown": -0.459
+  },
+  "retroceso_rsi": {
+   "verdict": "dudosa",
+   "reason": "supera al azar en 16% de activos; Sharpe frente a mantener -0.26",
+   "assets": 50,
+   "median_sharpe": 0.19,
+   "median_sharpe_vs_bh": -0.264,
+   "share_beating_luck": 0.16,
+   "median_years_beating_bh": 0.333,
+   "median_max_drawdown": -0.209
+  },
+  "ruptura_donchian": {
+   "verdict": "sin_evidencia",
+   "reason": "solo supera al azar en 8% de activos (≈ lo esperable por suerte) y rinde peor que comprar y mantener",
+   "assets": 50,
+   "median_sharpe": 0.175,
+   "median_sharpe_vs_bh": -0.301,
+   "share_beating_luck": 0.08,
+   "median_years_beating_bh": 0.286,
+   "median_max_drawdown": -0.412
+  },
+  "momentum_roc": {
+   "verdict": "dudosa",
+   "reason": "supera al azar en 16% de activos; Sharpe frente a mantener -0.45",
+   "assets": 50,
+   "median_sharpe": 0.033,
+   "median_sharpe_vs_bh": -0.453,
+   "share_beating_luck": 0.16,
+   "median_years_beating_bh": 0.286,
+   "median_max_drawdown": -0.489
+  },
+  "ruptura_volumen": {
+   "verdict": "sin_evidencia",
+   "reason": "solo supera al azar en 12% de activos (≈ lo esperable por suerte) y rinde peor que comprar y mantener",
+   "assets": 50,
+   "median_sharpe": -0.048,
+   "median_sharpe_vs_bh": -0.475,
+   "share_beating_luck": 0.12,
+   "median_years_beating_bh": 0.31,
+   "median_max_drawdown": -0.293
+  },
+  "mantener_sobre_sma200": {
+   "verdict": "dudosa",
+   "reason": "supera al azar en 18% de activos; Sharpe frente a mantener -0.08",
+   "assets": 50,
+   "median_sharpe": 0.342,
+   "median_sharpe_vs_bh": -0.075,
+   "share_beating_luck": 0.18,
+   "median_years_beating_bh": 0.238,
+   "median_max_drawdown": -0.404
+  }
+ },
+ "median_bh_sharpe": 0.486
+}
