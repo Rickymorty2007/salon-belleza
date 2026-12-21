@@ -23,6 +23,7 @@ Si no queda claro a qué web o proyecto aplicarlo, pregúntalo antes de empezar.
 | 10 | Crítica externa y corrección | `prompts/10-critica-externa.md` | Puntuar la web del 1 al 10 en 11 criterios, detectar los 5 problemas visuales principales y **corregirlos en el código** |
 | 11 | Publicación, seguridad y crecimiento (prompt maestro) | `prompts/11-publicacion-seguridad-crecimiento.md` | Publicar una web de cero a producción (hosting, dominio, HTTPS, SEO, legal, rendimiento, crecimiento) siguiendo el protocolo de 10 fases y cerrando con informe de estado. **Se aplica por defecto cada vez que el usuario entregue una web para publicar** |
 | 12 | Desarrollador web de élite interactivo (prompt maestro) | `prompts/12-desarrollador-web-elite-interactivo.md` | Construir una web nueva completa con calidad de agencia, interactividad real, motion design y responsive impecable. **Antes de empezar, preguntar qué tipo de web y cuál es su objetivo** |
+| 13 | Sistema maestro: equipo completo web, diseño y animación | `prompts/13-equipo-completo-web-diseno-animacion.md` | Proyectos web completos (frontend, backend, BD, 3D, animación, testing, seguridad). Elegir solo las Skills necesarias según el tipo de proyecto; no dar por instaladas Skills que no lo estén |
 
 ## Estilos visuales
 
