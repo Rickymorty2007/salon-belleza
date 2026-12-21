@@ -48,3 +48,6 @@
   .cc-banner::before{display:none}
 }
 @media (prefers-reduced-motion:reduce){.cc-banner,.cc-panel,.cc-fondo{transition:none}}
+.cc-btn:focus-visible{background:var(--cc-laton-2);border-color:var(--cc-laton-2)}
+.cc-btn.cc-linea:focus-visible{border-color:var(--cc-laton-2);color:var(--cc-laton-2)}
+.cc-cerrar:focus-visible{color:var(--cc-laton-2)}

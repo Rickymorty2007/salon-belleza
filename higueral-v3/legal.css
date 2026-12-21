@@ -54,3 +54,6 @@ footer nav a[aria-current]{color:var(--laton-2)}
 footer small{display:block;margin-top:1.4rem;opacity:.8}
 @media (max-width:860px){.ficha dl{grid-template-columns:minmax(0,1fr);gap:.1rem}.ficha dd{margin-bottom:.6rem}.doc{grid-template-columns:minmax(0,1fr)}.indice{position:static}.cab nav a:not(:last-child){display:none}}
 @media print{.cab,.indice,footer,.cc-banner{display:none}.doc{display:block}mark.falta{border:1px solid #999}}
+.cab nav a:focus-visible{color:var(--laton-2)}
+.indice li a:focus-visible{color:var(--azul)}
+.btn:focus-visible{background:var(--laton);border-color:var(--laton);color:var(--noche)}

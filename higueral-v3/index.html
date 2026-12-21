@@ -407,8 +407,8 @@ h2 em{font:italic 400 1.08em/1 var(--serif);text-transform:none;letter-spacing:0
 .top.oculta{transform:translateY(-100%)}
 .top nav{display:flex;gap:2rem}
 .top nav a,.top .tel{font:400 .76rem/1 var(--cond);letter-spacing:.26em;text-transform:uppercase;text-decoration:none;position:relative;padding:.4rem 0}
-.top nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:0;height:1px;background:var(--laton);transition:left .4s var(--ease),right .4s var(--ease)}
-.top nav a:hover::after{left:0;right:0}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--laton);transform:scaleX(0);transition:transform .4s var(--ease)}
+.top nav a:focus-visible::after,.top nav a:hover::after{transform:scaleX(1)}
 .top .marca img{height:34px;width:auto;transition:transform .6s var(--ease)}
 .top .marca:hover img{transform:rotate(-12deg) scale(1.08)}
 .top .der{display:flex;justify-content:flex-end;align-items:center;gap:1.6rem}
@@ -446,8 +446,8 @@ h2 em{font:italic 400 1.08em/1 var(--serif);text-transform:none;letter-spacing:0
 .hero .foto .sello img{width:38px}
 @keyframes gira{to{transform:rotate(360deg)}}
 .bajar{position:absolute;left:50%;bottom:1.4rem;transform:translateX(-50%);width:1px;height:56px;background:rgba(239,228,204,.25);overflow:hidden}
-.bajar::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--laton-2);animation:gotea 2.2s var(--ease) infinite}
-@keyframes gotea{to{top:100%}}
+.bajar::after{content:"";position:absolute;left:0;top:0;width:1px;height:40%;transform:translateY(-100%);background:var(--laton-2);animation:gotea 2.2s var(--ease) infinite}
+@keyframes gotea{to{transform:translateY(250%)}}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;padding-top:5.5rem;gap:2.2rem}
   .hero .foto{height:46svh;max-width:none;order:-1}
@@ -712,7 +712,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .top .progreso{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--laton);transform:scaleX(0);transform-origin:left;opacity:0;transition:opacity .4s}
 .top.solida .progreso{opacity:.9}
 .top nav a.activo{color:var(--laton-2)}
-.top nav a.activo::after{left:0;right:0}
+.top nav a.activo::after{transform:scaleX(1)}
 @media (max-width:1180px){.top .tel{display:none}.top nav{gap:1.4rem}}
 
 /* menú móvil */
@@ -806,6 +806,13 @@ h2 em{color:var(--laton-tit)}
 .btn{transition-property:background,color,border-color,box-shadow,scale;transition-duration:.25s}
 .btn:active,.menu-btn:active,.copiar:active{scale:.97}
 section[id]{scroll-margin-top:5rem}
+.plato .cap{font-size:.75rem}
+.chip span small{font-size:.72rem}
+footer small{opacity:.68}
+.reservas .nota.rgpd{max-width:68ch}
+a,button,summary,label{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.visor,.menu{overscroll-behavior:contain}
+main img:not([alt=""]){outline:1px solid rgba(0,0,0,.1);outline-offset:-1px}
 .horas,.cuenta,.cifras{font-variant-numeric:tabular-nums}
 @media (pointer:coarse){
  .menu-btn{min-height:44px;padding-inline:.5rem}
@@ -887,7 +894,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 01 · COCINA -->
   <section class="cocina" id="cocina">
     <div class="txt">
-      <span class="num cap sube">01 — Cocina española en Las Rozas</span>
+      <span class="num cap sube">Cocina española en Las Rozas</span>
       <h2 class="titulo"><span class="linea"><span>Tradición</span></span> <span class="linea"><span>española,</span></span> <span class="linea"><span><em>mirada actual</em></span></span></h2>
       <p class="grande sube">Un proyecto nacido de nuestras raíces, pensado para disfrutar de la buena mesa, celebrar lo que nos une y compartir momentos que permanecen.</p>
       <p class="sube">En Higueral cocinamos <strong>cocina española tradicional con un enfoque actual</strong>, en Las Rozas de Madrid. Producto reconocible, <a href="#carta">platos para el centro de la mesa</a> y una <a href="#cocteles">coctelería de autor</a> pensada para alargar la sobremesa.</p>
@@ -906,7 +913,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 02 · CARTA -->
   <section class="carta" id="carta">
     <div class="cab">
-      <div><span class="num cap sube">02 — La carta · Para compartir</span>
+      <div><span class="num cap sube">La carta · Para compartir</span>
         <h2 class="titulo"><span class="linea"><span>Lo que sale</span></span> <span class="linea"><span>de <em>nuestra cocina</em></span></span></h2></div>
       <p class="sube">Una muestra de nuestra carta: especialidades para compartir que salen de la cocina de Higueral. La carta cambia con la temporada: pídela en sala, consúltala en Google o <a href="#reservas">reserva y ven a probarla</a>.</p>
     </div>
@@ -928,7 +935,7 @@ section[id]{scroll-margin-top:5rem}
   <section class="cocteles encendida" id="cocteles">
     <div class="luz" aria-hidden="true"></div>
     <div class="cab">
-      <div><span class="num cap sube">03 — Coctelería</span>
+      <div><span class="num cap sube">Coctelería</span>
         <h2 class="titulo"><span class="linea"><span>Para alargar</span></span> <span class="linea"><span>la <em>sobremesa</em></span></span></h2>
         <button class="interruptor" id="interruptor" type="button" aria-pressed="true"><i></i><span class="cap">Luz de lámpara</span></button></div>
       <p class="sube">Cócteles de autor bajo la luz cálida de nuestras lámparas de latón. El plan perfecto para una cena en Las Rozas un sábado, para después de comer o para brindar en estas fiestas. <a href="#reservas">Reserva para la sobremesa</a>.</p>
@@ -946,7 +953,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 04 · EL LUGAR -->
   <section class="lugar" id="lugar">
     <div class="cab">
-      <div><span class="num cap sube">04 — El lugar</span>
+      <div><span class="num cap sube">El lugar</span>
         <h2 class="titulo"><span class="linea"><span>Un espacio con</span></span> <span class="linea"><span><em>personalidad propia</em></span></span></h2></div>
       <ul class="sube"><li>Terraza</li><li>Opciones veganas</li><li>Wi-Fi</li></ul>
     </div>
@@ -977,7 +984,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 05 · RESERVAS -->
   <section class="reservas" id="reservas">
     <div class="lado">
-      <span class="num cap sube">05 — Reservas</span>
+      <span class="num cap sube">Reservas</span>
       <h2 class="titulo"><span class="linea"><span>Te guardamos</span></span> <span class="linea"><span><em>la mesa</em></span></span></h2>
       <p class="sube">Reserva mesa en Higueral para comer o cenar en Las Rozas. La forma más rápida es llamarnos. Si lo prefieres, prepara tu reserva aquí y envíanosla por teléfono o por mensaje de Instagram.</p>
       <a class="telefono sube" href="tel:+34917194721">917 19 47 21</a>
@@ -1002,7 +1009,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 06 · DÓNDE -->
   <section class="donde" id="donde">
     <div>
-      <span class="num cap sube">06 — Ubicación y horario</span>
+      <span class="num cap sube">Ubicación y horario</span>
       <h2 class="titulo"><span class="linea"><span>Ven a</span></span> <span class="linea"><span><em>vernos</em></span></span></h2>
       <address class="sube">Higueral Restaurante<br>Calle Chiapas, 4, Local 1<br>28231 Las Rozas de Madrid</address>
 <button class="copiar sube" type="button" data-copiar="Higueral Restaurante, Calle Chiapas, 4, Local 1, 28231 Las Rozas de Madrid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Copiar dirección</button>
@@ -1020,7 +1027,7 @@ section[id]{scroll-margin-top:5rem}
   <!-- 07 · PREGUNTAS FRECUENTES (coinciden con el FAQPage del JSON-LD: si cambias una, cambia la otra) -->
   <section class="faq" id="preguntas">
     <div class="cab">
-      <span class="num cap sube">07 — Preguntas frecuentes</span>
+      <span class="num cap sube">Preguntas frecuentes</span>
       <h2 class="titulo"><span class="linea"><span>Lo que nos</span></span> <span class="linea"><span><em>preguntáis</em></span></span></h2>
       <p class="sube">Todo lo que necesitas saber antes de venir a comer o cenar a Higueral, en Las Rozas de Madrid.</p>
       <p class="sube" style="margin-top:2rem"><a class="btn oro magnet" href="#reservas">Reservar mesa <span class="fl">→</span></a></p>
@@ -1207,7 +1214,7 @@ function menuAbre(on, volverFoco){
   else { menu.classList.remove('abierto'); setTimeout(()=>{ if(!menu.classList.contains('abierto')) menu.hidden = true; }, reduce ? 0 : 750); }
   document.body.classList.toggle('menu-on', on);
   menuBtn.setAttribute('aria-expanded', on); $('span', menuBtn).textContent = on ? 'Cerrar' : 'Menú';
-  if (on) setTimeout(()=>$('a', menu).focus({preventScroll:true}), 300); else if (volverFoco) menuBtn.focus({preventScroll:true});
+  if (on) setTimeout(()=>{ if(menu.classList.contains('abierto')) $('a', menu).focus({preventScroll:true}); }, 300); else if (volverFoco) menuBtn.focus({preventScroll:true});
 }
 menuBtn.addEventListener('click', ()=>menuAbre(menuBtn.getAttribute('aria-expanded') !== 'true', true));
 $$('a', menu).forEach(a=>a.addEventListener('click', ()=>menuAbre(false)));
@@ -1314,13 +1321,13 @@ document.querySelectorAll('[data-copiar]').forEach(b=>b.addEventListener('click'
 const v=document.getElementById('visor');if(!v||!v.showModal)return;
 const vi=document.getElementById('v-img'),vp=document.getElementById('v-pie'),vn=document.getElementById('v-num');
 const items=[...document.querySelectorAll('.platos .plato, .tira figure, .vasos .vaso')].filter(el=>el.querySelector('img'));
-let i=0,origen=null;
+let i=0,origen=null,tk=0;
 const datos=el=>{const im=el.querySelector('img');const t=el.querySelector('figcaption,h3');return{src:im.currentSrc||im.src,alt:im.alt,pie:t?t.textContent.trim():im.alt};};
 const pinta=n=>{i=(n+items.length)%items.length;const d=datos(items[i]);
  const go=()=>{vi.src=d.src;vi.alt=d.alt;vp.textContent=d.pie;vn.textContent=(i+1)+' / '+items.length;vi.classList.remove('sale');};
- if(red||!v.open){go();}else{vi.classList.add('sale');setTimeout(go,180);}};
+ const k=++tk;if(red||!v.open){go();}else{vi.classList.add('sale');setTimeout(()=>{if(k===tk)go();},180);}};
 const abre=n=>{origen=document.activeElement;pinta(n);v.showModal();requestAnimationFrame(()=>v.classList.add('abierto'));document.documentElement.style.overflow='hidden';};
-const cierra=()=>{v.classList.remove('abierto');setTimeout(()=>{v.close();},red?0:300);};
+const cierra=()=>{v.classList.remove('abierto');setTimeout(()=>{if(v.open&&!v.classList.contains('abierto'))v.close();},red?0:300);};
 v.addEventListener('close',()=>{document.documentElement.style.overflow='';v.classList.remove('abierto');if(origen)origen.focus({preventScroll:true});});
 items.forEach((el,n)=>{
  const z=el.matches('figure')?el.querySelector('.marco')||el:el;
