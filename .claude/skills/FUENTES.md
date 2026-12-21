@@ -12,3 +12,13 @@
 - microsoft/playwright y shadcn-ui/ui no son Skills: son herramientas. Playwright ya está instalado en el entorno.
 
 Licencias: ver el repositorio original de cada una.
+
+## Segunda tanda (21-12-2026)
+- AgriciDaniel/claude-seo: seo-* (sin las extensiones de APIs de pago); el orquestador renombrado a `claude-seo`
+- Community-Access/accessibility-agents: solo las de accesibilidad web (WCAG, ARIA, teclado, contraste, formularios)
+- scottstts/Threejs-Awesome-Graphics-Agent-Skills: threejs-* (sin imágenes de ejemplo pesadas)
+- Moh4696/open-3d-skills: scroll-film, cursor-rig, threejs-scene, exploded-view, site-check, motion-assets
+- nateherkai/scroll-craft, oil-oil/oil-motion
+- supabase/agent-skills: supabase, supabase-postgres-best-practices · microsoft/postgres-skills: postgresql-best-practices
+- educlopez/ui-craft: ui-craft (+ editorial, minimal, dense-dashboard) · erkamyaman/unslop-anything
+- ConardLi/garden-skills: web-design-engineer, motion-showreel
