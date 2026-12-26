@@ -1,0 +1,94 @@
+{
+ "generated_at": "2026-12-20T06:15:58+00:00",
+ "assets": 50,
+ "start": "2007-12-07",
+ "primary": {
+  "lookback": 252,
+  "k": 3,
+  "cagr": 0.3011,
+  "sharpe": 0.955,
+  "max_dd": -0.5995,
+  "total": 666.4185
+ },
+ "equal_weight": {
+  "cagr": 0.1,
+  "sharpe": 0.709,
+  "max_dd": -0.4773,
+  "total": 9.5362
+ },
+ "spy": {
+  "cagr": 0.0657,
+  "sharpe": 0.453,
+  "max_dd": -0.5521,
+  "total": 3.8191
+ },
+ "p_value": 0.005,
+ "random_sharpe_median": 0.387,
+ "years_won": 12,
+ "years": 20,
+ "verdict": "con_evidencia",
+ "current_picks": [
+  "V",
+  "SAP.DE",
+  "AAPL"
+ ],
+ "variants": [
+  {
+   "lookback": 63,
+   "k": 1,
+   "cagr": 0.145,
+   "sharpe": 0.518,
+   "max_dd": -0.8798,
+   "total": 30.4263
+  },
+  {
+   "lookback": 63,
+   "k": 3,
+   "cagr": 0.1501,
+   "sharpe": 0.576,
+   "max_dd": -0.6907,
+   "total": 34.201
+  },
+  {
+   "lookback": 126,
+   "k": 1,
+   "cagr": 0.3111,
+   "sharpe": 0.753,
+   "max_dd": -0.9048,
+   "total": 922.6063
+  },
+  {
+   "lookback": 126,
+   "k": 3,
+   "cagr": 0.2003,
+   "sharpe": 0.701,
+   "max_dd": -0.6688,
+   "total": 98.682
+  },
+  {
+   "lookback": 252,
+   "k": 1,
+   "cagr": 0.3358,
+   "sharpe": 0.792,
+   "max_dd": -0.9227,
+   "total": 1277.7345
+  },
+  {
+   "lookback": 252,
+   "k": 3,
+   "cagr": 0.3011,
+   "sharpe": 0.955,
+   "max_dd": -0.5995,
+   "total": 666.4185
+  },
+  {
+   "lookback": 252,
+   "k": 5,
+   "cagr": 0.2575,
+   "sharpe": 0.986,
+   "max_dd": -0.4931,
+   "total": 286.8098
+  }
+ ],
+ "errors": []
+}

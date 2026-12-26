@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Agente de trading</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;padding:12px;background:#0f1115;color:#e6e6e6;font-size:14px}
+pre{white-space:pre-wrap;word-break:break-word;font-family:inherit}</style></head>
+<body><pre># 🤖 Agente de trading — Panel
+
+**Modo activo:** 🧪 SIMULADO (local)  
+**Última actividad:** 2026-12-26T15:51:06+00:00 UTC — estado `ok`  
+**Conexión broker:** ✅ paper simulación local  
+**Laboratorio (aprendizaje semanal):** [lab/LAB.md](lab/LAB.md) · **Grandes inversores:** [lab/SMART_MONEY.md](lab/SMART_MONEY.md) · **Rotación:** [lab/ROTATION.md](lab/ROTATION.md) · **Liga fantasma:** [lab/LEAGUE.md](lab/LEAGUE.md)
+
+## 🧪 SIMULADO (local)
+
+| Capital inicial | Capital actual | Beneficio/Pérdida | Rentabilidad | Comisiones/costes | Operaciones cerradas | Caída máx. |
+|---|---|---|---|---|---|---|
+| 10.00 € | 10.1101 € | +0.1101 € | +1.10 % | 0.0199 € | 0 | -2.70 % |
+
+## Posiciones abiertas
+
+| Tipo | Activo | Cantidad | Entrada € | Stop € | Objetivo € | Estrategia |
+|---|---|---|---|---|---|---|
+| SIMULADA | IBE.MC | 0.421975 | 23.5918 | 23.0871 | 25.0696 | mantener_sobre_sma200 |
+
+## Operaciones
+
+| Fecha | Tipo | Lado | Activo | Cantidad | Precio | Estado | Costes € |
+|---|---|---|---|---|---|---|---|
+| 2026-12-15T09:49 | simulada | buy | IBE.MC | 0.421975 | 23.5918 | FILLED | 0.0199 |
+
+## Activos analizados (2026-12-26T15:51 UTC)
+
+| Activo | Clase | Precio € | Tendencia | RSI | Mejor estrategia | Señal | Coste i+v | ¿Ejecutable? |
+|---|---|---|---|---|---|---|---|---|
+| ALV.DE | stock | 482.60 | alcista | 66.3 | retroceso_rsi | ⚪ espera | 0.10 % | ✅ |
+| IBE.MC | stock | 23.90 | alcista | 63.9 | mantener_sobre_sma200 | 🟢 compra | 0.30 % | ✅ |
+| SAN.MC | stock | 10.74 | bajista/indefinida | 53.7 | mantener_sobre_sma200 | ⚪ espera | 0.30 % | ✅ |
+| AAPL | stock | 323.82 | alcista | 53.0 | retroceso_rsi | 🟢 compra | 0.40 % | ✅ |
+| BBVA.MC | stock | 21.81 | bajista/indefinida | 50.9 | mantener_sobre_sma200 | ⚪ espera | 0.30 % | ✅ |
+| 4GLD.DE | commodity | 108.11 | bajista/indefinida | 43.8 | mantener_sobre_sma200 | ⚪ espera | 0.15 % | ✅ |
+| ASML.AS | stock | 1271.80 | bajista/indefinida | 51.1 | mantener_sobre_sma200 | ⚪ espera | 0.10 % | ✅ |
+| VWCE.DE | etf | 170.36 | alcista | 57.9 | momentum_macd | ⚪ espera | 0.10 % | ✅ |
+| SXRV.DE | etf | 1490.00 | alcista | 59.8 | momentum_macd | 🟢 compra | 0.10 % | ✅ |
+| GOOGL | stock | 274.40 | bajista/indefinida | 56.0 | mantener_sobre_sma200 | ⚪ espera | 0.40 % | ✅ |
+| SXR8.DE | etf | 742.70 | alcista | 59.3 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| EUNL.DE | etf | 131.24 | alcista | 59.1 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| SAP.DE | stock | 189.72 | alcista | 49.2 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| ITX.MC | stock | 59.70 | alcista | 58.3 | ninguna válida | ⚪ espera | 0.30 % | ✅ |
+| TEF.MC | stock | 3.75 | alcista | 70.0 | ninguna válida | ⚪ espera | 0.30 % | ✅ |
+| MC.PA | stock | 373.20 | bajista/indefinida | 42.1 | ninguna válida | ⚪ espera | 0.50 % | ✅ |
+| SIE.DE | stock | 263.55 | alcista | 52.6 | ninguna válida | ⚪ espera | 0.10 % | ✅ |
+| MSFT | stock | 437.14 | alcista | 49.7 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| NVDA | stock | 132.87 | bajista/indefinida | 47.4 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| AMZN | stock | 256.88 | alcista | 63.7 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| META | stock | 690.32 | alcista | 68.6 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| BRK-B | stock | 550.69 | alcista | 64.2 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| JPM | stock | 291.81 | bajista/indefinida | 48.6 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| KO | stock | 88.12 | alcista | 47.7 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| V | stock | 419.13 | alcista | 66.6 | ninguna válida | ⚪ espera | 0.40 % | ✅ |
+| BTC-EUR | crypto | 46098.00 | bajista/indefinida | 48.8 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.77 € &gt; capital 1.00 € |
+| ETH-EUR | crypto | 1471.16 | bajista/indefinida | 53.2 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.94 € &gt; capital 1.00 € |
+| SOL-EUR | crypto | 56.09 | bajista/indefinida | 46.5 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 2.80 € &gt; capital 1.00 € |
+| XRP-EUR | crypto | 0.75 | bajista/indefinida | 48.6 | ninguna válida | ⚪ espera | 1.00 % | ❌ orden mínima real en Kraken ≈ 3.01 € &gt; capital 1.00 € |
+| EURUSD=X | forex | 1.00 | bajista/indefinida | 32.1 | ninguna válida | ⚪ espera | 0.32 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+| EURGBP=X | forex | 1.00 | bajista/indefinida | 52.0 | ninguna válida | ⚪ espera | 0.32 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+| CL=F | commodity | 75.82 | bajista/indefinida | 45.2 | ninguna válida | ⚪ espera | 0.45 % | ❌ solo disponible como derivado/CFD para minoristas (prohibido por las reglas) |
+
+## Historial de decisiones
+
+| Fecha | Tipo | Activo | Decisión | Motivo |
+|---|---|---|---|---|
+| 2026-12-26T15:51 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T14:52 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T13:56 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T13:09 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T11:49 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T10:51 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T09:54 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T08:57 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T08:08 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T07:21 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T05:56 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T05:01 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T04:02 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T03:01 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-26T01:24 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T23:50 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T22:53 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T21:52 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T20:55 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T19:55 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T19:03 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T17:52 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T16:57 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T15:58 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T14:58 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T14:06 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T13:14 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T11:55 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T10:59 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T10:03 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T09:04 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T07:30 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T06:08 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T05:14 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T04:13 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T03:07 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-25T01:27 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-24T23:52 | sim. | IBE.MC | mantener | precio 23.8800 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-24T22:59 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+| 2026-12-24T21:55 | sim. | IBE.MC | mantener | precio 23.9000 €, stop 23.0871 €, objetivo 25.0696 € |
+
+_Los resultados históricos no garantizan resultados futuros._
+</pre>
+<script type="application/json" id="curve">{&quot;paper&quot;: [[&quot;2026-12-15T09:49:36+00:00&quot;, 9.9751], [&quot;2026-12-15T11:55:37+00:00&quot;, 9.9245], [&quot;2026-12-15T14:05:10+00:00&quot;, 9.9076], [&quot;2026-12-15T15:55:33+00:00&quot;, 9.954], [&quot;2026-12-15T17:47:24+00:00&quot;, 9.8823], [&quot;2026-12-15T19:49:41+00:00&quot;, 9.8823], [&quot;2026-12-15T21:31:59+00:00&quot;, 9.8823], [&quot;2026-12-15T23:38:42+00:00&quot;, 9.8527], [&quot;2026-12-16T01:30:40+00:00&quot;, 9.8527], [&quot;2026-12-16T02:58:15+00:00&quot;, 9.8527], [&quot;2026-12-16T03:59:45+00:00&quot;, 9.8527], [&quot;2026-12-16T04:59:43+00:00&quot;, 9.8527], [&quot;2026-12-16T05:57:10+00:00&quot;, 9.8527], [&quot;2026-12-16T07:23:50+00:00&quot;, 9.8527], [&quot;2026-12-16T09:15:35+00:00&quot;, 9.8021], [&quot;2026-12-16T10:08:55+00:00&quot;, 9.8105], [&quot;2026-12-16T11:05:53+00:00&quot;, 9.8021], [&quot;2026-12-16T11:59:49+00:00&quot;, 9.7852], [&quot;2026-12-16T13:20:23+00:00&quot;, 9.7937], [&quot;2026-12-16T14:13:13+00:00&quot;, 9.7726], [&quot;2026-12-16T15:06:21+00:00&quot;, 9.7557], [&quot;2026-12-16T15:57:08+00:00&quot;, 9.7472], [&quot;2026-12-16T16:59:55+00:00&quot;, 9.7472], [&quot;2026-12-16T17:51:13+00:00&quot;, 9.7472], [&quot;2026-12-16T19:02:49+00:00&quot;, 9.7472], [&quot;2026-12-16T19:53:41+00:00&quot;, 9.7472], [&quot;2026-12-16T20:57:25+00:00&quot;, 9.7472], [&quot;2026-12-16T21:56:19+00:00&quot;, 9.7472], [&quot;2026-12-16T22:51:39+00:00&quot;, 9.7472], [&quot;2026-12-16T23:49:53+00:00&quot;, 9.8823], [&quot;2026-12-17T01:23:32+00:00&quot;, 9.8823], [&quot;2026-12-17T02:59:59+00:00&quot;, 9.7472], [&quot;2026-12-17T03:58:38+00:00&quot;, 9.7472], [&quot;2026-12-17T05:02:06+00:00&quot;, 9.7472], [&quot;2026-12-17T05:58:17+00:00&quot;, 9.7472], [&quot;2026-12-17T07:23:09+00:00&quot;, 9.7472], [&quot;2026-12-17T08:17:27+00:00&quot;, 9.7304], [&quot;2026-12-17T09:07:38+00:00&quot;, 9.7937], [&quot;2026-12-17T10:04:09+00:00&quot;, 9.819], [&quot;2026-12-17T10:58:42+00:00&quot;, 9.7979], [&quot;2026-12-17T11:55:52+00:00&quot;, 9.819], [&quot;2026-12-17T13:19:54+00:00&quot;, 9.8274], [&quot;2026-12-17T14:12:34+00:00&quot;, 9.8021], [&quot;2026-12-17T15:02:19+00:00&quot;, 9.8105], [&quot;2026-12-17T15:57:05+00:00&quot;, 9.8443], [&quot;2026-12-17T16:59:16+00:00&quot;, 9.857], [&quot;2026-12-17T17:52:16+00:00&quot;, 9.857], [&quot;2026-12-17T19:05:02+00:00&quot;, 9.857], [&quot;2026-12-17T19:53:02+00:00&quot;, 9.857], [&quot;2026-12-17T20:57:37+00:00&quot;, 9.857], [&quot;2026-12-17T21:54:19+00:00&quot;, 9.857], [&quot;2026-12-17T22:50:38+00:00&quot;, 9.857], [&quot;2026-12-17T23:47:44+00:00&quot;, 9.7472], [&quot;2026-12-18T01:22:36+00:00&quot;, 9.7472], [&quot;2026-12-18T02:06:37+00:00&quot;, 9.7472], [&quot;2026-12-18T03:01:07+00:00&quot;, 9.7472], [&quot;2026-12-18T04:04:13+00:00&quot;, 9.7472], [&quot;2026-12-18T05:03:09+00:00&quot;, 9.7472], [&quot;2026-12-18T05:57:33+00:00&quot;, 9.7472], [&quot;2026-12-18T07:27:19+00:00&quot;, 9.7472], [&quot;2026-12-18T09:06:35+00:00&quot;, 9.8781], [&quot;2026-12-18T10:02:35+00:00&quot;, 9.9034], [&quot;2026-12-18T10:58:47+00:00&quot;, 9.8907], [&quot;2026-12-18T11:56:05+00:00&quot;, 9.8992], [&quot;2026-12-18T13:15:51+00:00&quot;, 9.916], [&quot;2026-12-18T14:06:28+00:00&quot;, 9.916], [&quot;2026-12-18T15:00:05+00:00&quot;, 9.9287], [&quot;2026-12-18T15:54:52+00:00&quot;, 9.9287], [&quot;2026-12-18T16:54:52+00:00&quot;, 9.9329], [&quot;2026-12-18T17:50:27+00:00&quot;, 9.9329], [&quot;2026-12-18T19:07:47+00:00&quot;, 9.9329], [&quot;2026-12-18T19:57:18+00:00&quot;, 9.9329], [&quot;2026-12-18T20:54:34+00:00&quot;, 9.9329], [&quot;2026-12-18T21:52:27+00:00&quot;, 9.9329], [&quot;2026-12-18T22:51:50+00:00&quot;, 9.9329], [&quot;2026-12-18T23:48:03+00:00&quot;, 9.857], [&quot;2026-12-19T01:21:55+00:00&quot;, 9.857], [&quot;2026-12-19T02:05:24+00:00&quot;, 9.857], [&quot;2026-12-19T02:58:29+00:00&quot;, 9.9329], [&quot;2026-12-19T03:58:13+00:00&quot;, 9.9329], [&quot;2026-12-19T04:55:58+00:00&quot;, 9.9329], [&quot;2026-12-19T05:52:54+00:00&quot;, 9.9329], [&quot;2026-12-19T07:12:46+00:00&quot;, 9.9329], [&quot;2026-12-19T07:58:47+00:00&quot;, 9.9329], [&quot;2026-12-19T08:55:40+00:00&quot;, 9.9329], [&quot;2026-12-19T09:53:14+00:00&quot;, 9.9329], [&quot;2026-12-19T10:49:48+00:00&quot;, 9.9329], [&quot;2026-12-19T11:49:29+00:00&quot;, 9.9329], [&quot;2026-12-19T13:05:58+00:00&quot;, 9.9329], [&quot;2026-12-19T13:53:34+00:00&quot;, 9.9329], [&quot;2026-12-19T14:50:07+00:00&quot;, 9.9329], [&quot;2026-12-19T15:50:23+00:00&quot;, 9.9329], [&quot;2026-12-19T16:54:58+00:00&quot;, 9.9329], [&quot;2026-12-19T17:46:41+00:00&quot;, 9.9329], [&quot;2026-12-19T18:58:24+00:00&quot;, 9.9329], [&quot;2026-12-19T19:49:39+00:00&quot;, 9.9329], [&quot;2026-12-19T20:51:35+00:00&quot;, 9.9329], [&quot;2026-12-19T21:49:20+00:00&quot;, 9.9329], [&quot;2026-12-19T22:48:39+00:00&quot;, 9.9329], [&quot;2026-12-19T23:44:47+00:00&quot;, 9.9329], [&quot;2026-12-20T01:18:33+00:00&quot;, 9.9329], [&quot;2026-12-20T01:56:46+00:00&quot;, 9.9329], [&quot;2026-12-20T02:57:59+00:00&quot;, 9.9329], [&quot;2026-12-20T03:58:02+00:00&quot;, 9.9329], [&quot;2026-12-20T04:56:38+00:00&quot;, 9.9329], [&quot;2026-12-20T05:51:46+00:00&quot;, 9.9329], [&quot;2026-12-20T07:17:39+00:00&quot;, 9.9329], [&quot;2026-12-20T08:00:16+00:00&quot;, 9.9329], [&quot;2026-12-20T08:57:42+00:00&quot;, 9.9329], [&quot;2026-12-20T09:52:32+00:00&quot;, 9.9329], [&quot;2026-12-20T10:50:53+00:00&quot;, 9.9329], [&quot;2026-12-20T11:49:47+00:00&quot;, 9.9329], [&quot;2026-12-20T13:11:41+00:00&quot;, 9.9329], [&quot;2026-12-20T14:05:10+00:00&quot;, 9.9329], [&quot;2026-12-20T15:00:31+00:00&quot;, 9.9329], [&quot;2026-12-20T15:54:02+00:00&quot;, 9.9329], [&quot;2026-12-20T17:17:42+00:00&quot;, 9.9329], [&quot;2026-12-20T17:59:14+00:00&quot;, 9.9329], [&quot;2026-12-20T19:04:49+00:00&quot;, 9.9329], [&quot;2026-12-20T19:51:53+00:00&quot;, 9.9329], [&quot;2026-12-20T21:11:37+00:00&quot;, 9.9329], [&quot;2026-12-20T22:00:26+00:00&quot;, 9.9329], [&quot;2026-12-20T22:59:43+00:00&quot;, 9.9329], [&quot;2026-12-20T23:56:49+00:00&quot;, 9.9329], [&quot;2026-12-21T01:48:17+00:00&quot;, 9.9329], [&quot;2026-12-21T03:09:33+00:00&quot;, 9.9329], [&quot;2026-12-21T04:14:37+00:00&quot;, 9.9329], [&quot;2026-12-21T05:18:36+00:00&quot;, 9.9329], [&quot;2026-12-21T06:16:38+00:00&quot;, 9.9329], [&quot;2026-12-21T07:45:10+00:00&quot;, 9.9329], [&quot;2026-12-21T09:22:22+00:00&quot;, 9.8738], [&quot;2026-12-21T10:20:12+00:00&quot;, 9.8696], [&quot;2026-12-21T11:07:59+00:00&quot;, 9.8907], [&quot;2026-12-21T12:00:01+00:00&quot;, 9.9118], [&quot;2026-12-21T13:27:10+00:00&quot;, 9.9203], [&quot;2026-12-21T15:09:02+00:00&quot;, 9.9287], [&quot;2026-12-21T16:03:40+00:00&quot;, 9.9076], [&quot;2026-12-21T17:03:46+00:00&quot;, 9.9287], [&quot;2026-12-21T17:57:19+00:00&quot;, 9.9287], [&quot;2026-12-21T19:10:27+00:00&quot;, 9.9287], [&quot;2026-12-21T19:57:30+00:00&quot;, 9.9287], [&quot;2026-12-21T20:58:33+00:00&quot;, 9.9287], [&quot;2026-12-21T21:56:14+00:00&quot;, 9.9287], [&quot;2026-12-21T22:55:56+00:00&quot;, 9.9287], [&quot;2026-12-21T23:51:16+00:00&quot;, 9.9329], [&quot;2026-12-22T01:28:15+00:00&quot;, 9.9329], [&quot;2026-12-22T03:08:49+00:00&quot;, 9.9287], [&quot;2026-12-22T04:08:09+00:00&quot;, 9.9287], [&quot;2026-12-22T05:09:35+00:00&quot;, 9.9287], [&quot;2026-12-22T06:03:57+00:00&quot;, 9.9287], [&quot;2026-12-22T07:30:55+00:00&quot;, 9.9287], [&quot;2026-12-22T09:06:58+00:00&quot;, 10.0131], [&quot;2026-12-22T10:05:26+00:00&quot;, 10.0131], [&quot;2026-12-22T11:00:58+00:00&quot;, 10.0004], [&quot;2026-12-22T11:58:37+00:00&quot;, 9.9793], [&quot;2026-12-22T13:23:55+00:00&quot;, 9.9878], [&quot;2026-12-22T15:05:49+00:00&quot;, 10.0131], [&quot;2026-12-22T16:05:10+00:00&quot;, 10.0215], [&quot;2026-12-22T17:06:50+00:00&quot;, 10.0342], [&quot;2026-12-22T17:58:17+00:00&quot;, 10.0342], [&quot;2026-12-22T19:14:13+00:00&quot;, 10.0342], [&quot;2026-12-22T20:02:16+00:00&quot;, 10.0342], [&quot;2026-12-22T20:59:45+00:00&quot;, 10.0342], [&quot;2026-12-22T21:54:53+00:00&quot;, 10.0342], [&quot;2026-12-22T22:53:27+00:00&quot;, 10.0342], [&quot;2026-12-22T23:52:07+00:00&quot;, 9.9287], [&quot;2026-12-23T01:28:20+00:00&quot;, 9.9287], [&quot;2026-12-23T03:05:46+00:00&quot;, 9.9287], [&quot;2026-12-23T04:10:14+00:00&quot;, 9.9287], [&quot;2026-12-23T05:09:51+00:00&quot;, 9.9287], [&quot;2026-12-23T06:03:29+00:00&quot;, 9.9287], [&quot;2026-12-23T07:31:21+00:00&quot;, 9.9287], [&quot;2026-12-23T09:07:50+00:00&quot;, 10.0426], [&quot;2026-12-23T10:06:55+00:00&quot;, 10.0679], [&quot;2026-12-23T11:01:52+00:00&quot;, 10.0679], [&quot;2026-12-23T11:58:06+00:00&quot;, 10.0764], [&quot;2026-12-23T13:23:18+00:00&quot;, 10.0722], [&quot;2026-12-23T14:19:33+00:00&quot;, 10.0764], [&quot;2026-12-23T15:10:46+00:00&quot;, 10.1101], [&quot;2026-12-23T16:04:47+00:00&quot;, 10.1186], [&quot;2026-12-23T17:06:34+00:00&quot;, 10.1017], [&quot;2026-12-23T17:58:37+00:00&quot;, 10.1017], [&quot;2026-12-23T19:14:27+00:00&quot;, 10.1017], [&quot;2026-12-23T19:58:08+00:00&quot;, 10.1017], [&quot;2026-12-23T20:58:32+00:00&quot;, 10.1017], [&quot;2026-12-23T21:55:41+00:00&quot;, 10.1017], [&quot;2026-12-23T22:55:54+00:00&quot;, 10.1017], [&quot;2026-12-23T23:52:25+00:00&quot;, 10.0342], [&quot;2026-12-24T01:27:14+00:00&quot;, 10.0342], [&quot;2026-12-24T03:07:39+00:00&quot;, 10.0342], [&quot;2026-12-24T04:11:09+00:00&quot;, 10.0342], [&quot;2026-12-24T05:11:54+00:00&quot;, 10.0342], [&quot;2026-12-24T06:05:28+00:00&quot;, 10.0342], [&quot;2026-12-24T07:31:17+00:00&quot;, 10.0342], [&quot;2026-12-24T09:09:19+00:00&quot;, 10.1017], [&quot;2026-12-24T10:06:52+00:00&quot;, 10.1101], [&quot;2026-12-24T11:09:28+00:00&quot;, 10.1144], [&quot;2026-12-24T11:59:15+00:00&quot;, 10.1059], [&quot;2026-12-24T13:23:18+00:00&quot;, 10.1101], [&quot;2026-12-24T14:17:16+00:00&quot;, 10.1101], [&quot;2026-12-24T15:05:04+00:00&quot;, 10.1101], [&quot;2026-12-24T16:03:58+00:00&quot;, 10.1101], [&quot;2026-12-24T17:03:57+00:00&quot;, 10.1101], [&quot;2026-12-24T17:56:51+00:00&quot;, 10.1101], [&quot;2026-12-24T19:08:17+00:00&quot;, 10.1101], [&quot;2026-12-24T19:56:57+00:00&quot;, 10.1101], [&quot;2026-12-24T20:57:40+00:00&quot;, 10.1101], [&quot;2026-12-24T21:55:13+00:00&quot;, 10.1101], [&quot;2026-12-24T22:59:07+00:00&quot;, 10.1101], [&quot;2026-12-24T23:52:15+00:00&quot;, 10.1017], [&quot;2026-12-25T01:27:41+00:00&quot;, 10.1017], [&quot;2026-12-25T03:07:27+00:00&quot;, 10.1017], [&quot;2026-12-25T04:13:09+00:00&quot;, 10.1017], [&quot;2026-12-25T05:14:16+00:00&quot;, 10.1017], [&quot;2026-12-25T06:08:35+00:00&quot;, 10.1017], [&quot;2026-12-25T07:30:54+00:00&quot;, 10.1017], [&quot;2026-12-25T09:04:55+00:00&quot;, 10.1101], [&quot;2026-12-25T10:03:15+00:00&quot;, 10.1101], [&quot;2026-12-25T10:59:56+00:00&quot;, 10.1101], [&quot;2026-12-25T11:55:11+00:00&quot;, 10.1101], [&quot;2026-12-25T13:14:02+00:00&quot;, 10.1101], [&quot;2026-12-25T14:06:17+00:00&quot;, 10.1101], [&quot;2026-12-25T14:58:53+00:00&quot;, 10.1101], [&quot;2026-12-25T15:58:01+00:00&quot;, 10.1101], [&quot;2026-12-25T16:57:45+00:00&quot;, 10.1101], [&quot;2026-12-25T17:52:14+00:00&quot;, 10.1101], [&quot;2026-12-25T19:03:49+00:00&quot;, 10.1101], [&quot;2026-12-25T19:55:28+00:00&quot;, 10.1101], [&quot;2026-12-25T20:55:37+00:00&quot;, 10.1101], [&quot;2026-12-25T21:52:38+00:00&quot;, 10.1101], [&quot;2026-12-25T22:53:42+00:00&quot;, 10.1101], [&quot;2026-12-25T23:50:04+00:00&quot;, 10.1101], [&quot;2026-12-26T01:24:26+00:00&quot;, 10.1101], [&quot;2026-12-26T03:01:52+00:00&quot;, 10.1101], [&quot;2026-12-26T04:02:37+00:00&quot;, 10.1101], [&quot;2026-12-26T05:01:49+00:00&quot;, 10.1101], [&quot;2026-12-26T05:56:40+00:00&quot;, 10.1101], [&quot;2026-12-26T07:21:52+00:00&quot;, 10.1101], [&quot;2026-12-26T08:08:30+00:00&quot;, 10.1101], [&quot;2026-12-26T08:57:59+00:00&quot;, 10.1101], [&quot;2026-12-26T09:54:29+00:00&quot;, 10.1101], [&quot;2026-12-26T10:51:05+00:00&quot;, 10.1101], [&quot;2026-12-26T11:49:43+00:00&quot;, 10.1101], [&quot;2026-12-26T13:09:44+00:00&quot;, 10.1101], [&quot;2026-12-26T13:56:24+00:00&quot;, 10.1101], [&quot;2026-12-26T14:52:17+00:00&quot;, 10.1101], [&quot;2026-12-26T15:51:06+00:00&quot;, 10.1101]]}</script></body></html>

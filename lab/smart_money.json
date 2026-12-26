@@ -1,0 +1,1485 @@
+{
+ "generated_at": "2026-12-20T06:15:23+00:00",
+ "investors": {
+  "Warren Buffett (Berkshire Hathaway)": {
+   "registered_name": "BERKSHIRE HATHAWAY INC",
+   "last_filing": "2026-11-16",
+   "report_date": "2026-09-30",
+   "positions": 30,
+   "top": [
+    {
+     "name": "APPLE INC",
+     "ticker": "AAPL",
+     "weight": 0.2495
+    },
+    {
+     "name": "AMERICAN EXPRESS CO",
+     "ticker": "AXP",
+     "weight": 0.1516
+    },
+    {
+     "name": "COCA COLA CO",
+     "ticker": "KO",
+     "weight": 0.1132
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0891
+    },
+    {
+     "name": "BANK OF AMER CORP",
+     "ticker": null,
+     "weight": 0.0816
+    },
+    {
+     "name": "CHEVRON CORPORATION",
+     "ticker": "CVX",
+     "weight": 0.0566
+    },
+    {
+     "name": "OCCIDENTAL PETE CORP",
+     "ticker": null,
+     "weight": 0.0482
+    },
+    {
+     "name": "MOODYS CORP",
+     "ticker": null,
+     "weight": 0.0368
+    },
+    {
+     "name": "CHUBB LIMITED",
+     "ticker": null,
+     "weight": 0.0366
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0305
+    }
+   ],
+   "new_buys": [
+    "BENDING SPOONS SPA"
+   ],
+   "sold_out": [],
+   "copy_test": [
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-14",
+     "copy": 0.023551042540792173,
+     "sp500": 0.027555468600041655,
+     "mapped": 6
+    },
+    {
+     "from": "2025-02-14",
+     "to": "2025-05-15",
+     "copy": -0.0590204585150906,
+     "sp500": -0.03155648654939147,
+     "mapped": 6
+    },
+    {
+     "from": "2025-05-15",
+     "to": "2025-08-14",
+     "copy": 0.021963099197290448,
+     "sp500": 0.09228396200699662,
+     "mapped": 6
+    },
+    {
+     "from": "2025-08-14",
+     "to": "2025-11-14",
+     "copy": 0.028855688572814526,
+     "sp500": 0.04183266913419237,
+     "mapped": 6
+    },
+    {
+     "from": "2025-11-14",
+     "to": "2026-02-17",
+     "copy": 0.041064118118251246,
+     "sp500": 0.016251667627858568,
+     "mapped": 6
+    },
+    {
+     "from": "2026-02-17",
+     "to": "2026-05-15",
+     "copy": 0.06658137224105372,
+     "sp500": 0.08247786386151934,
+     "mapped": 6
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-08-14",
+     "copy": 0.03801472458403934,
+     "sp500": 0.05028619235723264,
+     "mapped": 6
+    },
+    {
+     "from": "2026-08-14",
+     "to": "2026-11-16",
+     "copy": -0.009151125988236067,
+     "sp500": -0.0468738096576492,
+     "mapped": 6
+    },
+    {
+     "from": "2026-11-16",
+     "to": "2026-12-20",
+     "copy": -0.040271014094987845,
+     "sp500": -0.01697411629352008,
+     "mapped": 6
+    }
+   ]
+  },
+  "Michael Burry (Scion)": {
+   "registered_name": "Scion Asset Management, LLC",
+   "last_filing": "2025-11-03",
+   "report_date": "2025-09-30",
+   "positions": 4,
+   "top": [
+    {
+     "name": "MOLINA HEALTHCARE INC",
+     "ticker": "MOH",
+     "weight": 0.3511
+    },
+    {
+     "name": "LULULEMON ATHLETICA INC",
+     "ticker": "LULU",
+     "weight": 0.2611
+    },
+    {
+     "name": "SLM CORP",
+     "ticker": "SLM",
+     "weight": 0.195
+    },
+    {
+     "name": "BRUKER CORP",
+     "ticker": "BRKR",
+     "weight": 0.1928
+    }
+   ],
+   "new_buys": [
+    "MOLINA HEALTHCARE INC",
+    "SLM CORP",
+    "BRUKER CORP"
+   ],
+   "sold_out": [
+    "LAUDER ESTEE COS INC",
+    "BRUKER CORP",
+    "REGENERON PHARMACEUTICALS",
+    "MERCADOLIBRE INC",
+    "UNITEDHEALTH GROUP INC"
+   ],
+   "copy_test": [
+    {
+     "from": "2023-11-14",
+     "to": "2024-02-14",
+     "copy": 0.04624331126375574,
+     "sp500": 0.11106900612317006,
+     "mapped": 7
+    },
+    {
+     "from": "2024-02-14",
+     "to": "2024-05-15",
+     "copy": 0.1082828716220968,
+     "sp500": 0.06259907638680007,
+     "mapped": 10
+    },
+    {
+     "from": "2024-05-15",
+     "to": "2024-08-14",
+     "copy": -0.08173227363405759,
+     "sp500": 0.02636937961150787,
+     "mapped": 8
+    },
+    {
+     "from": "2024-08-14",
+     "to": "2024-11-14",
+     "copy": 0.06964119161341716,
+     "sp500": 0.0912183459051723,
+     "mapped": 5
+    },
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-14",
+     "copy": 0.166811590883192,
+     "sp500": 0.027555468600041655,
+     "mapped": 4
+    },
+    {
+     "from": "2025-02-14",
+     "to": "2025-05-15",
+     "copy": -0.11386384266496376,
+     "sp500": -0.03155648654939147,
+     "mapped": 9
+    },
+    {
+     "from": "2025-08-14",
+     "to": "2025-11-03",
+     "copy": 0.07224755971745662,
+     "sp500": 0.059524015693970034,
+     "mapped": 5
+    },
+    {
+     "from": "2025-11-03",
+     "to": "2026-12-20",
+     "copy": 0.029600178604358873,
+     "sp500": 0.06446276533173956,
+     "mapped": 4
+    }
+   ]
+  },
+  "Bill Ackman (Pershing Square)": {
+   "registered_name": "Pershing Square Capital Management, L.P.",
+   "last_filing": "2026-05-15",
+   "report_date": "2026-03-31",
+   "positions": 11,
+   "top": [
+    {
+     "name": "BROOKFIELD CORP",
+     "ticker": "BN",
+     "weight": 0.1762
+    },
+    {
+     "name": "AMAZON COM INC",
+     "ticker": "AMZN",
+     "weight": 0.1739
+    },
+    {
+     "name": "UBER TECHNOLOGIES INC",
+     "ticker": "UBER",
+     "weight": 0.1571
+    },
+    {
+     "name": "MICROSOFT CORP",
+     "ticker": "MSFT",
+     "weight": 0.1526
+    },
+    {
+     "name": "RESTAURANT BRANDS INTL INC",
+     "ticker": null,
+     "weight": 0.122
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "ticker": "META",
+     "weight": 0.111
+    },
+    {
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "ticker": "HHH",
+     "weight": 0.087
+    },
+    {
+     "name": "SEAPORT ENTMT GROUP INC",
+     "ticker": null,
+     "weight": 0.0079
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0065
+    },
+    {
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "ticker": "HTZ",
+     "weight": 0.0051
+    }
+   ],
+   "new_buys": [
+    "MICROSOFT CORP"
+   ],
+   "sold_out": [
+    "HILTON WORLDWIDE HLDGS INC"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-05-15",
+     "to": "2024-08-14",
+     "copy": -0.045281984443076115,
+     "sp500": 0.02636937961150787,
+     "mapped": 5
+    },
+    {
+     "from": "2024-08-14",
+     "to": "2024-11-14",
+     "copy": 0.13052577981030566,
+     "sp500": 0.0912183459051723,
+     "mapped": 7
+    },
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-14",
+     "copy": 0.011239740296534042,
+     "sp500": 0.027555468600041655,
+     "mapped": 7
+    },
+    {
+     "from": "2025-02-14",
+     "to": "2025-05-15",
+     "copy": -0.08511167960964057,
+     "sp500": -0.03155648654939147,
+     "mapped": 7
+    },
+    {
+     "from": "2025-05-15",
+     "to": "2025-08-14",
+     "copy": 0.07513411915659055,
+     "sp500": 0.09228396200699662,
+     "mapped": 7
+    },
+    {
+     "from": "2025-08-14",
+     "to": "2025-11-14",
+     "copy": 0.08067799592784902,
+     "sp500": 0.04183266913419237,
+     "mapped": 9
+    },
+    {
+     "from": "2025-11-14",
+     "to": "2026-02-17",
+     "copy": 0.02980166458020639,
+     "sp500": 0.016251667627858568,
+     "mapped": 8
+    },
+    {
+     "from": "2026-02-17",
+     "to": "2026-05-15",
+     "copy": 0.08560264458062587,
+     "sp500": 0.08247786386151934,
+     "mapped": 8
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-12-20",
+     "copy": -0.13020683310633735,
+     "sp500": -0.015936751402350402,
+     "mapped": 8
+    }
+   ]
+  },
+  "Stanley Druckenmiller (Duquesne)": {
+   "registered_name": "Duquesne Family Office LLC",
+   "last_filing": "2026-11-16",
+   "report_date": "2026-09-30",
+   "positions": 60,
+   "top": [
+    {
+     "name": "NATERA INC",
+     "ticker": "NTRA",
+     "weight": 0.3149
+    },
+    {
+     "name": "SEAGATE TECHNOLOGY HLDNGS PL",
+     "ticker": null,
+     "weight": 0.076
+    },
+    {
+     "name": "AMAZON COM INC",
+     "ticker": "AMZN",
+     "weight": 0.0464
+    },
+    {
+     "name": "FOX CORP",
+     "ticker": "FOXA",
+     "weight": 0.046
+    },
+    {
+     "name": "YPF SOCIEDAD ANONIMA",
+     "ticker": "YPF",
+     "weight": 0.0428
+    },
+    {
+     "name": "UNITY SOFTWARE INC",
+     "ticker": "U",
+     "weight": 0.039
+    },
+    {
+     "name": "SEA LTD",
+     "ticker": "SE",
+     "weight": 0.0374
+    },
+    {
+     "name": "ISHARES INC",
+     "ticker": null,
+     "weight": 0.0303
+    },
+    {
+     "name": "INSMED INC",
+     "ticker": "INSM",
+     "weight": 0.0301
+    },
+    {
+     "name": "REVOLUTION MEDICINES INC",
+     "ticker": "RVMD",
+     "weight": 0.0216
+    }
+   ],
+   "new_buys": [
+    "SOMNIGROUP INTERNATIONAL INC",
+    "NEWMONT CORP",
+    "BARRICK MNG CORP",
+    "AGNICO EAGLE MINES LTD",
+    "WESTERN DIGITAL CORP",
+    "APPLOVIN CORP",
+    "SPACE EXPLORATION TECHN CORP",
+    "TTM TECHNOLOGIES INC"
+   ],
+   "sold_out": [
+    "ALPHABET INC",
+    "UNITED AIRLS HLDGS INC",
+    "SANDISK CORP",
+    "DELTA AIR LINES INC",
+    "D R HORTON INC",
+    "ADVANCED MICRO DEVICES INC",
+    "CLEVELAND-CLIFFS INC NEW",
+    "HUT 8 CORP"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-14",
+     "copy": 0.021905332341322414,
+     "sp500": 0.027555468600041655,
+     "mapped": 6
+    },
+    {
+     "from": "2025-02-14",
+     "to": "2025-05-15",
+     "copy": 0.03432050728653526,
+     "sp500": -0.03155648654939147,
+     "mapped": 5
+    },
+    {
+     "from": "2025-05-15",
+     "to": "2025-08-15",
+     "copy": 0.15874561247779853,
+     "sp500": 0.08972661737834553,
+     "mapped": 7
+    },
+    {
+     "from": "2025-08-15",
+     "to": "2025-11-14",
+     "copy": 0.1168341055732131,
+     "sp500": 0.044277617378893686,
+     "mapped": 6
+    },
+    {
+     "from": "2025-11-14",
+     "to": "2026-02-17",
+     "copy": -0.07523729804069935,
+     "sp500": 0.016251667627858568,
+     "mapped": 6
+    },
+    {
+     "from": "2026-02-17",
+     "to": "2026-05-15",
+     "copy": 0.010180236680894869,
+     "sp500": 0.08247786386151934,
+     "mapped": 6
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-08-14",
+     "copy": 0.18797041988110233,
+     "sp500": 0.05028619235723264,
+     "mapped": 7
+    },
+    {
+     "from": "2026-08-14",
+     "to": "2026-11-16",
+     "copy": -0.042934467866694796,
+     "sp500": -0.0468738096576492,
+     "mapped": 7
+    },
+    {
+     "from": "2026-11-16",
+     "to": "2026-12-20",
+     "copy": 0.07227672606030425,
+     "sp500": -0.01697411629352008,
+     "mapped": 8
+    }
+   ]
+  },
+  "David Tepper (Appaloosa)": {
+   "registered_name": "Appaloosa LP",
+   "last_filing": "2026-11-16",
+   "report_date": "2026-09-30",
+   "positions": 24,
+   "top": [
+    {
+     "name": "MICRON TECHNOLOGY INC",
+     "ticker": "MU",
+     "weight": 0.1761
+    },
+    {
+     "name": "AMAZON COM INC",
+     "ticker": "AMZN",
+     "weight": 0.1475
+    },
+    {
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "ticker": null,
+     "weight": 0.095
+    },
+    {
+     "name": "SPACE EXPLORATION TECHN CORP",
+     "ticker": null,
+     "weight": 0.0736
+    },
+    {
+     "name": "UBER TECHNOLOGIES INC",
+     "ticker": "UBER",
+     "weight": 0.0663
+    },
+    {
+     "name": "NVIDIA CORPORATION",
+     "ticker": "NVDA",
+     "weight": 0.0604
+    },
+    {
+     "name": "ISHARES INC",
+     "ticker": null,
+     "weight": 0.0509
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "ticker": "META",
+     "weight": 0.0504
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0451
+    },
+    {
+     "name": "VISTRA CORP",
+     "ticker": "VST",
+     "weight": 0.0387
+    }
+   ],
+   "new_buys": [
+    "ORACLE CORP",
+    "APPLIED MATLS INC",
+    "MODINE MFG CO",
+    "PG&E CORP"
+   ],
+   "sold_out": [
+    "ADVANCED MICRO DEVICES INC",
+    "BROADCOM INC",
+    "QUALCOMM INC",
+    "WHIRLPOOL CORP",
+    "GOODYEAR TIRE & RUBR CO"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-10",
+     "copy": 0.049821892622655295,
+     "sp500": 0.019381478845842404,
+     "mapped": 10
+    },
+    {
+     "from": "2025-02-10",
+     "to": "2025-05-15",
+     "copy": -0.056615640239366875,
+     "sp500": -0.02379094683659566,
+     "mapped": 9
+    },
+    {
+     "from": "2025-05-15",
+     "to": "2025-08-14",
+     "copy": 0.08830106954137497,
+     "sp500": 0.09228396200699662,
+     "mapped": 9
+    },
+    {
+     "from": "2025-08-14",
+     "to": "2025-11-13",
+     "copy": 0.06352836912287688,
+     "sp500": 0.04200320227549126,
+     "mapped": 10
+    },
+    {
+     "from": "2025-11-13",
+     "to": "2026-02-17",
+     "copy": -0.0003376998977338167,
+     "sp500": 0.016085348955466428,
+     "mapped": 7
+    },
+    {
+     "from": "2026-02-17",
+     "to": "2026-05-15",
+     "copy": 0.1589452869367276,
+     "sp500": 0.08247786386151934,
+     "mapped": 8
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-08-14",
+     "copy": 0.024963938455704812,
+     "sp500": 0.05028619235723264,
+     "mapped": 8
+    },
+    {
+     "from": "2026-08-14",
+     "to": "2026-11-16",
+     "copy": -0.1447792569168887,
+     "sp500": -0.0468738096576492,
+     "mapped": 8
+    },
+    {
+     "from": "2026-11-16",
+     "to": "2026-12-20",
+     "copy": 0.01629244192680736,
+     "sp500": -0.01697411629352008,
+     "mapped": 7
+    }
+   ]
+  },
+  "Li Lu (Himalaya Capital)": {
+   "registered_name": "Himalaya Capital Management LLC",
+   "last_filing": "2026-11-16",
+   "report_date": "2026-09-30",
+   "positions": 8,
+   "top": [
+    {
+     "name": "PDD HOLDINGS INC",
+     "ticker": "PDD",
+     "weight": 0.2424
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.2314
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.2209
+    },
+    {
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "ticker": "BRK-B",
+     "weight": 0.1459
+    },
+    {
+     "name": "EAST WEST BANCORP INC",
+     "ticker": "EWBC",
+     "weight": 0.091
+    },
+    {
+     "name": "TENCENT MUSIC ENTERTAINM",
+     "ticker": null,
+     "weight": 0.0311
+    },
+    {
+     "name": "CROCS INC",
+     "ticker": "CROX",
+     "weight": 0.0275
+    },
+    {
+     "name": "APPLE INC",
+     "ticker": "AAPL",
+     "weight": 0.0097
+    }
+   ],
+   "new_buys": [],
+   "sold_out": [],
+   "copy_test": [
+    {
+     "from": "2024-11-14",
+     "to": "2025-02-14",
+     "copy": 0.08605536401815948,
+     "sp500": 0.027555468600041655,
+     "mapped": 6
+    },
+    {
+     "from": "2025-02-14",
+     "to": "2025-05-15",
+     "copy": -0.0705756950205703,
+     "sp500": -0.03155648654939147,
+     "mapped": 6
+    },
+    {
+     "from": "2025-05-15",
+     "to": "2025-08-14",
+     "copy": 0.11132425426323513,
+     "sp500": 0.09228396200699662,
+     "mapped": 6
+    },
+    {
+     "from": "2025-08-14",
+     "to": "2025-11-12",
+     "copy": 0.06708856437833585,
+     "sp500": 0.059586001935674204,
+     "mapped": 7
+    },
+    {
+     "from": "2025-11-12",
+     "to": "2026-02-17",
+     "copy": 0.04506300107995631,
+     "sp500": -0.0007755996562496259,
+     "mapped": 7
+    },
+    {
+     "from": "2026-02-17",
+     "to": "2026-05-15",
+     "copy": 0.08766959714663716,
+     "sp500": 0.08247786386151934,
+     "mapped": 7
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-08-14",
+     "copy": 0.043130383805071504,
+     "sp500": 0.05028619235723264,
+     "mapped": 7
+    },
+    {
+     "from": "2026-08-14",
+     "to": "2026-11-16",
+     "copy": 0.007807558077485233,
+     "sp500": -0.0468738096576492,
+     "mapped": 7
+    },
+    {
+     "from": "2026-11-16",
+     "to": "2026-12-20",
+     "copy": -0.02549406860808729,
+     "sp500": -0.01697411629352008,
+     "mapped": 7
+    }
+   ]
+  },
+  "Seth Klarman (Baupost)": {
+   "registered_name": "BAUPOST GROUP LLC/MA",
+   "last_filing": "2026-11-13",
+   "report_date": "2026-09-30",
+   "positions": 21,
+   "top": [
+    {
+     "name": "AMAZON COM INC",
+     "ticker": "AMZN",
+     "weight": 0.1849
+    },
+    {
+     "name": "ELEVANCE HEALTH INC FORMERLY",
+     "ticker": null,
+     "weight": 0.0983
+    },
+    {
+     "name": "RESTAURANT BRANDS INTL INC",
+     "ticker": null,
+     "weight": 0.0951
+    },
+    {
+     "name": "GENUINE PARTS CO",
+     "ticker": "GPC",
+     "weight": 0.0772
+    },
+    {
+     "name": "FERGUSON ENTERPRISES INC",
+     "ticker": null,
+     "weight": 0.0693
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0641
+    },
+    {
+     "name": "WESCO INTL INC",
+     "ticker": null,
+     "weight": 0.0512
+    },
+    {
+     "name": "VISA INC",
+     "ticker": "V",
+     "weight": 0.0499
+    },
+    {
+     "name": "UNION PAC CORP",
+     "ticker": null,
+     "weight": 0.0429
+    },
+    {
+     "name": "AON PLC",
+     "ticker": "AON",
+     "weight": 0.037
+    }
+   ],
+   "new_buys": [
+    "HONEYWELL AEROSPACE INC",
+    "SITEONE LANDSCAPE SUPPLY INC"
+   ],
+   "sold_out": [
+    "TELEFLEX INCORPORATED",
+    "NORWEGIAN CRUISE LINE HLDGS",
+    "LIBERTY GLOBAL LTD",
+    "DNOW INC"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-11-13",
+     "to": "2025-02-13",
+     "copy": 0.01771958321231019,
+     "sp500": 0.020998305356885405,
+     "mapped": 6
+    },
+    {
+     "from": "2025-02-13",
+     "to": "2025-05-14",
+     "copy": -0.09177243413504568,
+     "sp500": -0.036311079203060426,
+     "mapped": 4
+    },
+    {
+     "from": "2025-05-14",
+     "to": "2025-08-13",
+     "copy": 0.16343849329851254,
+     "sp500": 0.09751695089110668,
+     "mapped": 3
+    },
+    {
+     "from": "2025-08-13",
+     "to": "2025-11-13",
+     "copy": 0.10220576530331721,
+     "sp500": 0.04210014539255513,
+     "mapped": 4
+    },
+    {
+     "from": "2025-11-13",
+     "to": "2026-02-13",
+     "copy": -0.0013770181799946195,
+     "sp500": 0.014448577897342219,
+     "mapped": 3
+    },
+    {
+     "from": "2026-02-13",
+     "to": "2026-05-14",
+     "copy": 0.1722524914563327,
+     "sp500": 0.09742571750664641,
+     "mapped": 3
+    },
+    {
+     "from": "2026-05-14",
+     "to": "2026-08-13",
+     "copy": 0.09393640048052347,
+     "sp500": 0.03971025656107341,
+     "mapped": 5
+    },
+    {
+     "from": "2026-08-13",
+     "to": "2026-11-13",
+     "copy": -0.023311989834100655,
+     "sp500": -0.030223183033438183,
+     "mapped": 5
+    },
+    {
+     "from": "2026-11-13",
+     "to": "2026-12-20",
+     "copy": -0.03355687633963853,
+     "sp500": -0.035764917273199304,
+     "mapped": 5
+    }
+   ]
+  },
+  "David Einhorn (Greenlight)": {
+   "registered_name": "GREENLIGHT CAPITAL INC",
+   "last_filing": "2024-02-14",
+   "report_date": "2023-12-31",
+   "positions": 40,
+   "top": [
+    {
+     "name": "GREEN BRICK PARTNERS INC",
+     "ticker": "GRBK",
+     "weight": 0.2892
+    },
+    {
+     "name": "CONSOL ENERGY INC NEW",
+     "ticker": null,
+     "weight": 0.1034
+    },
+    {
+     "name": "BRIGHTHOUSE FINL INC",
+     "ticker": null,
+     "weight": 0.0786
+    },
+    {
+     "name": "KYNDRYL HLDGS INC",
+     "ticker": "KD",
+     "weight": 0.0645
+    },
+    {
+     "name": "TENET HEALTHCARE CORP",
+     "ticker": "THC",
+     "weight": 0.0486
+    },
+    {
+     "name": "THE ODP CORP",
+     "ticker": null,
+     "weight": 0.0481
+    },
+    {
+     "name": "ALIGHT INC",
+     "ticker": null,
+     "weight": 0.0385
+    },
+    {
+     "name": "SPDR GOLD TR",
+     "ticker": null,
+     "weight": 0.0361
+    },
+    {
+     "name": "TECK RESOURCES LTD",
+     "ticker": "TECK",
+     "weight": 0.032
+    },
+    {
+     "name": "LIVANOVA PLC",
+     "ticker": "LIVN",
+     "weight": 0.0311
+    }
+   ],
+   "new_buys": [
+    "ALIGHT INC",
+    "VIATRIS INC",
+    "AERCAP HOLDINGS NV",
+    "SPDR SER TR",
+    "INVESCO EXCHANGE TRADED FD T",
+    "KENVUE INC",
+    "TEVA PHARMACEUTICAL INDS LTD"
+   ],
+   "sold_out": [
+    "SOUTHWESTERN ENERGY CO",
+    "ISHARES SILVER TR",
+    "ACTIVISION BLIZZARD INC",
+    "RESIDEO TECHNOLOGIES INC",
+    "ADVANCE AUTO PARTS INC",
+    "FINSERV ACQUISITION CORP II"
+   ],
+   "copy_test": [
+    {
+     "from": "2022-02-14",
+     "to": "2022-05-16",
+     "copy": 0.15638098040701118,
+     "sp500": -0.08867476117259188,
+     "mapped": 3
+    },
+    {
+     "from": "2022-05-16",
+     "to": "2022-08-15",
+     "copy": 0.04195443760146674,
+     "sp500": 0.07190879371393866,
+     "mapped": 3
+    },
+    {
+     "from": "2022-08-15",
+     "to": "2022-11-14",
+     "copy": -0.09195860837521545,
+     "sp500": -0.07867367296278827,
+     "mapped": 3
+    },
+    {
+     "from": "2022-11-14",
+     "to": "2023-02-14",
+     "copy": 0.326455896560225,
+     "sp500": 0.044341009687585586,
+     "mapped": 4
+    },
+    {
+     "from": "2023-02-14",
+     "to": "2023-05-15",
+     "copy": 0.08778956394802753,
+     "sp500": 0.0008966535092402861,
+     "mapped": 4
+    },
+    {
+     "from": "2023-05-15",
+     "to": "2023-08-14",
+     "copy": 0.026367322240491597,
+     "sp500": 0.08498577457204015,
+     "mapped": 4
+    },
+    {
+     "from": "2023-08-14",
+     "to": "2023-11-14",
+     "copy": -0.07837819856099376,
+     "sp500": 0.0013836461025951152,
+     "mapped": 4
+    },
+    {
+     "from": "2023-11-14",
+     "to": "2024-02-14",
+     "copy": 0.17202278631772686,
+     "sp500": 0.11106900612317006,
+     "mapped": 5
+    },
+    {
+     "from": "2024-02-14",
+     "to": "2026-12-20",
+     "copy": 0.6991104982396257,
+     "sp500": 0.45895261239695406,
+     "mapped": 5
+    }
+   ]
+  },
+  "Ray Dalio (Bridgewater)": {
+   "registered_name": "Bridgewater Associates, LP",
+   "last_filing": "2026-11-16",
+   "report_date": "2026-09-30",
+   "positions": 974,
+   "top": [
+    {
+     "name": "STATE STR SPDR S&P 500 ETF T",
+     "ticker": null,
+     "weight": 0.1129
+    },
+    {
+     "name": "ISHARES TR",
+     "ticker": null,
+     "weight": 0.0502
+    },
+    {
+     "name": "NVIDIA CORPORATION",
+     "ticker": "NVDA",
+     "weight": 0.0267
+    },
+    {
+     "name": "BROADCOM INC",
+     "ticker": "AVGO",
+     "weight": 0.0201
+    },
+    {
+     "name": "LAM RESEARCH CORP",
+     "ticker": "LRCX",
+     "weight": 0.0151
+    },
+    {
+     "name": "ADVANCED MICRO DEVICES INC",
+     "ticker": "AMD",
+     "weight": 0.0131
+    },
+    {
+     "name": "APPLIED MATLS INC",
+     "ticker": null,
+     "weight": 0.0125
+    },
+    {
+     "name": "MICRON TECHNOLOGY INC",
+     "ticker": "MU",
+     "weight": 0.011
+    },
+    {
+     "name": "NEWMONT CORP",
+     "ticker": null,
+     "weight": 0.0106
+    },
+    {
+     "name": "AMAZON COM INC",
+     "ticker": "AMZN",
+     "weight": 0.0105
+    }
+   ],
+   "new_buys": [
+    "DOMINION ENERGY INC",
+    "OCCIDENTAL PETE CORP",
+    "SYNAPTICS INC",
+    "FORTINET INC",
+    "CISCO SYS INC",
+    "MASTERCARD INCORPORATED",
+    "RUBRIK INC.",
+    "ENTERGY CORP NEW"
+   ],
+   "sold_out": [
+    "UNION PAC CORP",
+    "PACCAR INC",
+    "NUTANIX INC",
+    "TEVA PHARMACEUTICAL INDS LTD",
+    "S&P GLOBAL INC",
+    "EXXON MOBIL CORP",
+    "CAPITAL ONE FINL CORP",
+    "AMETEK INC"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-11-13",
+     "to": "2025-02-13",
+     "copy": 0.051817136238107984,
+     "sp500": 0.020998305356885405,
+     "mapped": 7
+    },
+    {
+     "from": "2025-02-13",
+     "to": "2025-05-14",
+     "copy": -0.02728163825018794,
+     "sp500": -0.036311079203060426,
+     "mapped": 7
+    },
+    {
+     "from": "2025-05-14",
+     "to": "2025-08-13",
+     "copy": 0.08638495759575798,
+     "sp500": 0.09751695089110668,
+     "mapped": 6
+    },
+    {
+     "from": "2025-08-13",
+     "to": "2025-11-13",
+     "copy": -0.0024372232487660517,
+     "sp500": 0.04210014539255513,
+     "mapped": 7
+    },
+    {
+     "from": "2025-11-13",
+     "to": "2026-02-13",
+     "copy": 0.030324748919192596,
+     "sp500": 0.014448577897342219,
+     "mapped": 8
+    },
+    {
+     "from": "2026-02-13",
+     "to": "2026-05-15",
+     "copy": 0.15998837360687995,
+     "sp500": 0.08422439737463328,
+     "mapped": 8
+    },
+    {
+     "from": "2026-05-15",
+     "to": "2026-08-14",
+     "copy": 0.045436227913259235,
+     "sp500": 0.05028619235723264,
+     "mapped": 7
+    },
+    {
+     "from": "2026-08-14",
+     "to": "2026-11-16",
+     "copy": -0.1736501510938624,
+     "sp500": -0.0468738096576492,
+     "mapped": 6
+    },
+    {
+     "from": "2026-11-16",
+     "to": "2026-12-20",
+     "copy": 0.029466354150747703,
+     "sp500": -0.01697411629352008,
+     "mapped": 6
+    }
+   ]
+  },
+  "Jim Simons (Renaissance)": {
+   "registered_name": "RENAISSANCE TECHNOLOGIES LLC",
+   "last_filing": "2026-11-12",
+   "report_date": "2026-09-30",
+   "positions": 3151,
+   "top": [
+    {
+     "name": "MICRON TECHNOLOGY INC",
+     "ticker": "MU",
+     "weight": 0.0221
+    },
+    {
+     "name": "ADVANCED MICRO DEVICES INC",
+     "ticker": "AMD",
+     "weight": 0.0164
+    },
+    {
+     "name": "UNITED THERAPEUTICS CORP DEL",
+     "ticker": "UTHR",
+     "weight": 0.0124
+    },
+    {
+     "name": "INTEL CORP",
+     "ticker": "INTC",
+     "weight": 0.0114
+    },
+    {
+     "name": "ALPHABET INC",
+     "ticker": "GOOGL",
+     "weight": 0.0113
+    },
+    {
+     "name": "UNITEDHEALTH GROUP INC",
+     "ticker": "UNH",
+     "weight": 0.0111
+    },
+    {
+     "name": "EXELIXIS INC",
+     "ticker": "EXEL",
+     "weight": 0.0102
+    },
+    {
+     "name": "VERISIGN INC",
+     "ticker": null,
+     "weight": 0.0088
+    },
+    {
+     "name": "SPACE EXPLORATION TECHN CORP",
+     "ticker": null,
+     "weight": 0.0085
+    },
+    {
+     "name": "CORCEPT THERAPEUTICS INC",
+     "ticker": "CORT",
+     "weight": 0.0076
+    }
+   ],
+   "new_buys": [
+    "SPACE EXPLORATION TECHN CORP",
+    "BANK OF AMER CORP",
+    "GOLDMAN SACHS GROUP INC",
+    "VANECK ETF TRUST",
+    "BOOKING HOLDINGS INC",
+    "HOME DEPOT INC",
+    "APPLOVIN CORP",
+    "MORGAN STANLEY"
+   ],
+   "sold_out": [
+    "BLACKSTONE INC",
+    "STATE STR SPDR S&P 500 ETF T",
+    "MARVELL TECHNOLOGY INC",
+    "DANAHER CORP DEL",
+    "AGNICO EAGLE MINES LTD",
+    "CATALYST PHARMACEUTICALS INC",
+    "UNITED AIRLS HLDGS INC",
+    "MAXLINEAR INC"
+   ],
+   "copy_test": [
+    {
+     "from": "2024-11-13",
+     "to": "2025-02-13",
+     "copy": 0.14888024342873107,
+     "sp500": 0.020998305356885405,
+     "mapped": 6
+    },
+    {
+     "from": "2025-02-13",
+     "to": "2025-05-14",
+     "copy": -0.001710301176776045,
+     "sp500": -0.036311079203060426,
+     "mapped": 6
+    },
+    {
+     "from": "2025-05-14",
+     "to": "2025-08-13",
+     "copy": 0.11213232240171034,
+     "sp500": 0.09751695089110668,
+     "mapped": 5
+    },
+    {
+     "from": "2025-08-13",
+     "to": "2025-11-13",
+     "copy": -0.02989701446998026,
+     "sp500": 0.04210014539255513,
+     "mapped": 7
+    },
+    {
+     "from": "2025-11-13",
+     "to": "2026-02-12",
+     "copy": -0.10762316057835801,
+     "sp500": 0.01373436373681125,
+     "mapped": 8
+    },
+    {
+     "from": "2026-02-12",
+     "to": "2026-05-14",
+     "copy": 0.1862419099877983,
+     "sp500": 0.09819889538796533,
+     "mapped": 8
+    },
+    {
+     "from": "2026-05-14",
+     "to": "2026-08-13",
+     "copy": 0.047161215135589435,
+     "sp500": 0.03971025656107341,
+     "mapped": 8
+    },
+    {
+     "from": "2026-08-13",
+     "to": "2026-11-12",
+     "copy": -0.05043103275416933,
+     "sp500": -0.02668793340272646,
+     "mapped": 9
+    },
+    {
+     "from": "2026-11-12",
+     "to": "2026-12-20",
+     "copy": -0.04260514283250763,
+     "sp500": -0.0392671976179263,
+     "mapped": 8
+    }
+   ]
+  }
+ },
+ "copy_summary": [
+  {
+   "investor": "David Einhorn (Greenlight)",
+   "periods": 9,
+   "copy_total": 1.97376230037754,
+   "sp500_total": 0.6568494210995599,
+   "beat_share": 0.5555555555555556
+  },
+  {
+   "investor": "Stanley Druckenmiller (Duquesne)",
+   "periods": 9,
+   "copy_total": 0.5578510330945645,
+   "sp500_total": 0.22590384187702117,
+   "beat_share": 0.6666666666666666
+  },
+  {
+   "investor": "Seth Klarman (Baupost)",
+   "periods": 9,
+   "copy_total": 0.43276798548460804,
+   "sp500_total": 0.21802108487207272,
+   "beat_share": 0.6666666666666666
+  },
+  {
+   "investor": "Li Lu (Himalaya Capital)",
+   "periods": 9,
+   "copy_total": 0.3939506662429775,
+   "sp500_total": 0.2259038418770214,
+   "beat_share": 0.6666666666666666
+  },
+  {
+   "investor": "Jim Simons (Renaissance)",
+   "periods": 9,
+   "copy_total": 0.24697676292701765,
+   "sp500_total": 0.21802108487207295,
+   "beat_share": 0.5555555555555556
+  },
+  {
+   "investor": "Ray Dalio (Bridgewater)",
+   "periods": 9,
+   "copy_total": 0.17856288008179044,
+   "sp500_total": 0.21802108487207295,
+   "beat_share": 0.5555555555555556
+  },
+  {
+   "investor": "David Tepper (Appaloosa)",
+   "periods": 9,
+   "copy_total": 0.183107444941629,
+   "sp500_total": 0.22590384187702095,
+   "beat_share": 0.4444444444444444
+  },
+  {
+   "investor": "Warren Buffett (Berkshire Hathaway)",
+   "periods": 9,
+   "copy_total": 0.1099678063127294,
+   "sp500_total": 0.22590384187702117,
+   "beat_share": 0.2222222222222222
+  },
+  {
+   "investor": "Michael Burry (Scion)",
+   "periods": 8,
+   "copy_total": 0.3000367334722742,
+   "sp500_total": 0.4840436053443611,
+   "beat_share": 0.375
+  },
+  {
+   "investor": "Bill Ackman (Pershing Square)",
+   "periods": 9,
+   "copy_total": 0.1281769606878298,
+   "sp500_total": 0.3730038401293285,
+   "beat_share": 0.4444444444444444
+  }
+ ],
+ "consensus": [
+  [
+   "ALPHABET INC",
+   "GOOGL",
+   [
+    "Warren Buffett (Berkshire Hathaway)",
+    "Warren Buffett (Berkshire Hathaway)",
+    "Bill Ackman (Pershing Square)",
+    "David Tepper (Appaloosa)",
+    "Li Lu (Himalaya Capital)",
+    "Li Lu (Himalaya Capital)",
+    "Seth Klarman (Baupost)",
+    "Jim Simons (Renaissance)"
+   ]
+  ],
+  [
+   "AMAZON COM INC",
+   "AMZN",
+   [
+    "Bill Ackman (Pershing Square)",
+    "Stanley Druckenmiller (Duquesne)",
+    "David Tepper (Appaloosa)",
+    "Seth Klarman (Baupost)",
+    "Ray Dalio (Bridgewater)"
+   ]
+  ],
+  [
+   "MICRON TECHNOLOGY INC",
+   "MU",
+   [
+    "David Tepper (Appaloosa)",
+    "Ray Dalio (Bridgewater)",
+    "Jim Simons (Renaissance)"
+   ]
+  ],
+  [
+   "APPLE INC",
+   "AAPL",
+   [
+    "Warren Buffett (Berkshire Hathaway)",
+    "Li Lu (Himalaya Capital)"
+   ]
+  ],
+  [
+   "UBER TECHNOLOGIES INC",
+   "UBER",
+   [
+    "Bill Ackman (Pershing Square)",
+    "David Tepper (Appaloosa)"
+   ]
+  ],
+  [
+   "RESTAURANT BRANDS INTL INC",
+   null,
+   [
+    "Bill Ackman (Pershing Square)",
+    "Seth Klarman (Baupost)"
+   ]
+  ],
+  [
+   "META PLATFORMS INC",
+   "META",
+   [
+    "Bill Ackman (Pershing Square)",
+    "David Tepper (Appaloosa)"
+   ]
+  ],
+  [
+   "ISHARES INC",
+   null,
+   [
+    "Stanley Druckenmiller (Duquesne)",
+    "David Tepper (Appaloosa)"
+   ]
+  ],
+  [
+   "SPACE EXPLORATION TECHN CORP",
+   null,
+   [
+    "David Tepper (Appaloosa)",
+    "Jim Simons (Renaissance)"
+   ]
+  ],
+  [
+   "NVIDIA CORPORATION",
+   "NVDA",
+   [
+    "David Tepper (Appaloosa)",
+    "Ray Dalio (Bridgewater)"
+   ]
+  ],
+  [
+   "ADVANCED MICRO DEVICES INC",
+   "AMD",
+   [
+    "Ray Dalio (Bridgewater)",
+    "Jim Simons (Renaissance)"
+   ]
+  ]
+ ],
+ "errors": []
+}
